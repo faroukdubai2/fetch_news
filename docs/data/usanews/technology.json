@@ -1,177 +1,87 @@
 [
   {
-    "title": "Boox Palma 3 Review: A Snappy Smartphone-Sized Ereader With Android Versatility - Engadget",
-    "description": "Boox Palma 3 Review: A Snappy Smartphone-Sized Ereader With Android Versatility  Engadget",
-    "published date": "Fri, 11 Dec 2026 13:30:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mSzVTV1l6Y0xoSVFxN0dIREEyRHpXaWRyUlZ1QkdDbW5IdmZ1VE1QWVpNT1dzQ3Bma1E2dDcyWEs4NTlJX09tUF9tYm1GaU5QV3k4TUJ5YVVTX0VsYld2TDJrSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.engadget.com",
-      "title": "Engadget"
-    }
-  },
-  {
-    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability - The Hacker News",
-    "description": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability  The Hacker NewsCritical Windows vulnerability is under mass exploitation by a hacker free-for-all  Ars TechnicaMicrosoft's new IIS fix follows six earlier emergency patches  qz.comMicrosoft issues emergency fix for critical flaw under active attack  ReutersNemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys  Sophos",
-    "published date": "Fri, 11 Dec 2026 05:03:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZldOTFVaOURoeXVyNUhLeUVRaGdzRk9la0plZFN1WWFueFZ6V2pMeFJEWElGanNRRi1wc3Y5MU8wUUo3dTJJQzdiTFJXN2FDYlgySFlZaVR2U1JNNGV4amNDQ09aRUJETWVNcGxFM1hSVTlzWE9PMThZcTFPRGZkWVdJZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://thehackernews.com",
-      "title": "The Hacker News"
-    }
-  },
-  {
-    "title": "Samsung's Intelligent Eyewear glasses are available in the US and Korea again - GSMArena.com news - GSMArena.com",
-    "description": "Samsung's Intelligent Eyewear glasses are available in the US and Korea again - GSMArena.com news  GSMArena.comGoogle’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans  Bloomberg.comIntelligent eyewear is here: 10 ways to get the most out of your frames  blog.googleGoogle’s AI glasses are here to challenge Meta. Are they worth it?  CNNGoogle’s New Smart Glasses Are Surprisingly Good  The New York Times",
-    "published date": "Thu, 10 Dec 2026 17:51:02 GMT",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3ZZaGRER3hFbDVjT2ZLS3hFeTYzYXhCQjNxeVRNUjZLMmd4dXp5UVhPSTFBeXI1ZnNHQnBCeU9xdm1iR2puZFRvRl9USGNLNUM1WEpsWThYR01mbU14cXdOSVFYekYxX0ltZWJRbmdhY2VnczZYZDNyZVVhYnpmZ1kxQzdrcER5VEpIMUphQTRjcWlfVVl6WU9neWVNU3FJNU9pYkRoRzYyX1k2UDR4eC1adWh5MTTSAbMBQVVfeXFMUGlIb2ZwLWU2Z09oajBQQ1ZCRUZ5WUUyMlF4SWZydTVPaWNLLTFET3g4WVRhd1kyRWVOME05clprQnRHTkNYN3B0WjdQeGpaTUl1Tk1oY3NvOVJscTJkTFBFS2Z3Rm5TQ1RJQ2RjSXF4OVdQNjhWRzdwSTRTM0tlU3doWUN0TjZna2ItSEtuUjhIMkdEVTR5U0pocmQwcnJQQ1haQm5raHJheDVsOWNRTFVMWUU?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.gsmarena.com",
-      "title": "GSMArena.com"
-    }
-  },
-  {
-    "title": "The minimalist phones are starting to figure it out - The Verge",
-    "description": "The minimalist phones are starting to figure it out  The Verge",
-    "published date": "Fri, 11 Dec 2026 15:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMnZqV3NIeXcxUFdRUXZ4LU9MQnpZejJhRXM1NnM2YmNIWl9HOW9DYUwwVEo1Q1o4V0FOaWF6bmJxaHZadWY4ZnJmYVV6bVU5U3dReFBMREtpcVdNdWRlNnBBdUhsZU1rVnRxWDFMM0hSMDNDVE9uT2tGVjJmZWp3YVZzVWphZEFLUENtNA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now - The Verge",
+    "description": "Google’s SynthID Detector is checking for C2PA metadata now  The VergeNew updates to SynthID Detector  blog.googleGoogle Opens Verify AI Image API to Approved Projects  The DefiantTired of guessing what is real online? Google’s AI detector just got smarter  Digital TrendsGoogle Upgrades SynthID AI Detection Tool With C2PA File Origin And Editing History: Here's How To Use  ETV Bharat",
+    "published date": "Fri, 11 Dec 2026 23:13:05 GMT",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWno5eFdDNXdYZFlZWFI3Z21oWC1BS3cwNWpLYlVDMUNZR0pDbEFzSDh2eDVlTlVNaTRxN3AxRWlZeVhoLWxJV01VeXY1emdnRmFuOFRnaHB1elpMOHRheERpTUdYMUo5UG42T1BkNzZJWTdkamZCUy0wR2RpSUhyV0t2ZTAzeE9kb2xMR1doWEQ2Q0xfRUlwbkVLYw?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://www.theverge.com",
       "title": "The Verge"
     }
   },
   {
-    "title": "Here's Every Announcement From The Game Awards 2026, From BioShock Memento Mori To New Armored Core And More - Game Informer",
-    "description": "Here's Every Announcement From The Game Awards 2026, From BioShock Memento Mori To New Armored Core And More  Game InformerThe Game Awards: All 2026 Winners and Nominees  NPRWatch The Weeknd and Michael McDonald Team Up For a Surprise ‘GTA VI’ Soundtrack Duet at 2026 Game Awards  YahooThe Game Awards 2026 highlights: 27 games coming to PlayStation  PlayStation.Blog‘Grand Theft Auto VI’ Wins Top Prize at the Game Awards  Bloomberg.com",
-    "published date": "Fri, 11 Dec 2026 06:35:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0l4WjAzSS0wbFhRa1J6VENkOHJJZ3VOUXNESENIcktqeENWS19WOE94VTg1RWd6YjItWU1XNktjdW1lS0lRVE9LZHg3d191SWVKQ3gxSXhYcXNJN3BHMjllOHFSLTRmRGt6alNSc0dhYUVrOTdNbmxtbURweGd6MFhNZFN6ZERqZnFFUXV5TEQ2OVZiMDNRYlZPdTkzT1gweEw0MUxOVUhibTB3VjVvUDZTZjJkVnBhQS1PN3hn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Threads gets its own version of Instagram’s ‘Close Friends’ - TechCrunch",
+    "description": "Threads gets its own version of Instagram’s ‘Close Friends’  TechCrunchMeta Rolls Out Threads Friends to Narrow Post Audiences (META)  GuruFocusThreads Friends: Who Sees Your Earlier Posts  Digital BoomMeta rolls out Threads Friends for more private conversations  Indian Television Dot ComThreads expands Close Friends feature to U.S. users  Social Media Today | News",
+    "published date": "Fri, 11 Dec 2026 17:45:13 GMT",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWktDMTJ2LXlFVmZmU3BZdXpBNTZnSXhOWjBSTWVZYXo4TXNESTFDWnlRcFBGUXMwN052OGoxUVJSLVc1dWgxZUxGOXZWTFo4WUJiS2R6bkQ5UG1WM3hoMzE0ODNyUjVtdGxrQkJndUszbXpmczg4SU54b3IwVS1OQVRTYXhMMlZnMGQ2YmN3eDlUQlZXNGc?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://gameinformer.com",
-      "title": "Game Informer"
+      "href": "https://techcrunch.com",
+      "title": "TechCrunch"
     }
   },
   {
-    "title": "iPhone Duo Hits 1 Million Folds and Still Works - MacRumors",
-    "description": "iPhone Duo Hits 1 Million Folds and Still Works  MacRumors2026 was the make-or-break year for foldable phones  The VergeiPhone Duo passes million-fold milestone in hinge stress testing  AppleInsiderI think Apple and the iPhone Duo need to learn a lesson that Samsung and the Galaxy Z Fold had to learn as well  PhoneArenaI returned my iPhone Duo. I already miss it  Macworld",
-    "published date": "Thu, 10 Dec 2026 21:16:53 GMT",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83bTM1YVVIOEkyVk5lNS1ubTVaUzN5RzlZZlBMWTFJbjRDSnJMVTFKV1BWQzA1RkpsY1pyRG4yTUNTNFRuVDFSWE13QXFHOEY5eTRuRFRWN2NmSzdWek5wU0RQb2pGQWtyZmtDTVhFZG81QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.macrumors.com",
-      "title": "MacRumors"
-    }
-  },
-  {
-    "title": "Galaxy S27 may not suffer the most embarrassing downgrade after all - PhoneArena",
-    "description": "Galaxy S27 may not suffer the most embarrassing downgrade after all  PhoneArenaSamsung’s One UI 9.5 beta hints at big change to Galaxy S27 Ultra’s Camera app zoom bar  SamMobileGalaxy S27, S27+ and S27 Ultra estimated repair costs have been revealed by Samsung  PhoneArenaSamsung Galaxy S27 Rumors: Here's Everything We Expect to See  PCMagSamsung hits big undo button to bring back 128GB for Galaxy S27 series, leak says  9to5Google",
-    "published date": "Thu, 10 Dec 2026 19:33:10 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUtmRDRjR2t5eVB2dEpVMkp2aXVHS3lYeEFfZ09DNDJTZDN2Z01CVGZrYm52a3NqODhpZURpYmxGWTRnenJ2cVhBMndGb1J5bEN2Wm44ckVRYjktN1ItaF95Z3ZaZTB0YXZXR1JYdF9DVHJHeDNJUVRFZVJSMENOSmJ4TUNtY3k4S0Y3SUNfbmNOUTI4TFVnM3hyOWN4SVREOXk0?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.phonearena.com",
-      "title": "PhoneArena"
-    }
-  },
-  {
-    "title": "Galaxy Z Fold 9 getting a bigger battery in a thinner design, report - 9to5Google",
-    "description": "Galaxy Z Fold 9 getting a bigger battery in a thinner design, report  9to5GoogleGalaxy Z Fold 9 design tells me Samsung has found a cheat code for foldables  PhoneArenaSamsung's Galaxy Z Fold 9 could bring two worthy upgrades that make us forget about the lackluster cameras  Android PoliceLeak details the cameras of the Galaxy Z Fold9, Fold9 Ultra, and Flip9 - GSMArena.com news  GSMArena.comSamsung’s 2027 Foldables May Recycle Last Year’s Cameras, Leak Suggests  Gadget Review",
-    "published date": "Thu, 10 Dec 2026 15:10:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzd2Z0lfWXFVd1A4TnotTXMwLWlSY2tpYi1qektkMUFQcHhXLW9QdjJEUzBQcEo0RE5FQmYxQ05OR1JPdlMzUTVQbW1zNnhMbHh1NWRHNVJlMng5dzhVVUEzOUNWb0l2QVZ4WFlsLUxkTXBmVUpQeEhxbGk5T19qM284OUJKODJYUWhiWGNUWllCV2F6QUNLR1lBNWFDMWNkSWVHcQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android - 9to5Google",
+    "description": "YouTube Music Now Playing redesign adds split view for Lyrics on Android  9to5GoogleYouTube Music lyrics finally stop hogging your whole screen while a song plays  Digital TrendsYouTube Music’s new lyrics view keeps playback controls within reach  Android Authority",
+    "published date": "Fri, 11 Dec 2026 18:05:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzJOMDBBbkVXd2lFbWVUOXNUV0stQVpQLTRzY25HV0hINFF1dEo1akU4MUxJbjVwY3I1WXdqVktuS2ZhbVZGc0dEZ0lKMzZZUDU1YTNXVm1uS0JBUDR5ZVFYSV9STW1qWHp1Q1duRkNrYXBpc19ySTl1OXItNFBZdw?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://9to5google.com",
       "title": "9to5Google"
     }
   },
   {
-    "title": "Android's Quick Share Can Automatically Back Up Photos To Windows PCs - Engadget",
-    "description": "Android's Quick Share Can Automatically Back Up Photos To Windows PCs  EngadgetQuick Share can now auto-backup to Windows PCs  Android HeadlinesGoogle Wants Your Android Photos Backed Up To Your PC, No Cloud Needed  SmartprixGoogle's Quick Share adds automatic photo backup to Windows PCs, but Samsung Galaxy phones may be left out  BigGo Finance",
-    "published date": "Thu, 10 Dec 2026 21:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTFXRWExN09JQ25PMTFWMXd3VzJvTnpDek0wN25VRFpqUHg0WkdQLXlzdlVoOUlMbW5CMXEtVDcxc1pkdzRVWEFuWWw2RUZyakhVZGRUblRiUVJ1T3dWRmxUZFIyUTlMY3NYdXo0OFFMRjJoRnJBaDNOcUkyTjhZblZfbGxkZVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Franchises Dominate 60% Of Announcements At The 2026 Game Awards - Forbes",
+    "description": "Franchises Dominate 60% Of Announcements At The 2026 Game Awards  Forbes'Grand Theft Auto VI' caps record-breaking run with top Game Awards win  ReutersThe Game Awards 2026 highlights: 32 games coming to PlayStation  PlayStation.BlogWhat went down at the 2026 Game Awards: winners, nominees and biggest reveals  NPRThe Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore  Mashable",
+    "published date": "Fri, 11 Dec 2026 15:44:59 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczhDblpnOUVJaEF1Yy02di0wQ05uOGdVd01xMHdSTi1GN0RvWmp0a1NOOWcwb29haHNGelBIWTlWOEEybTlCMHVjODB4dUNkWjU3bWVXWVdYcUpHVEF0UkxMSGVfb0Z1bmxNMmVyYnZoUlJaNklZY1BRRDVUZEM5YUdlR1dicFktTE1LSVR3WUNGcGl6cDZaZ1UwWjRwNFkxdVlaOGxqVE5tYTVYYkc4NkoyOW8?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS - The Register",
+    "description": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS  The RegisterMicrosoft issues emergency fix for critical flaw under active attack  ReutersExploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET  HuntressCritical Windows vulnerability is under mass exploitation by a hacker free-for-all  Ars TechnicaHackers exploit Microsoft security flaw: Here's how to protect yourself  NBC10 Philadelphia",
+    "published date": "Fri, 11 Dec 2026 19:31:02 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHVwRWpQSE53VTZOczI5MWJIYm1wU2tER0hNc1Azck1wSFN5bWNhb2VxN2M5cUlKUWxOYnVKTW1GbmVGcVBBdnRfY3lHVUFuLUkyNHBwSEk2bk5mdnNYekZ0TGxXamRqb2drSjR0d09RN1pleU5Ud1hfMWlXcklocDVUdmVhbmpDODZwZS1QQldnXzk0ckFnLWIzM0QzZUNxRmJPZ0NURm0yTGRBbU9IVnh2UEZIakJwNjRsMTYtelFkMEQtSjVoLUFxWVk0YXR2RURBbWVldHk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.theregister.com",
+      "title": "The Register"
+    }
+  },
+  {
+    "title": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted - Engadget",
+    "description": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted  EngadgetHow to Make AirPods Louder: 5 Settings to Check on iPhone  Digital BoomApple explains why the new Custom EQ feature on AirPods is so simple  9to5MacAirPods Custom EQ Explained: Why Apple Chose Three Sliders  Gadget HacksApple Explains Why AirPods Custom EQ Has Just Three Controls  iClarified",
+    "published date": "Fri, 11 Dec 2026 19:10:26 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX0llRVB6ZE52ajVnM2ZqamVSd1I2LTdzVlNsNEk5UmE5V2FIWFRSVzllY1kzWHJxc0VNZnotYUtLYkJ3VUJQYUE2RGJVRWktMUx6ZVBmSnJhMWRkeWNTRDEzbUZjeEF2M3ZDZm5qYnZRbl9NUWtmVA?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://www.engadget.com",
       "title": "Engadget"
     }
   },
   {
-    "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera - The Verge",
-    "description": "Xiaomi 18 boasts the best of the 18 Pro’s camera  The VergeXiaomi’s new compact flagship packs two 200MP cameras, a massive battery, and makes more sense than the Pro  Digital TrendsXiaomi 18 vs Google Pixel 11 Pro: Which Phone Is Built to Go the Distance?  TechRepublicMore Xiaomi 18 live images leak ahead of its imminent unveiling - GSMArena.com news  GSMArena.comG Sachs Trims XIAOMI-W TP to HKD34; Xiaomi 18 Competitive but Upside for GM Limited  TradingView",
-    "published date": "Thu, 10 Dec 2026 13:48:46 GMT",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFRiZE54dlBCYlRMUWdhSGVWTy1SRmk4SEN2cTF3eGM5a0U0WmJGaFVXLUdDRjhlT1ZYUl96d01KSHdmd3hFU1d4NDM1SWpMdl84ZmJjVmpqaGgtcDl1dGZHcUgzTEZIOTdfazdOOFhsYXUzUDNYV1VpeUxjNVdCY1FZZy1QeHM?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Google Intelligent Eyewear Review: The Best Vessel For Gemini Yet - Engadget",
+    "description": "Google Intelligent Eyewear Review: The Best Vessel For Gemini Yet  EngadgetGoogle’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans  BloombergIntelligent eyewear is here: 10 ways to get the most out of your frames  blog.googleGoogle puts AI on your face with new smart glasses  Yahoo FinanceGoogle’s New Smart Glasses Are Surprisingly Good  The New York Times",
+    "published date": "Thu, 10 Dec 2026 14:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00V2FTcGFmSnJ3SFVHQXdDeUpGd3JqZjB0aExSQ2hRU3B1UEM0SEtaX0dnMG9aMEZnMmt2YjJ1X2J0bjVSWWFaNkphSkw1NXdrQmxZbGkwazJDbVJaOXdldHgyWHA3bzBib1ZOSWpMUFpCZjFVMkE?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.theverge.com",
-      "title": "The Verge"
+      "href": "https://www.engadget.com",
+      "title": "Engadget"
     }
   },
   {
-    "title": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time - Polygon.com",
-    "description": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time  Polygon.comThe Epic Games Holiday Sale buyer’s guide: grab great deals, free games, and Epic Extras!  Epic GamesUbisoft's Skull and Bones Deluxe Edition Is Free on Epic Games Store  80 LevelEpic Games Store starts countdown to second mystery free game of 2026 holiday season  NotebookcheckUbisoft’s Skull and Bones is now available for free on PC  OC3D",
-    "published date": "Thu, 10 Dec 2026 16:26:21 GMT",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydGI1ak43TzNPVU5OQUpBTzlhYmV6cUFvU204VjhzLXhpaUo3WDJmZHhOM1draGpiM0Z6LV9hLUVyalJyOTlnNXExZ2hWdmRDSmNMeU4yRnJGcnU5aVBYNUhLMUhKdGc2c1VTSTFzMWJfRS1KQmxEVTk5NFdYSlU?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone - Android Authority",
+    "description": "Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone  Android AuthorityHow Android’s newest OS update can change your smartphone  The HinduGoogle Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec  The Hacker News4 Cool New Features Coming To Android Phones In 2027  BGRJapanese Cuisine Featured in Android's Dessert-Based Naming Convention for the First Time  ExtremeTech",
+    "published date": "Fri, 11 Dec 2026 13:41:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXhKYXJfSlRDc1QwRnNRTWF5a3h3ZE41cVp4TmpzLXp0eUwyM05fYjdDMnl5RmFOVG1BZ1dzVVBHS0xMSmdMRXprWHYtSXd4VXB4Z0pJSHNiaW9DeWpZcUNGZ05sVFlUNVZHZ0tHUkxyUXhmTkVYV2VOVkh4cDc1dXNiSXlidV90dXVhMm1UeEJWUGRTTWJnNmNR?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.polygon.com",
-      "title": "Polygon.com"
-    }
-  },
-  {
-    "title": "Motorola Signature 27 review: The OnePlus 16 we’ll never get - 9to5Google",
-    "description": "Motorola Signature 27 review: The OnePlus 16 we’ll never get  9to5GoogleDid Motorola just make the best Android phone?  KTLAMotorola Signature 27 vs Vivo X500 Pro: More Storage or Less Bulk?  TechRepublicMotorola Signature 27 Claims 12,000 Nits. What Does That Really Mean?  MemeburnMotorola Signature 27 wins Tech Advisor's brand-new Best Phone Design of the Year award  Tech Advisor",
-    "published date": "Thu, 10 Dec 2026 20:01:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83ZUZSMVQ2RFpJcTNsOTJUNDlyclRkRzFfSnlxSU43R0NRNVNicXRzdE5RemRaR1VHM0RRclZWMTdXR2ZRR1hJNVhVX0tUWnhKcFZ2azJ6YXZwSExsWEhHNnpESVVzVnUwcF8zSC1DeHA?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://9to5google.com",
-      "title": "9to5Google"
-    }
-  },
-  {
-    "title": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview - StarWars.com",
-    "description": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview  StarWars.comStar Wars’ Biggest Reboot Officially Reveals First Footage  ColliderStar Wars: KOTOR Remake Gets Re-Revealed, But Is It Definitely On Xbox Game Pass?  Pure XboxKnights of the Old Republic Remake lead officially reveals where the RPG fits in Star Wars canon  Polygon.comUpdate: First Trailer For Star Wars: Knights Of The Old Republic Remake Officially Released After Leaking Earlier Today  Game Informer",
-    "published date": "Fri, 11 Dec 2026 04:05:05 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTXhtQWZtc1JQMEtvOUZXUEdxRGRfazNfTkpmdHhhakxsbXRXdDNNbkpHNW8wQmZnZkpmSlFEeEVYRWRxeTNaYl9Fb1JZMV9PeG1SQWhGMmZVTk9hQnJ3N04zei05TzdoUUVYUUMzak5QLTVTcUNIam5CTHlxaFlrNmlMV1prNTBsWlE?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.starwars.com",
-      "title": "StarWars.com"
-    }
-  },
-  {
-    "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ - Variety",
-    "description": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’  Variety‘Big Walk’ Dev Mentions Palestine And Boycott Xbox During Game Awards Win  ForbesHouse House confirms it pulled Untitled Goose Game from Xbox  The Verge'Untitled Goose Game' creator calls for XBOX boycott at the Game Awards  Windows CentralGame Awards Winner Uses Victory Speech to Call for Xbox Boycott Over Israel  Newsweek",
-    "published date": "Fri, 11 Dec 2026 05:53:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://variety.com",
-      "title": "Variety"
-    }
-  },
-  {
-    "title": "Nintendo Switch 2 The Duskbloods Limited Edition revealed, game getting collector's edition and amiibo - Nintendo Everything",
-    "description": "Nintendo Switch 2 The Duskbloods Limited Edition revealed, game getting collector's edition and amiibo  Nintendo EverythingFromSoftware’s The Duskbloods launch date announced at The Game Awards 2026, coming exclusively for Nintendo Switch 2 on March 18, 2027 - News - Nintendo Official Site  NintendoFromSoftware's PvEvP Multiplayer Action Game The Duskbloods Gets Trailer and Launch Date at The Game Awards  MMORPG.comThe Duskbloods Switch 2 Console and amiibo Announced  SiliconeraNintendo reveals surprising new Switch 2 hardware that's for the goths  Polygon.com",
-    "published date": "Fri, 11 Dec 2026 16:59:35 GMT",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZW9UODU0b3N1b09fM2xzbmNmU0xmUGhwSS1QUHZMT2ZPRWtSZHMyNTN5Vkw4ZUwzbmdCRldyMTgtd2g1NFR0eVkxZUFNODhmNS1Edm94RjRITmQ2bnRWMGRUS0lvUTFCRnVPcGg1blBVb2F6N1VKbmdOS0ZuZ21xNU5abjlmWDY3RS1XLVM3NFpBcG90eWItTVYwMVpYbE9HQkRPZGpLdW8tV05aT3RaY3RXUkV1QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://nintendoeverything.com",
-      "title": "Nintendo Everything"
-    }
-  },
-  {
-    "title": "Spyro: A Realm Beyond Launches In April On Consoles And PC - Kotaku",
-    "description": "Spyro: A Realm Beyond Launches In April On Consoles And PC  KotakuSpyro: A Realm Beyond soars April 2, 2027 on Nintendo Switch 2  NintendoSpyro’s Open-World Comeback Is ‘One of the More Difficult Games You Could Make’  Polygon.comSpyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time  XBOX WireI grew up with Spyro, and I'm actually glad the new game'll be trying something new  PC Gamer",
-    "published date": "Fri, 11 Dec 2026 08:34:35 GMT",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0NNMTlfT2ZKSG9sdU80dC1Da3RiWW1kMTU3TzBFVXRPV2lmbFROMXVKeml1NmI0M1NqT29LTlpJX3RDUmt6eDFWbDNVaVJTOGFsb09lN3k1U0otQmVYdzJEa2RfZ0lMR3ZlUTBTZmFlZkgtQnZFdURsUmQySTk4TGNwcVJ4X3VCaHRBTWNWcU9GRTdQcVZHYW14UlJaNXB2RkRPX1ViRlNSdVROQ2h6UmtHbjFOdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://kotaku.com",
-      "title": "Kotaku"
-    }
-  },
-  {
-    "title": "Kingdom Hearts 4 Gave Sora A Fursona, Ensuring Millions Of Furry Artists Remain Employed - Kotaku",
-    "description": "Kingdom Hearts 4 Gave Sora A Fursona, Ensuring Millions Of Furry Artists Remain Employed  KotakuDisney Games Debuts New Trailers for 'KINGDOM HEARTS IV,' 'Star Wars,' and More at The Game Awards 2026  The Walt Disney CompanyKingdom Hearts IV Teases Visits To The Haunted Mansion And Zootopia  Game InformerThe Newest Kingdom Hearts 4 Trailer May Have Just Confirmed A Big Leak  KotakuKingdom Hearts IV Gets Release Date Update at The Game Awards  VICE",
-    "published date": "Fri, 11 Dec 2026 04:47:15 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDdPN3pYOVVmZ2lsOVA3clBTcE04WEl6VDNTMVNreWdIbk5hMURWaHdBRVpPYjQ1VWhvX0NXUTA5dVg3YVBGNHZpWktGd2Vld1kxV3dWS1JWaF9YLXBUdm9td2tJdlRYZjhNQU02SDBPUFRreXRod0doYWE4TjJVWnlORm9qNjh3a1oxTUpIaE5xVG41cXBKdE84RlJ1N3dDeFA2RmpyQ1lBNnN5YnBaazJ4SThSbDhT?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://kotaku.com",
-      "title": "Kotaku"
+      "href": "https://www.androidauthority.com",
+      "title": "Android Authority"
     }
   },
   {
     "title": "The Simpsons: Hit & Run Remaster Arrives Summer 2027 - Game Informer",
-    "description": "The Simpsons: Hit & Run Remaster Arrives Summer 2027  Game InformerThe Simpsons: Hit & Run Returns Summer 2027  XBOX WireMultiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026  GematsuThe Simpsons Hit & Run Remake Trailer Leaked Ahead of The Game Awards  VICEThe Simpsons: Hit & Run Remaster Announced for PS5, Xbox Series X|S, Nintendo Switch 2, and PC  IGN Nordic",
+    "description": "The Simpsons: Hit & Run Remaster Arrives Summer 2027  Game InformerThe Simpsons: Hit & Run Returns Summer 2027  XBOX WireMultiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026  GematsuThe Simpsons: Hit and Run Remaster Officially Announced at The Game Awards  Polygon.comEverything we know so far about The Simpsons: Hit & Run remaster  Windows Central",
     "published date": "Fri, 11 Dec 2026 02:30:30 GMT",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNU5XLV9MdksyRTFwa3VkVExFY2h6VkhuMHFoUFFCd3BqVU5panVXNGpib3k1WE80cXVCeFFrZG5FZ19QZTBEeXRtUXVWSmI3V3J2RVVyWGhSaXVjMjg4LUF3OFVZVW5icTFhUmFDOUlUQ2h5bTFYZnNvQzFudFJrUFV5N2EyZWlnVkVPOFhYQ3p0dERXeVQtbHlwZzM4OU12VXkxOXQxWG5FQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -180,48 +90,28 @@
     }
   },
   {
-    "title": "BioShock Memento Mori and BioShock (2028) Revealed - XBOX Wire",
-    "description": "BioShock Memento Mori and BioShock (2028) Revealed  XBOX Wire‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?  The Guardian‘BioShock’ Boss on ‘Memento Mori’ Reveal and Why ‘The Hunter Games’ Director Is the Perfect Choice for the Live-Action Movie  VarietyThe Game Awards reveals | BioShock  2K GamesBioShock Memento Mori and BioShock Remake Both Revealed During The Game Awards  80 Level",
-    "published date": "Fri, 11 Dec 2026 02:00:29 GMT",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmdfRE5XTnNmVzNwWGtLMmltS0xTS2tyT09JcEFaSDV3ZlVWb1lqSmhwRzJ5cjNXMVVfREtYNzFGMzNPTkdUM1R5emdreDc2MnYzRXB6ak44eWFkMzJwRC1QMzFUMkdXWEhFSi1ndW1nLUFPLXVuMTE4NG1aNk05ZkI0VG4zMEpkMzhybU5UcTVkQdIBlwFBVV95cUxNbGNXNU1rel9pR21DS3N5djNkQVI1ai04QWdidng4cDE3YnlnT3ZZSjFSaWlJVERHaFVWVXFuT0dmNV9waERyNVluU2pwOEdVbXRmOG5aaHhxZTdqNmhybFpCdzRNMjJndVVlTTBiaUFWY2ZScGM1YkhFcjBvekotY3JjQTVjaEpxN2JKYVF5RS1aX0ZNUFR3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "How To Get Started In Silksong's Sea Of Sorrow DLC - Kotaku",
+    "description": "How To Get Started In Silksong's Sea Of Sorrow DLC  KotakuSea of Sorrow is Now Available!  Team CherrySea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players  PC GamerFirst Hollow Knight: Silksong DLC Sea of Sorrow Out Now on PS5  Push SquareSilksong Sea of Sorrow DLC release times and dates  GamesRadar+",
+    "published date": "Fri, 11 Dec 2026 21:00:21 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY3RpRV8wcmxzejAxRy1BUVBHRi1mQ0VSbVBmeUN0eFVXSElhVWZucFFiRTZlNG40VEFZRFc1REJISUFpNDY0MjQ1a25pNlR3YnNSckZ2Nnk1Z1EteVlrUU1ITWd1VFJ2THFSTzFXRXl4NXF6MlN3ODFUOS1tWmFCVnotT3NkQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://news.xbox.com",
-      "title": "XBOX Wire"
+      "href": "https://kotaku.com",
+      "title": "Kotaku"
     }
   },
   {
-    "title": "T-Mobile brings back early upgrades for T-Mix plans, with a catch - GSMArena.com news - GSMArena.com",
-    "description": "T-Mobile brings back early upgrades for T-Mix plans, with a catch - GSMArena.com news  GSMArena.comT-Mobile To Bring Yearly Upgrade To Their New Plans, For A Price  The Mobile ReportT-Mobile’s New Yearly Upgrade Add-On: $15 or $25 a Month Per Line  TmoNewsT-Mobile updating postpaid plans to make up for a shortcoming [UPDATED]  PhoneArenaT-Mobile lets you upgrade to a new iPhone early – with some catches  9to5Mac",
-    "published date": "Thu, 10 Dec 2026 22:02:02 GMT",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUF4eGl6ZHBmRzI1RmRvWW05U1hlMTQ2Uk8wNW41VFpodjRZN3NJbzZYZTgyd21YSVZuZVlJM1lEel9iSUZxLS1peVRaT21HMlBsbXBzeFQ2TE4yd3hoWU54bDRiNS1YMVBmd3V2NjdBRENySjlMeGFzYkI5aTZ2bnZISGpUT2cxX2F2aU55SVJyVjJ1Q2NrVVdsVzk3ZGF5S3duVNIBoAFBVV95cUxQcDBmaHRjMXVNYVJZZzNKSjFhMVBsM1pvaVBwQ3VnTjVEa1dfX19WTGZUcWhpSTRGWjdYZGRidGZNVEFNMzZTVnJ1NVFCb25xSnh4Qk1lckRKeE00d0pwZzdIQjRVUVFMZ0h1RFpyOF9HcDE0TWNERDMzSXFZVGNBdVV3MWlGb2NlRTE4Z2hZUE5OX2hxMEhlSXFKVVJPbk5y?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Spyro: A Realm Beyond Is Coming April 2027, New Trailer Shows Off the Open World Adventure - IGN",
+    "description": "Spyro: A Realm Beyond Is Coming April 2027, New Trailer Shows Off the Open World Adventure  IGNSpyro: A Realm Beyond soars April 2, 2027 on Nintendo Switch 2  NintendoSpyro’s Open-World Comeback Is ‘One of the More Difficult Games You Could Make’  Polygon.comSpyro: A Realm Beyond Preview: Soaring Our Way This April  Game InformerSpyro: A Realm Beyond Is Up for Preorder - Here’s What Comes in Each Edition  IGN",
+    "published date": "Fri, 11 Dec 2026 02:59:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWo1WTNmcTFuT2NnT1FKMm5meFk5U0xiLXkwMnVNUnAybndCTzhQcHJlZ0lSZTJYMjJ3QzZqRlluaHgxZEFPTHpyT2J2XzlncVoyakJ1VVhwMmpLeXloSjIzaUhiUTF3Qm95bElmMV9KQnR5QmxYbDN5Nmh6bWp5VVZnTlJRbHkxbjVUT3NGNmhCcnNsR0hibC1GbU5OdzZzMDA2R1ZDRDgtdG01SWZKVnN6Rk5nY1V2?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.gsmarena.com",
-      "title": "GSMArena.com"
-    }
-  },
-  {
-    "title": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman - Variety",
-    "description": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman  VarietyEXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details  Insider GamingInjustice 3 Officially Announced With Reveal Trailer and April 2027 Release Date  VICEInjustice 3 is now official, which means it's time to watch Batman lay another beatdown on Supes  PC GamerInjustice 3 Announced And Features Static, Constantine, Beast Boy, And More On Its Roster  Game Informer",
-    "published date": "Fri, 11 Dec 2026 04:10:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelhoT19fd0Q1Slo5ak5WNXZjWWxMZ3oteE11NkFYX25lQjRkdHdUbTV5akVxd3VjazFpU1dJcjZSdE9YS0g5el9nbUZFVzBkUnpQRUlBZlEyS3E0NkNUX21tckh3VXJRQ3lYN1RCZ0FpNUFlTXh3VmFlaVI4cEtvMGdiWmVodTBGLUFERnVVZW1oLUd1V05URTZZZmxseG44VTZDX3RzQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://variety.com",
-      "title": "Variety"
-    }
-  },
-  {
-    "title": "‘Armored Core Prisoner’s Vigil’ Is Apparently Not Tied To ‘Armored Core VI’ - Forbes",
-    "description": "‘Armored Core Prisoner’s Vigil’ Is Apparently Not Tied To ‘Armored Core VI’  ForbesPlayers Fight Together Or Alone In ARMORED CORE PRISONER'S VIGIL, A New Entry In The Franchise Coming 2027  Bandai Namco Entertainment AmericaArmored Core Prisoner's Vigil Brings More Mech Action In 2027  Game InformerFromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil, 'the largest entry' in the series with 'an all-new branching story' and co-op multiplayer  PC GamerARMORED CORE PRISONER'S VIGIL | Official Website (EN)  Bandai Namco Europe",
-    "published date": "Fri, 11 Dec 2026 05:32:11 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTdfT01GN3p3RnVxeGNXTjJfVkhmeWFsZHVGSjlBdlZ4MG9WdU5HdGN0clJGZHNNOWVjTXhhanZIeXcyMG9IaFVNWFN6alJSZ21JRXp5VFRCNWZxdGs0YVdheFBoMHYweFZmcUxOdUhZOW9NX3h2SmI2Y21iWThYc3dPcnp5c3hkX2JVRUtpNmJZQ1JLODEzdlhYbVJVQ0UteGstbmpNa2RUNkxyTmhpTVMtR0RCc2cyX0ZsR1lzMTE?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.forbes.com",
-      "title": "Forbes"
+      "href": "https://www.ign.com",
+      "title": "IGN"
     }
   },
   {
     "title": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March - Nintendo Life",
-    "description": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March  Nintendo LifeResident Evil Veronica, Capcom's Next RE Remake, Launches Fall 2027  Game InformerResident Evil shows new trailers and for RE: Veronica and RE: Requiem DLC  Windows CentralResident Evil Veronica Unveils Gameplay Footage and Release Window at The Game Awards 2026  VICEResident Evil Veronica Remake Game Reveals 2nd Trailer  Anime News Network",
+    "description": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March  Nintendo LifeResident Evil Veronica, Capcom's Next RE Remake, Launches Fall 2027  Game InformerResident Evil Veronica Remake Game Reveals 2nd Trailer  Anime News NetworkResident Evil Veronica Unveils Gameplay Footage and Release Window at The Game Awards 2026  VICE‘Oh No’: Resident Evil Code Veronica Trailer Has Fans Swooning Over a Familiar Villain  Yahoo Tech",
     "published date": "Fri, 11 Dec 2026 03:35:00 GMT",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY05ULXRNV19GR19zZnBobVRUQ2ZkdzFtLUZONDUyVUYwUWxfa2I2YmwzNHVWTFhuVXhuZzdLbjRtR2dON041dWlPdTRlSDZVZ09PbkZPMGdJN0xRWVZnakJrMzJPUTJjeUd1eUUybkJrNnBseGw3S2NxUEd0YjFVNEczRjBObE9UX09MTlBWeEZ4cUV1Y2NxZ2NlTXI2NUZ2T1d2MUhneTFhYnV0X3NabkcyS1Fjdm9OeEZxSWtzTDFYZlRx?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -230,28 +120,38 @@
     }
   },
   {
-    "title": "What time does the Silksong Sea of Sorrow DLC release in your time zone? - Polygon.com",
-    "description": "What time does the Silksong Sea of Sorrow DLC release in your time zone?  Polygon.comSea of Sorrow DLC  IGN10+ New Xbox Games Are Launching Today, Plus A Free DLC Drop For Silksong (December 11)  Pure XboxHollow Knight: Silksong Free Expansion Sea of Sorrow Now Available  VGChartzHere's when Silksong: Sea of Sorrow releases in your timezone  PC Gamer",
-    "published date": "Wed, 09 Dec 2026 20:21:23 GMT",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XQWNidWlRSThhNUFnX2dmcGVQb1FsMjVBZ1IyeTJOR2hRcV85Nmc2VXdFYmk4cXhKQUFsQ2U5WThRLWc1SlBpUFZ0Q25feHo4aWcyUGVON1dkNXp1bEVTTWd6cVVLel9kVnUzSzgxVTlQWnN1cDlkNHJvMnY?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "BioShock Remake Will Include Dual-Wielding, Thank Goodness, And We'll See The Game Again In August - Game Informer",
+    "description": "BioShock Remake Will Include Dual-Wielding, Thank Goodness, And We'll See The Game Again In August  Game Informer‘BioShock 4’ First Look, Title Revealed as 2K Sets Full Remake of Original Game for 2028  VarietyThe Game Awards reveals | BioShock  2K GamesThe next BioShock is a new shooter called Memento Mori  The Verge2 BioShock Games Announced at The Game Awards  TechPowerUp",
+    "published date": "Fri, 11 Dec 2026 21:22:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYnJIRWpPT084Qm5zUEpqZEIzZlVVQzBxcTJnT0hzNTJETXlMZFUwaGNSbndrNGV0ak5JLTRRb3ViS1JaNllNTFZKYjdHSHB5cVBpbG00ZzQ1M1Vuc09XcFl0bnVjZk9MVGYxc0NCZnBqak5iSHlHTmhqRVpFMDB3Ry0xRGctM1NTMFktY0c2b3F1Ymlrck01RXFnOEIxdTNyVjVOS2hyb1l4b0RPaWJWcmtVbG5sMDFGS2hhQ0hYTTVWQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.polygon.com",
-      "title": "Polygon.com"
+      "href": "https://gameinformer.com",
+      "title": "Game Informer"
     }
   },
   {
-    "title": "Orlando doctor links years of gaming to success in robotic surgery - WFTV",
-    "description": "Orlando doctor links years of gaming to success in robotic surgery  WFTVOrlando Health Expert Dispels 3 Myths about Robotic Surgery  HealthLeaders MediaCould Video Games Help Train Future Surgeons?  Orlando HealthFrom gaming consoles to surgical robots: The future is closer than you think  Philenews",
-    "published date": "Thu, 10 Dec 2026 15:16:13 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVVTSXRUTFVWWFVyZjlaUElSRVIxbTg1Ukd5T1pwa0Y0NWRUeVUyME1WV1BFXzhDOW5CU2V3RnY5VjhQdmpkN2xpdlBMT3dEN3hwdWtzSnF3dHBPb2xMQkFoSXZZVTFUX3kzNy1JNGtTdDJxODlPR3l3a2NwX2p4d1BzZXRzUTB5UDdIdHBJSE9NNmc3TkVGR1dNdnhXQzBvLXlwaUFuaGp2QUVPOWtNZWVubFRmWEls0gHMAUFVX3lxTE5WSnVTM0tfM0hmcnhwdnNialdmQ1ZsM0xER01FU3NxY1RSXzJscHlKNGZCRnlVd1RBc2hMNDR4SVp5VEQ3czNEbE5FRDE1UGF3cnBkVS1IZUtpQVNPT3ZDMTIydk1iZUhMZ3JEa2RwbERXVE12Y2FWbmcycVFSZ3dyNU9EZXJJd1VpbFk2aEFXUkZqWDN0Zm81aHFGZE82YldMR2pxM0wtcWxnY2tkNmUzMlRRd3VyV2xhZEszREthb1hGcjV2NnNfaEtFUA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "‘Big Walk’ Dev Mentions Palestine And Boycott Xbox During Game Awards Win - Forbes",
+    "description": "‘Big Walk’ Dev Mentions Palestine And Boycott Xbox During Game Awards Win  ForbesMicrosoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’  VarietyMultiple devs call for free Palestine at Game Awards, bucking years-long trend  Game DeveloperHouse House confirms it pulled Untitled Goose Game from Xbox  The Verge'Untitled Goose Game' creator calls for XBOX boycott at the Game Awards  Windows Central",
+    "published date": "Fri, 11 Dec 2026 08:52:40 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTh3ekpZb2Q3SEl6UmFtd3NwNVdURVFxRmRhUlN6MzBRdEVLbTktRzdxbjJzRXM4OEFNNU5WaEFQOEtLVnByMHJzXzRUSnZMdnJSXzhLLUs1R3JiU3oyVHZ4ZjVHTWNJMGhvOVdYTU1JMU40SllrdXczWUVmVzViVHItVlg1RXZHYnZXYU9NQ0d1TWF2R3ZOcnRFcDRhZVkwV2NLTlpmZTlnaXVRX1FuWkMwSFRRQzM2Yjh2T0hZUWpBdVk?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.wftv.com",
-      "title": "WFTV"
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App - Bloomberg",
+    "description": "Popular AI Agent Instinct Expands from iMessage to Android and Own App  BloombergInstinct brings its AI agent to Google Messages with RCS support  TechCrunchInstinct’s Noah Shinn on releasing an app and partnering with Google  Sources | Alex HeathInstinct to launch its own app beyond iMessage, supporting Telegram and Signal  디지털투데이Instinct's Noah Shinn Says Brands Will Bid for Your Assistant's Attention—Not Buy Your Search Results  BigGo Finance",
+    "published date": "Thu, 10 Dec 2026 20:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVF93anJSVmo3NTJKemdZeUtYMFNaMkJRbHB5UTk3RDNmREVuQjY2VWVwRE01NU1uWHlsVHY0WmRuQ190dGk2SmY5cGJlamNKU1NWdGNDNHJRQV9jSGdOa3FWOVE4aUxuNlY0bmJpV2RyazBlNjZWV1YzaXp5b0N4ZjFCRThQLTh2RFpXalJ3ZlJIcUtEeGFjQXRmaUFpVTMzc2NaV0dUeDZtNmo5bDNTNTNZS0E0Tkxxem1TcmdR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.bloomberg.com",
+      "title": "Bloomberg"
     }
   },
   {
     "title": "5 Biggest Problems In GTA 6, Ranked - SVG",
-    "description": "5 Biggest Problems In GTA 6, Ranked  SVGHow GTA VI could fix the gender gap : The Indicator from Planet Money  NPR“Grand Theft Auto VI” Is All About Love  The AtlanticGTA6 is part urban dystopia, part utopia  Fast CompanyShare of the Week: Grand Theft Auto VI  PlayStation.Blog",
+    "description": "5 Biggest Problems In GTA 6, Ranked  SVG5 Biggest Missed Opportunities In GTA 6  SVGGTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades  IGNShare of the Week: Grand Theft Auto VI  PlayStation.BlogBack On the Road With GTA VI  The Lovett OnLion",
     "published date": "Thu, 10 Dec 2026 23:00:00 GMT",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KbXNCYnFvcmk1bFhlbXNoaE0zTDVJU0tyNnpmalhCZE9fcWEzVkl1WXNiRzRfeGxLeUdRcy10eFBoWldDMnJIeks5bExqUDJrWHU2a3Y1b2dvY0g5ZWVHRnNwUjFtcXFyQkE?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -260,9 +160,39 @@
     }
   },
   {
+    "title": "Path of Exile 2 Steam player count set to top 578K record after 1.0 release date - Notebookcheck",
+    "description": "Path of Exile 2 Steam player count set to top 578K record after 1.0 release date  NotebookcheckPath of Exile 2 Beginner's Guide for 1.0  MobalyticsThe Dagger Shadow Leveling Guide for Path of Exile 2 Conquerors of Wraeclast 1.0  MaxrollPath of Exile 2 1.0 Review So Far  IGN25 beginner's tips to help you thrive in Path of Exile 2  Polygon.com",
+    "published date": "Sat, 12 Dec 2026 00:16:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3RudTR3YVBTb3JNS2JLd0JUYnJfTXM1X0ctVXZVaTNzbEZkTml0aEVFM1JRUVZxeWpKM0tDYXZxTjRpcWFYVVBsYkZmY2U0azBTOV9EUEV4NG9MVWdFSThEaXFVSGVkRFFqSXlaREozaE1RVTkyOXZ2UUlaY3Nibk9VR3NqTFdFakFwWWVCN2ZXeDQwNDBhT2kzWlMwYXdSaEJrMVlDYThJOTFseDBfSERvZjVXRWtSek1NVVo5cEx2aVU?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix - MacRumors",
+    "description": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix  MacRumorsApple HomeView Adds Support for ChatGPT, Gemini, Claude with 27.3 Update  PCMagThe HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude  The VergeiOS 27.3 adds brand new app icon in RC for unreleased Apple app  9to5MacChatGPT, Claude, and Other AI Apps Coming to Apple HomeView  MacRumors",
+    "published date": "Thu, 10 Dec 2026 18:54:41 GMT",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81TzkzSHkyVTQxSlNzWm1CTXRudEg1bmZxa25aMGRISEF3ZEx6S05xU18zWVZhWEVxQUwyMWxKN2gxRHdKUVlwX3pjMER5SjZCenNMVl81NHl0SENaNHBYWEJmUkpjQkx5R2lWLQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.macrumors.com",
+      "title": "MacRumors"
+    }
+  },
+  {
+    "title": "Nintendo Switch 2 The Duskbloods Limited Edition revealed, game getting collector's edition and amiibo - Nintendo Everything",
+    "description": "Nintendo Switch 2 The Duskbloods Limited Edition revealed, game getting collector's edition and amiibo  Nintendo EverythingFromSoftware’s The Duskbloods launch date announced at The Game Awards 2026, coming exclusively for Nintendo Switch 2 on March 18, 2027 - News - Nintendo Official Site  NintendoFromSoftware's PvEvP Multiplayer Action Game The Duskbloods Gets Trailer and Launch Date at The Game Awards  MMORPG.comThe Duskbloods gets Nintendo Switch 2 release date, new trailer  Nintendo EverythingNintendo reveals surprising new Switch 2 hardware that's for the goths  Polygon.com",
+    "published date": "Fri, 11 Dec 2026 16:59:35 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZW9UODU0b3N1b09fM2xzbmNmU0xmUGhwSS1QUHZMT2ZPRWtSZHMyNTN5Vkw4ZUwzbmdCRldyMTgtd2g1NFR0eVkxZUFNODhmNS1Edm94RjRITmQ2bnRWMGRUS0lvUTFCRnVPcGg1blBVb2F6N1VKbmdOS0ZuZ21xNU5abjlmWDY3RS1XLVM3NFpBcG90eWItTVYwMVpYbE9HQkRPZGpLdW8tV05aT3RaY3RXUkV1QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://nintendoeverything.com",
+      "title": "Nintendo Everything"
+    }
+  },
+  {
     "title": "Pokémon GO December 2026 Community Day PvE Tier List - Pokémon GO Hub",
-    "description": "Pokémon GO December 2026 Community Day PvE Tier List  Pokémon GO HubRewind the Clock During the Pokémon GO December Community Day 2026  Pokemon.com8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids  Pokémon GO HubPokémon Champions Celebration Event 2026 in Pokémon Go  Eurogamer.netPokemon GO lights up Bristol with a shiny weekend and a meteor hunt  The Bristol Edition",
-    "published date": "Thu, 10 Dec 2026 13:25:08 GMT",
+    "description": "Pokémon GO December 2026 Community Day PvE Tier List  Pokémon GO HubTransfer Pokémon from Pokémon GO to Pokémon Champions for Fun Rewards  Pokemon.comPokemon GO lights up Bristol with a shiny weekend and a meteor hunt  The Bristol EditionPokémon GO's Season of Daydream Destinations' Pokémon Champions Celebration Event guide  Nintendo WirePokémon Go December Community Weekend 2026 event guide  Polygon.com",
+    "published date": "Sat, 12 Dec 2026 05:57:56 GMT",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV3dHeTRMNzR5eVlqX0djN01CNW9JYzRYYUg2LWxtMFktQ1ZHZE16MHVDYlBVWHFwRUh3UWlZRDU2OXhadkdDX2VJalhWSHVSc2U5SGZCeGhfVGRvai1sUUdVa1dMeHNKZXZJMTF6b1U3aHU4X2NuZUFjdS1iT3YtWXNhRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://pokemongohub.net",
@@ -270,8 +200,128 @@
     }
   },
   {
+    "title": "Update: First Trailer For Star Wars: Knights Of The Old Republic Remake Officially Released After Leaking Earlier Today - Game Informer",
+    "description": "Update: First Trailer For Star Wars: Knights Of The Old Republic Remake Officially Released After Leaking Earlier Today  Game InformerStar Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview  StarWars.comStar Wars: Knights of the Old Republic Remake Dev Clears Up Xbox Game Pass Confusion  IGNKOTOR Remake’s TGA Trailer Didn’t Reveal The One Change It Needs  GameSpotStar Wars’ Biggest Reboot Officially Reveals First Footage  Collider",
+    "published date": "Fri, 11 Dec 2026 04:07:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHVPOWt4SEJlS3haRTZUMTFYMXlibXNVRTh6aVZFNU9QRjFteVM4TUsxalFxaU94Y3lVc2FVaXlnUnlQOEtFTVlHT01PUUEyV0tNcWVQeHlLenBPTkFQYWJySmIwWWl1eWltVElESlNZX0FhZ2o5M0ZsOHZaRUJWMlVsUFpIcGFTR3dzNTdGU3c4R01WbnVaa2NvT0ZKaUhibEYtMnFtWC1RNDhLUG9EWXRKdDc2dmxMQzdB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://gameinformer.com",
+      "title": "Game Informer"
+    }
+  },
+  {
+    "title": "UW researchers build a tiny helicopter, as light as a paper clip, that can lift 4 times its weight - GeekWire",
+    "description": "UW researchers build a tiny helicopter, as light as a paper clip, that can lift 4 times its weight  GeekWire",
+    "published date": "Fri, 11 Dec 2026 20:19:11 GMT",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWUJmS0NDWkRORWk0TlVhUkQwVUFwTzVUb2hQZHlxMWZZaGVFU1Vyck0zZml3SDN3TjVXdXZZOWtVdjNZSW8tUHQtd1A1SGdTaUEyWDh6eU1PekY0dHVjZDJtSzlzZU5HMDF6RXMzVjZGTnVrdWhSU0p2RUhMdWlBaGZMejA0VTNrakp3akc3Q3lsRnZlSGNNMnowdzB4bXA5VlRLdnVqMmNraEU5YTRJQVBKenFQYXZfWGtaTTNvT0NWLTVaUUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.geekwire.com",
+      "title": "GeekWire"
+    }
+  },
+  {
+    "title": "Gen Z is leading the physical media sales boom — here’s how to store vinyl, CDs and DVDs - NBC News",
+    "description": "Gen Z is leading the physical media sales boom — here’s how to store vinyl, CDs and DVDs  NBC News",
+    "published date": "Fri, 11 Dec 2026 20:00:16 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVZPLWlqV3hnUnh2eG9HNVpidnFlTmczeXBxTEF0RGdteFFLa09aZlp2SFVKRFA2aS1KdnlTTVZla2tCbXZaU19TWEx0OWhTZ2JPZ1ZjdUxoWHpVcG90VDhqeFF5SkFHaUN3aC1kMHhXQzh5VTBNY2tzWjYzcXh2eW5TZHo?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.nbcnews.com",
+      "title": "NBC News"
+    }
+  },
+  {
+    "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21 - XBOX Wire",
+    "description": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21  XBOX WireForza Horizon 6: Racers Paradise Coming January 21  Forza.netForza Horizon 6 Reveals Huge Expansion With New Area, Cars, and Open World Activities To Explore  VICEMicrosoft Announces New Spyro Game and Forza Horizon 6 DLC at The Game Awards 2026  Thurrott.comSung Kang Is The Island Big Boss In Forza Horizon 6's New Okinawa Expansion  Motor1.com",
+    "published date": "Fri, 11 Dec 2026 04:05:29 GMT",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDJjV2xvc1F1ZVJ0YXdjNEZ0UldzbmJQX1NXVE1iMmdHcnlybUJ6V0U5WFJYdVBEWTE2RmZlN1VRX0NjaE9hVGJxTlBzeFl1aEtZaGZLQ0lKaFFJTWJoanJiRHJfcnVrV3NWZ3d4NU9QWEVzbFV3Q1VZRHljRkNlcNIBhgFBVV95cUxNdG51YndWbEhSeUhlOHJiREtTWnZGU21PbGhyUXMwZ0dHU3Y0dUN0RnpWVE91TWZSUW1nTzkzRkE4Z0hHYTAyX2t6VThSTlZmYjZ3cFhhZXg1VjdUWS00R1RQN0trNThSdkgwU1Fma040R2l1SFhzMW00bVR3bmdwdFdqRzVSQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://news.xbox.com",
+      "title": "XBOX Wire"
+    }
+  },
+  {
+    "title": "This is Microsoft’s new Windows 11 wallpaper - The Verge",
+    "description": "This is Microsoft’s new Windows 11 wallpaper  The VergeA new collection of Windows wallpapers, designed for you  Windows BlogIt looks like Windows 11 could gain support for dynamic themes soon — newly discovered dual-wallpapers suggest time of day based theme switching  Windows CentralMicrosoft shares two new free Windows 11 themes & wallpapers to download  NeowinMicrosoft Store Gets Bloom-Inspired Dreamscape, Horizons, and Surface Wallpapers  Thurrott.com",
+    "published date": "Fri, 11 Dec 2026 18:10:38 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUVTVy1TNmRTb0Z4ZG95NGFtcVJuMU5idG85SFo2WTlESTlBVFZIemhsZ3VnNEFlTzc2ZUtHUnhNVGRJQklpckFSb05RUkFVWGhGTWxtVUtRZVQ4ZU5Fc2hKc3FqU3c4emN3UXNnLUg1cE96cjloUU1EbnE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.theverge.com",
+      "title": "The Verge"
+    }
+  },
+  {
+    "title": "The Internet Reacts To The Game Awards 2026 - Kotaku",
+    "description": "The Internet Reacts To The Game Awards 2026  KotakuThe Game Awards showcased an industry taking no risks | Opinion  GamesIndustry.bizPoll: What Was the Best PS5 Announcement at The Game Awards 2026?  Push SquareThe Game Awards Reinforce Music’s Crucial Role in Video Gaming  Digital Music NewsThe Game Awards As Viewed By Player 1 and 2 From The Comfort Of Two Different Couches  NAG",
+    "published date": "Fri, 11 Dec 2026 22:00:54 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Zek1QVnpiN3ROYm5KcnJjUDdGenZaUGlTWFVCWlE2Q3h5cFMyQnpjQTlXVXJBREcyS05mYmtNRE84STY1NHl4ZG1qQzhQdl9qazl4UjctMDBIOXIxZHV1MDQyeHQ5Z3J1Yi1zSFNrNXJPOHRwVzVKQU0wTzFDZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://kotaku.com",
+      "title": "Kotaku"
+    }
+  },
+  {
+    "title": "Kingdom Hearts 4 Gave Sora A Fursona, Ensuring Millions Of Furry Artists Remain Employed - Kotaku",
+    "description": "Kingdom Hearts 4 Gave Sora A Fursona, Ensuring Millions Of Furry Artists Remain Employed  KotakuDisney Games Debuts New Trailers for 'KINGDOM HEARTS IV,' 'Star Wars,' and More at The Game Awards 2026  The Walt Disney CompanyKingdom Hearts IV Teases Visits To The Haunted Mansion And Zootopia  Game InformerNew Kingdom Hearts IV Trailer Stars Vincent From FFVII  SiliconeraKingdom Hearts IV Gets Release Date Update at The Game Awards  VICE",
+    "published date": "Fri, 11 Dec 2026 04:47:15 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDdPN3pYOVVmZ2lsOVA3clBTcE04WEl6VDNTMVNreWdIbk5hMURWaHdBRVpPYjQ1VWhvX0NXUTA5dVg3YVBGNHZpWktGd2Vld1kxV3dWS1JWaF9YLXBUdm9td2tJdlRYZjhNQU02SDBPUFRreXRod0doYWE4TjJVWnlORm9qNjh3a1oxTUpIaE5xVG41cXBKdE84RlJ1N3dDeFA2RmpyQ1lBNnN5YnBaazJ4SThSbDhT?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://kotaku.com",
+      "title": "Kotaku"
+    }
+  },
+  {
+    "title": "The ‘GTA 6 Online’ Release Date Is Further Than You Think, Report Says - Forbes",
+    "description": "The ‘GTA 6 Online’ Release Date Is Further Than You Think, Report Says  ForbesSee more headlines & perspectives on Google News",
+    "published date": "Thu, 10 Dec 2026 13:07:30 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3FpbGUyR0lGblFVOW5zZ3JSNzlzY2Y2YXJfY1NKMnZ5cXpDWHg4Ylo5SlBiNVRXc1BCb3ZNS1FRMjRBYkw5T0twZDJVN1BfSTFJclJqQUR3ajFlc2M3SVZxNk9veGRsMGRKYkl6bXQ1V3dpSTJRSVFhYXYtYTFySm5rT2FmcFhIQjZQRzFpbk9tQ25DRkI2S1FLX0xYREhfc2R5SzhjanF6b1dtTUR6dnZjNGcwUDRpNXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "A few of my favourite things 2026: Alex Hunt - Escape Collective",
+    "description": "A few of my favourite things 2026: Alex Hunt  Escape CollectiveBikeRumor Editor’s Choice — Jeremy’s Favorite Bikes and Gear of 2026  BikeRumorNine Bikes, Nine Lessons  BIKEPACKING.com2026 Editors’ Choice: My Favorite Cycling Accessories Tested This Year  Bike Magazine10 Things I Loved in 2026: Mike Kazimer  Pinkbike",
+    "published date": "Fri, 11 Dec 2026 00:30:17 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nQms1RG1PcXhPOHhzNmdLZDExS0hxcUg5RTZ2eVRmWkFINnBvNHI1MlVPZmtXaWFYeGpKX2NBWlV0bF8yY1lZQ1BHNWNYSFo4RUxfeFRfUXdQeGNvNlJ3V2dKbVpHdERaQzcwMkZOS3lTLW9kU21tZmdjQ1IyQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://escapecollective.com",
+      "title": "Escape Collective"
+    }
+  },
+  {
+    "title": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman - Variety",
+    "description": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman  VarietyInjustice 3 Announced And Features Static, Constantine, Beast Boy, And More On Its Roster  Game InformerEXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details  Insider GamingInjustice 3 Trailer: Every Hero and Villain in the DC Game  IGNInjustice 3 Officially Announced With Reveal Trailer and April 2027 Release Date  VICE",
+    "published date": "Fri, 11 Dec 2026 04:10:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelhoT19fd0Q1Slo5ak5WNXZjWWxMZ3oteE11NkFYX25lQjRkdHdUbTV5akVxd3VjazFpU1dJcjZSdE9YS0g5el9nbUZFVzBkUnpQRUlBZlEyS3E0NkNUX21tckh3VXJRQ3lYN1RCZ0FpNUFlTXh3VmFlaVI4cEtvMGdiWmVodTBGLUFERnVVZW1oLUd1V05URTZZZmxseG44VTZDX3RzQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://variety.com",
+      "title": "Variety"
+    }
+  },
+  {
+    "title": "Grand Theft Auto Steals Retirees' Hearts - Newser",
+    "description": "Grand Theft Auto Steals Retirees' Hearts  NewserAt 82, Jacqueline Found Her Sea Legs in GTA 6 on Her First Day With a Controller  GTA BOOMGTA 6 Has Taken Over a Retirement Home, And Grandmas Love Jason  DualShockersGTA 6 Has Taken Over This Retirement Home: 'I Didn't Think That Playing This Virtual Game Would Make Me Forget My Movements Of Sadness'  KotakuGTA 6 Finds an Unlikely Fanbase in a French Retirement Home, and They’ve All Fallen in Love With Jason  IGN",
+    "published date": "Fri, 11 Dec 2026 18:38:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkxRTTdlQnp4VmxMM19ZWm90VE01WnVIeDByMEZ4NzdOcmFnZktXYVFhTmtndnA5d0tYbFd3TXJnR2RsLTdnejNQRkFjWnhDSzBSeVR5OEpaS3dLWlIybk51Zk5ybkJXdy1ENENlZnh5alo2VEpPU2VxZmltVTF1SlE2VkRudGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.newser.com",
+      "title": "Newser"
+    }
+  },
+  {
+    "title": "Armored Core: Prisoner's Vigil - FromSoftware Provides New Details - IGN",
+    "description": "Armored Core: Prisoner's Vigil - FromSoftware Provides New Details  IGNPlayers Fight Together Or Alone In ARMORED CORE PRISONER'S VIGIL, A New Entry In The Franchise Coming 2027  Bandai Namco Entertainment AmericaArmored Core Prisoner's Vigil Brings More Mech Action In 2027  Game Informer‘Armored Core Prisoner’s Vigil’ Is Apparently Not Tied To ‘Armored Core VI’  ForbesFromSoftware Reveals Armored Core Prisoner's Vigil Game for 2027  Anime News Network",
+    "published date": "Fri, 11 Dec 2026 14:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmRsQm9ySVFzVzVkcHFhOEx0ZTlyUGptTjdqRVh5ZFRwX2o2MFFOR3ZJQTB6Vk13ZjZLblJfdHBtaXg2RGNfTDdNbGV4MUZQc1V5R1gyMEZDQXdqMG1kajZfak5keDJVMzlWaTJEdDBEMzgzU0k1WjA1aDdGRjZxR0hfZS1KU1hfWno1c0NsYkFJd3k1Tk5YVHgzREhkUWx6?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.ign.com",
+      "title": "IGN"
+    }
+  },
+  {
     "title": "Tales of the Abyss Reprise Game Announced for 2027 (Updated) - Anime News Network",
-    "description": "Tales of the Abyss Reprise Game Announced for 2027 (Updated)  Anime News NetworkA Masterpiece Remade After 20 Years: 'Tales of the Abyss: Reprise'  Inven GlobalTales of the Abyss Reprise Remake Will Come Out in 2027  SiliconeraPS2 JRPG Classic Returns in Stunning Remake  DualShockersTales of the Abyss Reprise Announced For Nintendo Switch 2  Nintendo Insider",
+    "description": "Tales of the Abyss Reprise Game Announced for 2027 (Updated)  Anime News NetworkTales of the Abyss Reprise Remake Will Come Out in 2027  SiliconeraA Masterpiece Remade After 20 Years: 'Tales of the Abyss: Reprise'  Inven GlobalTales of the Abyss Reprise announced for Nintendo Switch 2  Nintendo EverythingTales of the Abyss Reprise Will Reimagine A Classic For Modern Systems In 2027  Game Informer",
     "published date": "Fri, 11 Dec 2026 01:22:03 GMT",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXNKMTVqZi15Ujc4Yk5xd0hnM0diYXZ4OHdsTk1IUy1QUy1SVlhUYkRDS21mQ0Uta1lKVTlZdEx6SlBMVTYzSEsyNjdKeW9LWG5zQUlmOTNGREltSHU3NVRzUmt6VDB4d09OLU1ldC1JZHdoaktkZEZkbHdkTjFZM3FkVnEzNzFjckg1azF0XzFJS19lb0trcjdicXV6YnJfRWExN2J3eC10ZTg?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -280,18 +330,8 @@
     }
   },
   {
-    "title": "God of War Laufey Trailer Features More Kratos, New Characters, and Colorful Combat - IGN",
-    "description": "God of War Laufey Trailer Features More Kratos, New Characters, and Colorful Combat  IGNGod of War Laufey’s new Story Trailer showcases Faye’s deadly magic  PlayStation.BlogGod of War Laufey Trailer Reveals New Story and Gameplay Footage  Game InformerGod of War Laufey Is Pushing PS5 Hard in 6 Magical New Screenshots  Push SquareGod of War Laufey Trailer Sets PS5 Release Date for May 20, 2027  A 90s Kid",
-    "published date": "Fri, 11 Dec 2026 02:31:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOTBfZ1c5T294cHM5d3JycVFCLUEtSnpGbGpOTUo3TzFjRDVoTUE2UDVMX3BvUno1M3AtZlFvNF93elNZM0o0SWRQLV9tYjhFTGZ6bUZhYTBpeEhDR0hoUHczMnBjRmJRMUJqUy0xM2dvRUgzSzJxUGJPZ0FETkQyLS1SVWc4dDlHRzctanFfRUp0U2hoencyMVN6X0JIN0p2Z3JzYmlGQmZ5aHRTOGo4?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.ign.com",
-      "title": "IGN"
-    }
-  },
-  {
     "title": "Chris Redfield Returns In March Resident Evil Requiem DLC, Anthology Series To Follow - Game Informer",
-    "description": "Chris Redfield Returns In March Resident Evil Requiem DLC, Anthology Series To Follow  Game InformerResident Evil Fragments Announced, a New Animated Anthology Featuring Every Mainline Game From Zero to Village  IGN\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist  Nintendo LifeResident Evil Requiem unveils Echoes of Spencer DLC  Nintendo EverythingResident Evil Requiem DLC Release Date Revealed By Capcom  VICE",
+    "description": "Chris Redfield Returns In March Resident Evil Requiem DLC, Anthology Series To Follow  Game InformerCapcom Is Expanding the ‘Resident Evil’ Universe With a New Animated Anthology Series  Bloody DisgustingResident Evil Requiem Game DLC 'Echoes of Spencer' Revealed for Release on March 19  Anime News Network\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist  Nintendo LifeMappa and Wit Studio Officially Face Off in New Resident Evil Anime Releasing in 2027  IMDb",
     "published date": "Fri, 11 Dec 2026 02:58:00 GMT",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYjN3LXcxX19iTGR5S2lWOTNyVUlNZER2VGpfUFl3alZDSnpGZ1p5Nlc3MkJxQUVlbHdFeUlONjRiSDR2LV85eHM2LXNXNVlYYUxjbXVFSlVmYUhrVkR2TER6SUdvanJ5TTJndGtITzFOVUVSU3pEak1LRFM4TXFNbkJ2SkN1b0h3eHhyU2FLNTd2clNPSzU3YlZJMy13TUFFbWhaUDkxTjItSlhJa0RKczJhTGQ2TXRiMlBWLQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -300,108 +340,118 @@
     }
   },
   {
-    "title": "Capcom announces Ace Attorney: Next Chapter for Nintendo Switch 2 - Nintendo Everything",
-    "description": "Capcom announces Ace Attorney: Next Chapter for Nintendo Switch 2  Nintendo EverythingNext Ace Attorney Game Officially in Development  CrunchyrollThe Next Chapter In The Ace Attorney Saga Is Officially In Development  Game InformerNew Ace Attorney: Next Chapter Game Appears at TGA 2026  SiliconeraCapcom’s Latest Series Entry Dead Rising Wreckoning Confirmed for Release in 2028!  AFP.com",
-    "published date": "Fri, 11 Dec 2026 07:03:33 GMT",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM21WNGRCeTJxSmR5ZW5WUnhOOGIzTzd1NUYzanVEMUNUMjdqa0kxVThJRl8ycjVlQkxod195d1dNbGZIOGlGeGlHbF9iWGMyb2ptV0h1aTdNSkIyOWVYdUlzcEJFZkE1UjZoYVhyaUtkQzBxbkh0MUU4ZW9NcXk2anVtUDFza1owNF85eERZOHd1bW9MNGtwY25RdjI?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "[1.0] Chayula Trapper League Start - Mobalytics",
+    "description": "[1.0] Chayula Trapper League Start  Mobalytics",
+    "published date": "Sat, 12 Dec 2026 03:53:10 GMT",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdnNFZEZCR21vNFBOd3RBYVFLbWNzM2dTbXBDQVlLMWVjQkQ5dzN6S2RCU3Nvd1hfQXlOeF9NWVhpTl9oX2ZjU2VTcWhROWFkekl6VVhJYU1vOHdfZEpCOHd4UkFSMUN6SUx5NWVLVTNxTDhKYnprTmpFQXFsUVU?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://nintendoeverything.com",
-      "title": "Nintendo Everything"
+      "href": "https://mobalytics.gg",
+      "title": "Mobalytics"
     }
   },
   {
-    "title": "Forza Horizon 6: Racers Paradise Coming January 21 - Forza.net",
-    "description": "Forza Horizon 6: Racers Paradise Coming January 21  Forza.netRace to the Top in Forza Horizon 6: Racers Paradise, Coming January 21  XBOX WireNew Forza Horizon 6 Expansion is Set on Okinawa, Introduces Free Underglow for All Players  IGNMicrosoft Announces New Spyro Game and Forza Horizon 6 DLC at The Game Awards 2026  Thurrott.comXbox reveals Forza Horizon 6: Racers Paradise, an island getaway with a Sung Kang boss race  Digg",
-    "published date": "Fri, 11 Dec 2026 04:18:56 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55MExKakZuUFBZWi0xendRS2dLWHlvaHUtUlVFRTRHZzVIUkkyNUJMMWM5WEpNR3M1MGhqaTFmQmRZUDhqdGwtRXZ3ZF9Lc1BwZHZqeHFlNURDS2JJTEhyYUlqWVk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch - GamesIndustry.biz",
+    "description": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch  GamesIndustry.bizGTA 6 Is About to Enter an Elite Club as Sales Hit 60 Million  Polygon.comPlayStation Store: November 2026’s top downloads  PlayStation.BlogScott Galloway: GTA VI Cost “About $1.4 Billion to Make.” Day One Paid It Back. Netflix Should Worry  TIKR.comGTA VI and the 90% Bet: Inside the Manifold Market on a Post-2023 Top 10 Game  shattered.io",
+    "published date": "Thu, 10 Dec 2026 14:03:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNkRHc1BuN0lwRWt4bTlyYUttZVZjTm9aSjNKOVV4V0RVYzVMVmpnRlRfSmU3MFVvajVtSWY2YUJvYmFzanBUSGhiNDFpRE13elhudGZwM09VVUZ6YW1ST05UUHJ2bEM1dlhUZXoybjA1amR0NXVPRlpvRDJZbDdRZklDd2E1c0ZrcWhyMXdRQVFWbDVjenFtem1GTGFYTVhiVVdXNS1QTmRsNlcxNUxDLUFLdDJGaS13bC0yQw?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://forza.net",
-      "title": "Forza.net"
+      "href": "https://www.gamesindustry.biz",
+      "title": "GamesIndustry.biz"
     }
   },
   {
-    "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App - Bloomberg.com",
-    "description": "Popular AI Agent Instinct Expands from iMessage to Android and Own App  Bloomberg.comInstinct brings its AI agent to Google Messages with RCS support  TechCrunchInstinct’s Noah Shinn on releasing an app and partnering with Google  Sources | Alex HeathGoogle Messages adds Instinct as another AI assistant you can text in the US  Android AuthorityInstinct's Noah Shinn Says Brands Will Bid for Your Assistant's Attention—Not Buy Your Search Results  BigGo Finance",
-    "published date": "Thu, 10 Dec 2026 20:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVF93anJSVmo3NTJKemdZeUtYMFNaMkJRbHB5UTk3RDNmREVuQjY2VWVwRE01NU1uWHlsVHY0WmRuQ190dGk2SmY5cGJlamNKU1NWdGNDNHJRQV9jSGdOa3FWOVE4aUxuNlY0bmJpV2RyazBlNjZWV1YzaXp5b0N4ZjFCRThQLTh2RFpXalJ3ZlJIcUtEeGFjQXRmaUFpVTMzc2NaV0dUeDZtNmo5bDNTNTNZS0E0Tkxxem1TcmdR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it - Eurogamer.net",
+    "description": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it  Eurogamer.netNew Promo Card Included With WotC’s Next Video Game  Star City GamesMatthew McConaughey’s New ‘Interstellar’ Replacement Debuts First Official Trailer  ColliderExodus Gets Another Blockbuster Trailer Ahead of 2027 Release Date  Insider GamingEXODUS Debuts All-New \"Who Lives Forever\" Trailer at The Game Awards, Free Demo and Pre-Orders Available Now  http://newsroom.hasbro.com/",
+    "published date": "Fri, 11 Dec 2026 02:08:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01NzVodXlaZ3lMaXFKR1pDYTY0MFA4dmdFRl8zMTNfSWIxTzh4Tm1rTm8zZ1NTeUtKZnhYUHl6XzViTXVPaVRYdy1BV3p2NWExbHR4OFNubDlfd0syam12YlpWOUtNMURFV0NxLUg4R2JPcXpJNFZkOQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.bloomberg.com",
-      "title": "Bloomberg.com"
+      "href": "https://www.eurogamer.net",
+      "title": "Eurogamer.net"
     }
   },
   {
-    "title": "Supply chain report claims there will be four iPhone Pro models next year - 9to5Mac",
-    "description": "Supply chain report claims there will be four iPhone Pro models next year  9to5MacNext year’s iPhone Pro models will have two unique designs, per leak  9to5MacApple Could Sell Both Curved and Flat iPhone Pro Models in 2027  MacRumorsThe iPhone 19 Pro could save Apple from the embarrassment of a failed anniversary model  PhoneArenaApple iPhone 20 Pro (Max) said to launch in two designs, anniversary look will cost extra  Notebookcheck",
-    "published date": "Thu, 10 Dec 2026 13:06:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUVqNktWRzk1U3ZicHg3VmNjTXhTcEhtRVl4T1hWd19BYkVwZ3dpMTY0UXRqNks4ODRwTU9aZDVNaE1xNnVwSjRlLTh0ZmEyMEZPTnE0UTVZR0FkUUoxOTdZcHVQZU0td29vdFlPNUlNaFFiV1o5S3UyekZCRG1tcWxVR0tYYm5HaVZNVHl2akk3OWNMMkU4Q1l4a1paa282UlBwaHVBTHI?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Omnislash and Knights of the Round Table Return in Final Fantasy 7 Revelation, Alongside Advent Children's Kadaj - IGN",
+    "description": "Omnislash and Knights of the Round Table Return in Final Fantasy 7 Revelation, Alongside Advent Children's Kadaj  IGNTHE GAME AWARDS 2026: NEW FINAL FANTASY VII REVELATION TRAILER AND COLLABS WITH FORTNITE HONKAI: STAR RAIL AND STREET FIGHTER 6 REVEALED  Square Enix Press HubKadaj Debuts in FFVII Revelation TGA 2026 Trailer  SiliconeraFinal Fantasy VII Revelation details The Forgotten Capital, new Limit Breaks, and more  Nova CrystallisNew Final Fantasy VII Revelation Highlights Cloud's Struggle, Advent Children, And More  Game Informer",
+    "published date": "Fri, 11 Dec 2026 11:48:11 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkpGMXdNTTI2YWxUR2NlZmJQQWhvbEdlakhSX1hjcmtnVURYVDVkNl91Zk5QVF9lbFVOZHdYMVZVdlVIQnQ2SjhIX1VfT3htZzVMMXhCcWRHaE83bDhmMmVUT0QzUVk5NzlVSDNoUWNWdnVkU2xQNTZicHJtemZpdUVGOEVNWWk0aXg3bGtTWWRyX09OcU12cXB0SHlxaHNWcU56ZWp0SGxaVlU?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://9to5mac.com",
-      "title": "9to5Mac"
+      "href": "https://www.ign.com",
+      "title": "IGN"
     }
   },
   {
-    "title": "Free Play Days: Try These Xbox Games For Free (December 10-13) - Pure Xbox",
-    "description": "Free Play Days: Try These Xbox Games For Free (December 10-13)  Pure XboxFree Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More  XBOX WireEA Play's holiday calendar: 15 titles, 14 days and the usual 10% off  PPC LandXbox gamers can play EA Sports FC 27 and UFC 6 for free this weekend, no Game Pass needed  GAMINGbibleEA SPORTS Week Returns to XBOX  GameDev.net",
-    "published date": "Thu, 10 Dec 2026 14:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUo4Tk1ZTnBwUW1fVkktRlRubC04VWFrT3Z1Rzh0WEktcHRBRXBrRnNCUmVPVmRfN3kxM1c1Q19BMk9VcWcwZHY3TENFRWphU0JTQnlUczFpUFE4U2JleDMzMmlOMnlfOEpxUjdpYk1YWUdVeENfMnpqQk8zODlLWDNTV2MtQ2JKcEs2dldzVHk3dENKcGFVNFozSFJ6dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "God of War Laufey Trailer Features More Kratos, New Characters, and Colorful Combat - IGN",
+    "description": "God of War Laufey Trailer Features More Kratos, New Characters, and Colorful Combat  IGNGod of War Laufey’s new Story Trailer showcases Faye’s deadly magic  PlayStation.BlogGod of War Laufey Trailer Reveals New Story and Gameplay Footage  Game InformerGod of War Laufey Is Pushing PS5 Hard in 6 Magical New Screenshots  Push SquareGod of War Laufey trailer reveals Faye’s Flora Magic, Wccftech reports  Digg",
+    "published date": "Fri, 11 Dec 2026 02:31:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOTBfZ1c5T294cHM5d3JycVFCLUEtSnpGbGpOTUo3TzFjRDVoTUE2UDVMX3BvUno1M3AtZlFvNF93elNZM0o0SWRQLV9tYjhFTGZ6bUZhYTBpeEhDR0hoUHczMnBjRmJRMUJqUy0xM2dvRUgzSzJxUGJPZ0FETkQyLS1SVWc4dDlHRzctanFfRUp0U2hoencyMVN6X0JIN0p2Z3JzYmlGQmZ5aHRTOGo4?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.purexbox.com",
-      "title": "Pure Xbox"
+      "href": "https://www.ign.com",
+      "title": "IGN"
     }
   },
   {
-    "title": "Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated - TechPowerUp",
-    "description": "Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated  TechPowerUpTake-Two's GitHub Takedown of Leaked 'GTA VI' PC Ports Confirms a PC Version Is Coming  Hypebeast'GTA 6' illegal PC port now reportedly runs on handheld systems  MashableAI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans  GamesBeatRemoval of Project Leonida - GTA 6 PC port and preservation  virus.hr",
-    "published date": "Wed, 09 Dec 2026 21:40:59 GMT",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGgtNmxuejZpNTdJQTFDZUpQS015cHc3VnlKVUt2S3k0NGdGdTUxazhCUWJvR3lWRHdDcFgyWEJ5MVNWS3RBdnlFTWVQeU9Vb2dtSHR2d0NHQVFCT3lVdmVyd0JDRFpFcXcwVWdhNzczUjYybHFheHl4U3dOUXdaak1DU3hOcEMwVUpFTDdxRk5LRjA3Tk0zX19YUHI4b2thaVhhZFZoUk1jejAwZHZ1WdIBtgFBVV95cUxOcV9PdVlXVzhOaVJrelZsekh6WWNPYU45eTVEZmFGQ09KYVY2cFhPbmo5MVd4dVBhTUZ2VUh3UDlkZVpzbVhYNFJRQk1lWm01dnh5WDRoaFJiMkF5eWRLYXhSWjRIUzVldVVIdWFQbmNSdXpYa05VeDVJNlU3TnQ3X3FQcXZBTm9uODBod2hBam92QTJiOEMwUEl5ZFpCNm5KZW4yWTFYME0yTzFvS3kwem1lSEhXUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked - Lifehacker",
+    "description": "If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked  Lifehacker",
+    "published date": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaU5ZMjlsam5YRlg4RVYzNGY5akxPLXpHOFRQTWR2VVhUNXFmb0xoNlRHNUlTSnNmUHlYQ3ZYUUpwRUF2ZGZ4X3ZKUXQ4VFYzSFZqdnFRQ0dDcmZvYmxTbDJHZ3Z4UzA0dHJ1d0JlRnlSZElUOVhQZEhJclJxX1Z1cFFVWEdRSjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.techpowerup.com",
-      "title": "TechPowerUp"
+      "href": "https://lifehacker.com",
+      "title": "Lifehacker"
     }
   },
   {
-    "title": "BioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More - Game Informer",
-    "description": "BioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More  Game InformerBioShock: Legacy Collection Update Notes – December 10, 2026  2K GamesThe Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks  PC GamerBioShock Collection Receives Surprise Update, Now Enhanced On Switch 2  Nintendo LifeThree BioShock 'Legacy' Games Added To Xbox Game Pass, Complete With Multiple Upgrades  Pure Xbox",
-    "published date": "Thu, 10 Dec 2026 22:00:53 GMT",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmp1X09XY2JKNks4enVydzBnYkg4Sm12dU0zeHNLaUxxWmRZOVBfWUJXc3JQa3lnTGFPQnR6N3FKVk9mcjVCOTZLdm1vRzFRMFdLQmhhbTlpUDRMaUtRSERlMmRId1ozYTJGQlBsb29iMm1pZjFFU0laTGVLT1NlWS1hejF0UmpSeE9IVUs5bldVY1YwMkREOVNGNUVUWlhrWXlTcFcydEdIaHUzLXRVUWo3b3JzUU0?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "The Next Chapter In The Ace Attorney Saga Is Officially In Development - Game Informer",
+    "description": "The Next Chapter In The Ace Attorney Saga Is Officially In Development  Game InformerNext Ace Attorney Game Officially in Development  CrunchyrollNew Ace Attorney: Next Chapter Game Appears at TGA 2026  SiliconeraNew Ace Attorney And Tales Of The Abyss Remake Headline Winter Game Fest Announcements  Nintendo World ReportAce Attorney Development is Back in Session After Long Break  IMDb",
+    "published date": "Fri, 11 Dec 2026 04:16:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSkxheUhpQzZ0cDk4eU5TVS05WGE2T3BPdnhtaEFhdDJ6YVl5cHMwU1dPOE9BNFVNYVlpcWVBeXZFZTJGNzZheFpyVmxhRnRrSnY4X2xhVkk2MkxybnFmTE5sY1J5OUtCZDRER3N2RTZfQUJ4UE1fZWx0ZFI3WkdHX2UtYTdXdlFCZ0pfZVJxNWVNMkR0ZWVTa0pnbUQwZmdkVUNId0tILVNzeXVCckNHNXpDZVNjdw?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://gameinformer.com",
       "title": "Game Informer"
     }
   },
   {
-    "title": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
-    "description": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC  GematsuHazelight Announces Co-Op Sequel It Takes Another Two For 2028  Game Informer‘It Takes Two’ Video Game Sequel Coming in 2028  VarietyIt Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028  Nintendo LifeIt Takes Another Two is coming in 2028, IGN reports  Digg",
-    "published date": "Fri, 11 Dec 2026 02:39:53 GMT",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGdpSG5uRVhuUkg2Y2NMakVWSjFyVHIya0dHMGlUdUlhVmg4OGJwUEtVaE1mQUFVQ2lLTnJqUGcweEFWc3BmZWRKR1M1c0xBRGJ5XzJoVFhGS2N6U1c2Wk5LRlcwNWNfOE9vb241d0dBSkVLZjlEQ0RPa2NZb0xnU0YxMFgzRW9PSVdBQlZFZXFlTlNodmpWUEdnTjlBUnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "BioShock Collection Receives Surprise Update, Now Enhanced On Switch 2 - Nintendo Life",
+    "description": "BioShock Collection Receives Surprise Update, Now Enhanced On Switch 2  Nintendo LifeBioShock: Legacy Collection Update Notes – December 10, 2026  2K GamesBioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More  Game InformerThree BioShock 'Legacy' Games Added To Xbox Game Pass, Complete With Multiple Upgrades  Pure XboxBioshock: Legacy Collection update out now on Nintendo Switch, patch notes - new content, 60 FPS on Switch 2, more  Nintendo Everything",
+    "published date": "Thu, 10 Dec 2026 20:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmNhcDFyaFJPdEtVSUFzaXZEWGlmcWJNcU84VkZFdVgyUi1CMUh3VWFpQnlTUXlSS0ZlNnB4MnU4YzJFcmU0Nk1SU2V2LVQ4RnZDeWF4UThjUzl4LV9Od3ZDZ3YwMEhPbU5TcjcwQXFpTnBBU1FtWTVUQ0l2WVVOeE4zNGVKQWpQUFhPWHlyNE5oYngtRmZPaDhXZ0lfVzE2b0hPNS1IQUVoVF9wSEJHRg?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.gematsu.com",
-      "title": "Gematsu"
+      "href": "https://www.nintendolife.com",
+      "title": "Nintendo Life"
     }
   },
   {
-    "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again - The Verge",
-    "description": "Microsoft’s 25th anniversary Xbox Series X is available by invite again  The VergeCelebrate Avengers: Doomsday with XBOX  XBOX WireXbox Unveils The 'Doombox' Series X Console In Partnership With Marvel Studios  Pure XboxThis New Marvel Doctor Doom-Themed Xbox Controller Is Available Now at Amazon  IGNThe Xbox Series X25 is back on sale with limited supply for a chosen few  Windows Central",
-    "published date": "Thu, 10 Dec 2026 17:55:08 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWRnXzl5dzhJRElfdmRiRVFjdXFJbWcycTI5Y0lONGFpUWw5NndWc3k3Vjg1YklQNmRkRGVlcmdudnpYZzZ4eFBBdHZBckZoYV90MEpaczE2V0pTclNzNm1BbWlPWFBkSU14TUZfR3hMVUt3cUtFb2s2MEZDOFc3d2VsRzl3bXpTamowNDB6VjVDR3R0NUJhejllN2VycF81bmJ2WmpvQ1BrWkQ5YjR3U3pJMVVDcTJvR25mTEdLZVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Why I didn’t miss CarPlay while driving the Rivian R2 - Ars Technica",
+    "description": "Why I didn’t miss CarPlay while driving the Rivian R2  Ars Technica",
+    "published date": "Fri, 11 Dec 2026 18:13:47 GMT",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjRRMGJpV3VEeXNXUFA0SU5SUURQbGxwY0xvSmh5V09xaEJrbGVmYW9jOG5MVHBzLWxmUXJRdFNwbFhzQzFYTndPREN2eHIwek5tUEg2b04yVlRJUjFobWFqOEVZRHJXX0tCcThSWTl5YWNoNlBSQWFvenoyWnZ0aFh6cFNUYmJzOUR3RXU5S2dra192?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.theverge.com",
-      "title": "The Verge"
+      "href": "https://arstechnica.com",
+      "title": "Ars Technica"
     }
   },
   {
-    "title": "I went to a Stanford computer science class. The big question was what's left for humans to do. - Business Insider",
-    "description": "I went to a Stanford computer science class. The big question was what's left for humans to do.  Business InsiderStanford CS class asks: What tasks remain for humans in the age of AI?  FlipItMoneyStanford Trains Students to Program with AI Agents  Brief IA",
-    "published date": "Fri, 11 Dec 2026 10:01:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVAxTlUzZWFLWURRd2F6YnYwM00tVUFiTktZcXQ2dWRJQ2hKSFRTSWJ1YWhhYlZNYkFabjVZSzRFNlFSUklBVDNOa2RzcS13UFVRZUdMYlgwYmxhUlBoY3daUVhaN0UwWkgyaXVuak9ja0U2cEVKbXc5Y012cHFiVDctaFFQMVg3NFZwbllBU2ZsR05yRVlZQzhB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "[1.0] Cyclon's Definitiv Guide to Cyclone - Mobalytics",
+    "description": "[1.0] Cyclon's Definitiv Guide to Cyclone  Mobalytics[1.0] Cyclone + Worldcutter Duelist League Starter - Full Guide + Breakdown - WiP  MobalyticsDuelist Knight Leveling Build, League Starter  Mobalytics",
+    "published date": "Fri, 11 Dec 2026 14:45:24 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aSmtLZTBCQWI0S0I1a1F5MzRKZUswTmNBS0pqU0VKSjE5Nm13dVNsc1ZjUVhfOUpQTEZUTDdvUElMN3JvUkJySEZ4RlUtbm1mZlJDVnBURkdodVlNbGVGcFRkUDhMb2p6QnVvczFNOEUxR2ljMFZTeQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.businessinsider.com",
-      "title": "Business Insider"
+      "href": "https://mobalytics.gg",
+      "title": "Mobalytics"
+    }
+  },
+  {
+    "title": "Exclusive | Massive NY estate asks $49.5M — eyeing a record-breaking Westchester sale for the second time - New York Post",
+    "description": "Exclusive | Massive NY estate asks $49.5M — eyeing a record-breaking Westchester sale for the second time  New York Post$49.5M Bedford Estate With Garage For 66-Plus Cars Could Break County Sales Record: Report  DailyVoice.comA New York estate that set a county record when it sold for $21.5 million in 2012 is back on the market for $49.5 million; the 101-acre property includes a huge private garage with space for more than 66 cars  The Times of IndiaNY estate featuring 66-car garage relists for $49.5M after record-setting sale  FlipItMoneyMassive NY estate asks $49.5M — eyeing a record-breaking Westchester sale for the second time  AOL.com",
+    "published date": "Thu, 10 Dec 2026 20:10:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0t1LTI4MkpZMkxrRWROOUlWTERMMGpaMHlCeFVpNkY3dGE0ak1NWVpRU0YyaGZJUFljTFVVUk1MUXpabm1kSzBMRDFiaGNDaVA1OVdmOEVxVVZoRF85ZTJGRkVidERrcC1LZ2NOSEZKUnZuWVdaOGlpOXVwZXZvaFV6NDFlaVp3Tk9pd3owcW5mN19uTnQwN045YUlZMzhlZzQtcUVFOEQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://nypost.com",
+      "title": "New York Post"
     }
   },
   {
     "title": "Dead Rising Wreckoning announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
-    "description": "Dead Rising Wreckoning announced for PS5, Xbox Series, Switch 2, and PC  GematsuSee more headlines & perspectives on Google News",
+    "description": "Dead Rising Wreckoning announced for PS5, Xbox Series, Switch 2, and PC  GematsuFrank West Returns in Dead Rising: Wreckoning  SiliconeraFrank West Returns In Dead Rising Wreckoning  Game InformerCapcom Delivers an Unprecedented Year-End Celebration at The Game Awards 2026  Games PressLatest Series Entry Dead Rising Wreckoning Confirmed for Release in 2028!– Capcom continues to further enhance brand value through the ongoing development of popular series, including new information on Resident Evil, Ace Attorney and more – | Press  CAPCOM",
     "published date": "Fri, 11 Dec 2026 01:28:02 GMT",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUm5sazNOQ05nOFRNYTgwcUI4MW1kek5MNWZwY1Q3bTNrZkpHWk1Od2oxY3lNdmJscnhwdTY1VkZEa0pldUx1aXQtdk81OG9rYWpmaTNOckpOZEd0aUktbDZKMk45bFFhT0hzNXBlNGlOX2FPOWpzd3Vqc3FIeS11T1NwT00wbVBOSjVxZXo3aVhKaW9uNDJOOFlia2lXOTNFZ0E?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -410,13 +460,23 @@
     }
   },
   {
-    "title": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball - 9to5Google",
-    "description": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball  9to5GoogleFitbit Air gets a major workout upgrade with 12 new sports  Android CentralNew Fitbit Air Update Adds 3 Major Improvements  Droid LifeFitbit Air gets three upgrades and 12 new workouts in December update  NotebookcheckFitbit Air jumps on the pickleball craze with a free update that improves several key areas with new features and more  Yahoo Tech",
-    "published date": "Thu, 10 Dec 2026 19:55:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVZIbi12TEc0bVVGMzhpbEJyaFFZd21ULXFvM251OHg2MnFmZThIX0JVUXlWaUlDc0l6azN0TTNpRWhNQWhtUVNTMmhMVi1BblVkd2VXdlcwVHg2WHBOOHFPdjJDZ1RuSVhXdEVJakpUWE93dlg5QlFtRjFsNFZtMC03eWdWWVI1R2VONnZoRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Back 4 Blood 2 Officially Revealed and Coming in 2027 - Polygon.com",
+    "description": "Back 4 Blood 2 Officially Revealed and Coming in 2027  Polygon.comSee more headlines & perspectives on Google News",
+    "published date": "Fri, 11 Dec 2026 02:57:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVSUNfUVVMVmFmWWJfS2JrOVlrYndnZE1ZcFBJZ1JYWWItNjBYUUtwWFlWdTZTSFlQLXAzOTB5bDFXM2VkR0l0dklFeVdrOTdZUWhhdk1CZmpnZ1JPdDl0b2IybWlfTHg3VWEzX2NuMzNHVmk5MDBqdQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://9to5google.com",
-      "title": "9to5Google"
+      "href": "https://www.polygon.com",
+      "title": "Polygon.com"
+    }
+  },
+  {
+    "title": "My brief, blinding love affair with House of Prime Rib - SFGATE",
+    "description": "My brief, blinding love affair with House of Prime Rib  SFGATE",
+    "published date": "Thu, 10 Dec 2026 12:05:58 GMT",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rcFlVZTNtaWdoYXU4NGMyTDdnN2E3cTJhQWVkZ0VCMGFENUE1TTNQdHo5bUdJX3Y4Tk15V3hoNWRIRFRRTVZWdzlSb04wNUdNT2Q3Smk1TUNYU2xqM2F6SzNkbUROTzRLczU3Zk03cEpuLXZLT3lVdGZDOUpjak0?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.sfgate.com",
+      "title": "SFGATE"
     }
   }
 ]
