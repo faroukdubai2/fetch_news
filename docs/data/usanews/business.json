@@ -1,1 +1,612 @@
-[]
+[
+  {
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
+    "description": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI  BBCStates sue AI companies to block ‘out-of-control’ models  CNNAnthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns  CNBCWe’re About to Find Out Whether AI Companies Believe Their Own Warnings  The AtlanticStates Sue A.I. Companies Over ‘Ultrahazardous Activity’  The New York Times",
+    "published date": "Thu, 17 Dec 2026 01:19:32 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.bbc.com",
+      "title": "BBC"
+    }
+  },
+  {
+    "title": "Stock Market News, Dec. 16, 2026: Stocks Bounce Back After Two-Day Decline - WSJ",
+    "description": "Stock Market News, Dec. 16, 2026: Stocks Bounce Back After Two-Day Decline  WSJUS stocks rally, powered by tech shares  ReutersStock futures climb as S&P 500 fights to maintain 2026 gains: Live updates  CNBCWall Street rallies to its best day in weeks as AI chip stocks lead the way  AP NewsStock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher  Yahoo Finance",
+    "published date": "Thu, 17 Dec 2026 01:16:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdTRCbXNJYVROWUtGYTlHNEg0UWxlY2doTG1lc0JjeG9sX19RLUlCbWZKb1FZMHRpeWN3QTFsejJaeTliUlE4QUxWVXVYS2JiQVN1UnhEZjRuSFB6dzNoT0I2ZnBPU01ZR21PZjNkNFBzUGY4TnFfZzY2QkdMekJrcVV5cU1IVHM?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.wsj.com",
+      "title": "WSJ"
+    }
+  },
+  {
+    "title": "Google will allow students to use search engine without AI in $1B settlement - The Washington Post",
+    "description": "Google will allow students to use search engine without AI in $1B settlement  The Washington PostProviding schools and parents controls for AI products  blog.googleGoogle Agrees to Pay $1 Billion and Let Students Search Online Without A.I.  The New York TimesGoogle Went ‘Hardcore’ in Bringing AI to Kids, Documents Show  BloombergGoogle to let schools turn off AI search results in $1B FTC settlement  NBC News",
+    "published date": "Thu, 17 Dec 2026 07:14:41 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDc2ZDNiSk5WMVdCWXE3VHgwT3JKdmo0Y2Q3RUpqNF9lSlM4WXRVYW1TMFZiZmRvb3hDZkhGT0JyemRBcTRxU1E3S1M5TVBGOGp5c1R5dThiU3o3ZzJkQ0hxWnl5UlBxcFduUlRhakxZaE5IQlI4cm9qYnA3R1c0RDZ2Sy1fMXZ5LXh3Yy05Sy0yNkh0RTJUelBxWFVpaVp6WEpvXzE3WndKSUlXeF8xcnpkVGZUNmdlUi1Z?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.washingtonpost.com",
+      "title": "The Washington Post"
+    }
+  },
+  {
+    "title": "US Justice Department breached as part of AI-powered hacking wave - Reuters",
+    "description": "US Justice Department breached as part of AI-powered hacking wave  ReutersEXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows  ReutersCritical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance  MicrosoftAI-Powered Cyberattacks Target The Justice Department  ForbesJustice Department investigating cyberattack on legacy system  Politico",
+    "published date": "Wed, 16 Dec 2026 20:59:16 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.reuters.com",
+      "title": "Reuters"
+    }
+  },
+  {
+    "title": "Asian stocks rally as AI trades roar back, central banks loom - Reuters",
+    "description": "Asian stocks rally as AI trades roar back, central banks loom  ReutersAsian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap  BloombergAsian stock markets climb amid renewed faith in AI boom  Al JazeeraAsia equity markets mostly rise on chipmaker boost; investors eye Micron earnings  Seeking AlphaAsian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks  WOODTV.com",
+    "published date": "Thu, 17 Dec 2026 07:07:57 GMT",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.reuters.com",
+      "title": "Reuters"
+    }
+  },
+  {
+    "title": "Senate passes Chinese car ban, sends to House - Politico",
+    "description": "Senate passes Chinese car ban, sends to House  PoliticoUS Senate passes Chinese car ban through at least 2042  ReutersSenate passes bill banning Chinese automakers in U.S. through at least 2042  CNBCDetroit can’t hide from Chinese cars forever  The VergeChina Puts US Carmakers in Crosshairs Ahead of Xi-Trump Meeting  Bloomberg.com",
+    "published date": "Thu, 17 Dec 2026 02:25:46 GMT",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUxJMjRqQkFnUTRoWlpGVmhRazRGX0FJSndMRDhYaE8wWklFSlhjR0RGdzNrTWdDdUZ1Yi1aSGpzQU9DT0c2TG9DTzktYmFuRWx2cThJVXEtMU9TTVRxQlczRjc0R3gwOUJTT0tRVUpjVDU3azE4dnhTb3NWcHlPUWJXd2tKWEtBRzJXQkx0cDRneTg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.politico.com",
+      "title": "Politico"
+    }
+  },
+  {
+    "title": "Bank of America dramatically resets Micron stock target for 2027 - TheStreet",
+    "description": "Bank of America dramatically resets Micron stock target for 2027  TheStreetMicron (MU) Stock Could Trade At A Discount On Cash Flow  Yahoo FinanceMicron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.  The Motley FoolMicron’s earnings will put a new memory-chip debate on display as downturn fears creep in  MarketWatchMicron Technology Stock Is Surging Wednesday: What's Going On?  Benzinga",
+    "published date": "Wed, 16 Dec 2026 21:28:18 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWJZdVZXMHIweG0wcnd4cWRQc2lycE9uY1lQaU56R3pBTkp4UkJFY0Fuc0xBb0RoU1NPdXQybzg4dVJjaG1Vc2RQbUh3SlRFQTdkeXVycF83T0NaM0xhQmpIb1BuTF8xMm5IZnQzM3phRFl0R0p1RWVpTF9pT0h1ZC1DOUt3blE5dVVwVUN2SW55UV9XTVJaNi15VGlnRlltcmZv?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.thestreet.com",
+      "title": "TheStreet"
+    }
+  },
+  {
+    "title": "Jensen Huang Divorce Speculation As He Discloses More Affairs: Why Wife Lori Huang Could Walk Away With Half - Forbes",
+    "description": "Jensen Huang Divorce Speculation As He Discloses More Affairs: Why Wife Lori Huang Could Walk Away With Half  ForbesLate Night Can’t Keep Up With Jensen Huang’s Foreign Affairs  The New York TimesNvidia’s Huang admitted to affairs with more foreign nationals, sources say  CNBCNvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’  The GuardianExclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings  WSJ",
+    "published date": "Wed, 16 Dec 2026 20:17:47 GMT",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdGhuNVEzbzZwS2w2dk1DM2otVEk3aS1HXzJWRjIwSVplYkVrbVEwNzJRUWo3SWxzbmktV21ZTHUwVzFJV0xhYm4wYlA1bGlUREIyOVNEQmFrMjlUT3F5MFNrNVgtX0dqdXF3b21KZ2RRN0M5eXQzLWhjQWwzdEU5RFZodDFYdlh4TVJxNWFBUUdzMkVTTjFBanJRMVN5QWExaE0tWmI5ZmpkU3M4a3Rwbk5tMy1QV0RkcmJaWUEza2tWU0pKczJ0UlVsOVRnOHBSVG9mbmxzbkw4U01QOWVQV2hmQnBBNl9hdTBrR3I3VU00UUVCZzh2c1BOamNScUJNMUZORUFlZ3djVWRJNjRiLWRR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year - MarketWatch",
+    "description": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year  MarketWatchThe 'Santa Claus' rally looks in doubt. Here's how to hedge  CNBCWill markets deliver a ‘Santa rally’ this Christmas?  Financial TimesIs It Too Late For a Santa Claus Rally?  The Motley FoolMorning Bid: Santa rally? Don't think he got the memo  Reuters",
+    "published date": "Wed, 16 Dec 2026 21:41:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcEdvTEM0SXk2NlpTSVJyVHJVOHlxMzJuVldzanVMVlBMc3l6dkxvcExBajFuaUN6RlVqRV9nN1I1Ull6OWRrT2VTS2d2cGRvcDdlblB5VWo0SlVFX084eUFmblJVamc3SWpNa08zQmdlbUZjNmtmMXowc1hDWkt0VGYyUzhXY2xyYzlOMlliTWRUR1QwVnQ0bG43NU5Rd2NGQUpQNG1Fdkhpb3dYN0habTZLU0ViR3Y5bHB4eTdnc2szUjFPejdySmhwR195akVDNENmNXNFUVJ1aVBlenRsR0N1UzdHSDJY?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.marketwatch.com",
+      "title": "MarketWatch"
+    }
+  },
+  {
+    "title": "The Drumbeat of Banking Cyberattack Warnings Is Getting Louder - Business Insider",
+    "description": "The Drumbeat of Banking Cyberattack Warnings Is Getting Louder  Business InsiderGood chance ‘major banks will get taken down’, says ‘godfather of AI’ Geoffrey Hinton  South China Morning PostAI Heist Fears for Banks Are Going Global — Fast  Bloomberg.comGroup-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records  Group-IBAI cyber threat to banks: 6 banks, 9 payment firms compromised, says report — expert advises keeping cash handy  Livemint",
+    "published date": "Wed, 16 Dec 2026 21:12:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ieWd5MGZyWnhQelFhMWNUUmJwVWZfMDQtR3h1bzhCQXIyR25GOFNBWGRQUlJPLVVYYm52SXJ5V3M2WG8wQW51cktNQmFkT1NwdV83V1BIdHlPM1c2a0U0aE1ydUVJZ09YOUtRYWhCdmN3aG5TTVBOM2UwVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.businessinsider.com",
+      "title": "Business Insider"
+    }
+  },
+  {
+    "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News",
+    "description": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China  CBS NewsInside the Commerce Dept. as it fast-tracked Nvidia while delaying others  The Washington PostState Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News  Seeking AlphaThe Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump  WIREDHow Smuggling Nvidia Chips Into China Actually Works  Bloomberg",
+    "published date": "Wed, 16 Dec 2026 22:05:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cbsnews.com",
+      "title": "CBS News"
+    }
+  },
+  {
+    "title": "Campbell’s has discontinued a home-cooking staple amid $500 million cost-cutting effort - Inquirer.com",
+    "description": "Campbell’s has discontinued a home-cooking staple amid $500 million cost-cutting effort  Inquirer.comRetired by Campbell’s, This Casserole Staple Is Now a Missing Ingredient  The New York TimesCampbell’s cancels popular soup as fans scramble to find remaining cans  KTVUThis soup was discontinued, Campbell's suggests alternatives for holiday recipes  ABC News - Breaking News, Latest News and VideosCampbell's confirms beloved soup is gone for good while fans race to find remaining cans  Fox News",
+    "published date": "Wed, 16 Dec 2026 20:56:53 GMT",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGRQRXROUURhLXh3enNWd1ZUQXJnZ0ZjRE5IODNlOXctakRKZVp5SE9DbkQxTHVybjZmX0dCT21UaEM4MVpacjV4UTdCVFhiZDhPWG84Tm1qZ2xoSVdoV1ZlYXRKTVZhakZIanhVZEJGcUJ1NUlsMDVEekZzSTBLaDI4NzRGZ05PQzVpbzNZQ2thU1B0bUNRS09yMk11Qm56ZkNnU1RJUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.inquirer.com",
+      "title": "Inquirer.com"
+    }
+  },
+  {
+    "title": "Bread sold in 12 states recalled over possible aluminum contamination - The Hill",
+    "description": "Bread sold in 12 states recalled over possible aluminum contamination  The HillPackaged Bread Sold in 12 States Is Recalled Over Aluminum Risk  The New York TimesOne of the country's largest producers of packaged baked goods announces recall in 12 states  ABC News - Breaking News, Latest News and VideosFlower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread  Yahoo FinanceBread products baked in Lewiston recalled in a dozen states  WMTW",
+    "published date": "Thu, 17 Dec 2026 00:17:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLUV6RFVvREdtOUVCbDBwM01CZ3dBOFpkX1FXbS11emhiX1ZTcVFaak1lY3VfenZySzQwSmstYWFOM2ZxSE9BcVlVaHh0NU5NNExpaGYzWDA5TTBmWlJOSmIxckpKeWNnUmxSOGU4UEJOLWlyNktEWTBuV0NlTGN5WDJkbDVKZHFrWXAxRDI5TWM2LTTSAZgBQVVfeXFMUEtrSi1HRlItTHRHU2xXbDU3b2FXRmNRZUhwekFuOC1KekVGczFGVGRvUlY0bUFQWDl3R3BIRDcyOUFDc0ZaR2gtNlFLcEU5X29sTlNQTUkwWHc0dElUUGptMGp5azB3MWEyQlJpcUlGakpiRHEzVlB5MU1XRXotOG55RWQ5QkZmMWMtbjFINjlOMmlhTFk4Rk0?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://thehill.com",
+      "title": "The Hill"
+    }
+  },
+  {
+    "title": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low - Yahoo Finance",
+    "description": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low  Yahoo FinanceHistory favors Nvidia bulls: The stock's past 50% drops all ended in recovery  Yahoo FinanceJensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High  ForbesWe’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On.  Barron'sNvidia shares fall below $120 mark to lowest close since May 2025  CNBC",
+    "published date": "Wed, 16 Dec 2026 02:42:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM3lnb0RVV3lOaG5GLWw4Uy1lRTRRMkVHNUpReGJ6T1lMcE9Wd2FWUkpqTndxRXFjS3dOazNXclo3TXgtZzZXWGxTMTV1YnpackJ2UFFiT1pETzRkWTM5Vk1ER05QMEtYWkNxOVhEQVlpTThOamVheXBaM1VWZzBoUnFFT0FzcmhhcXA0M1ptMDJFa2wtazBj?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://finance.yahoo.com",
+      "title": "Yahoo Finance"
+    }
+  },
+  {
+    "title": "Character.AI gets court approval to sell its business for $25 million - Reuters",
+    "description": "Character.AI gets court approval to sell its business for $25 million  ReutersSee more headlines & perspectives on Google News",
+    "published date": "Wed, 16 Dec 2026 23:28:37 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.reuters.com",
+      "title": "Reuters"
+    }
+  },
+  {
+    "title": "MacKenzie Scott donates record $1bn to Feeding America amid rising food bank demand - The Guardian",
+    "description": "MacKenzie Scott donates record $1bn to Feeding America amid rising food bank demand  The GuardianMacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand  CNNHow a $1 billion dollar gift will transform food banks  NPRFood Bank of Iowa receives record $3.25M donation from billionaire MacKenzie Scott  KCCI$3.25M gift for Vermont hunger relief is only part of the solution, advocates say  VTDigger",
+    "published date": "Wed, 16 Dec 2026 14:21:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZDBzaDVEZUpndThwY2xpRWZQUFRXaEdXMGJJR3k5US1yUWZ4SmduQXZ6U2FveDdtSHVES2hFeDFJMzZSNWdzVF9ud1l4OVUtaDhWbUpnVDlhQk5yY2N0Z1F1TUxFTVZBSmljMU1WcWx1NXlYWWJBNjliR29hcnJyaE1fVW82dXZGUnlURVpJNlZYQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.theguardian.com",
+      "title": "The Guardian"
+    }
+  },
+  {
+    "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas - Fox News",
+    "description": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas  Fox NewsOpinion | New York City Wants to Crack Down on Amazon. This Could Be Seismic.  The New York TimesAmazon showdown in NYC: online retailer sticks to exit threat  Yahoo FinanceWhat to Know About the Mamdani-Backed Anti-Amazon Bill  The City ReporterNYC safety bill could disrupt Amazon's low-cost delivery model  Reuters",
+    "published date": "Thu, 17 Dec 2026 01:48:20 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGFndWpSUkJCQVRmOHFKX1pQZldoRS1UcDI3aHlMVTljdkdpV195TU0yZTBaMEk1TmM1SU83VWJ5SE9ySXVadkg4OUZHRDEtQ3E0bFlfY3JUSGJ0aUY2QzJRUXB6Rkg0SUJKZWJSaW1CU0xGeG94RmpfUDc4SFBNZlNjcUNnSWNQampsLVI1YWd3bW9KYXVoalBuX25DYmtkVDZ4MkJfejFKSTYxNXFxSnRiTDdmOXZiTTA0VllnRFdsX1nSAcgBQVVfeXFMT2Q1UUVqbVBfVWZRNHM5N1Jrbkc5dlp2QmkzWVQxekd6b1Q5RzA0MHdRQlpXWWhidS16UU02cFhqMW5PR09UcWxPTkdKRDBGRUlMRWZKckIwU3h4QWd1dU5OcGtyWE1hTDFKMkxXRXZfeldyeEtUbXNqVy1iV2xmUDgzVndyZjhNWGZuTEM1UUxtRVU4Tjd2MHdQMXNkT3BvY2cwNVB0dEktUUQ0WlFJVUo3aDdnYlBienI3WVdYUXJXMXpiZFFubzk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.foxnews.com",
+      "title": "Fox News"
+    }
+  },
+  {
+    "title": "FDA approves blood test that can look for cancer in healthy people. Here's what to know. - CBS News",
+    "description": "FDA approves blood test that can look for cancer in healthy people. Here's what to know.  CBS NewsF.D.A. Approves Blood Test to Detect Multiple Cancers  The New York TimesDoctors, medical organizations urge caution after FDA approves 1st-ever multi-cancer blood test  ABC News - Breaking News, Latest News and VideosFDA grants first approval to multicancer test for people 50 and older  CNNA Blood Test for Dozens of Cancers Is Now FDA-Approved for Adults 50 and Older—Should You Get It?  Health.com",
+    "published date": "Wed, 16 Dec 2026 00:46:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5reXRSdGQ3OWxZb3VDN3BLaWtVcmZhdUhxTi1LY2hUNG02WnJQOWFFUHhuVjVkMXA3TGdlanJoeno3ckZQVU56eThyelNrRVNQRU9BaFAwMXFkU2c1UGI1MlY1N3FEYkFkS2lzcDNSblZDTnozbGNsWVJiR1Q4eVk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cbsnews.com",
+      "title": "CBS News"
+    }
+  },
+  {
+    "title": "Severe turbulence struck multiple planes near Dulles Airport Tuesday. What caused it? - Capital Weather",
+    "description": "Severe turbulence struck multiple planes near Dulles Airport Tuesday. What caused it?  Capital WeatherWhy there have been numerous reports of severe turbulence in the East  The Washington PostWeather leads to hundreds of flights delayed as Christmas travel rush approaches  AccuWeatherAt Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles  Simple Flying✈️Traffic Report: Morning low ☁️ and 🌬️ could cause delays at @BostonLogan, @phl_airport and in New York and Washington, D.C. ⛈️ delays possible at @MCO, @FlyTPA, @iflymia and @FLLFlyer. Low ☁️ at @flySEA and @flySFO. https://t.co/teUeDe1  Forth.News",
+    "published date": "Wed, 16 Dec 2026 21:34:51 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWlGamgtcWp4TVJMWjY2c0dNd1Z3ck5ROHBhWE1TVm5ISDRpWGt3NzhhNmxEd1FUQmNMNGNNY2NTTGVTQnNJQ1NDV0tVSVNOSk5sY3p4Nl9zRGFBYlB0TE1iUTc1cHdjUXRvV2hueTNuUW9sRDdJLUNpUzdGQ2tIaGJQUUVSQWtibnFsTzlSaEt0QlJacHVoQUlUd1RLdTZ0V2pKaExOVHBEUi1WQzRRLTVUTkRLUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.capitalweather.com",
+      "title": "Capital Weather"
+    }
+  },
+  {
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement - TechCrunch",
+    "description": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement  TechCrunchMeta is making it harder for teens to endlessly scroll on Instagram  CNNMeta launches changes for teens in US following $18bn settlement  BBCInstagram, Facebook add new safety features for teens  Good Morning AmericaMeta Will Soon Limit Teens to Two Hours of Social Media Daily  Gizmodo",
+    "published date": "Wed, 16 Dec 2026 15:34:04 GMT",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdU9CemRDZ19FQmRNY3BlYjVZVFNDZkRyR2tGb0ZaV1R6WTAyY0d2QmhybjZnTnk4a2FQX2lwdUlBUnR4MEh0QnNVc09TUUNINm9tVWF6NVhUYXY1VVp5UUZaMzZnZU4zQ25zWXlDUEVlSHJLOVMtWXNIVkg0bEQ4UXh6dmlMQmZBcTdDVW91Rk8zR2RHMlJ1NFp5Ym9VQVRsR1lrV2MtZC1QRm9qbkJIS0RXVjJ2UlZYLUxvUWRXWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://techcrunch.com",
+      "title": "TechCrunch"
+    }
+  },
+  {
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack - CNBC",
+    "description": "Principal CEO: Signs ‘AI was involved’ in cyberattack  CNBCPrincipal Financial restores some account access after extended outage  The Washington PostStanley Black & Decker, Papa John's flag retirement plan blackout after Principal outage  ReutersIowa courts: More class-actions claims filed against Principal over system disruption  KCCIRetirement plan outage tests trust  Axios",
+    "published date": "Wed, 16 Dec 2026 19:07:24 GMT",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cnbc.com",
+      "title": "CNBC"
+    }
+  },
+  {
+    "title": "Sphere plans immersive 18,000-seat venue near Universal Epic Universe in Orlando - WESH",
+    "description": "Sphere plans immersive 18,000-seat venue near Universal Epic Universe in Orlando  WESHNew Sphere venue planned for Orlando  FOX 35 OrlandoSphere Entertainment and Universal Destinations & Experiences Announce Intent to Develop a Sphere Venue at Universal Orlando  nbcuniversal mediaThe Sphere Is Coming to Orlando: 18,000-Seat Venue Proposed Next to Universal’s Epic Universe  The Hollywood ReporterSphere coming to Orlando: 18,000-seat venue planned near Epic Universe  Orlando Sentinel",
+    "published date": "Wed, 16 Dec 2026 21:22:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0VIZ0d1OEV1dk9uOWZsc0ZTYUQtZkpNYWE2djYtM3ZGeU5rY0s4MmQ5cHg3YzM5aXZ3R2hlaUs1Wm9nWDJTLWRpd2FRTFNJbzZjTmZ2TFhvMVlFX1BIaGV1MWZqb0pEU25xSnZaQ3FIdDZCZXRhNnpmMm4tM0xYTjRfQWEtZDJVRWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.wesh.com",
+      "title": "WESH"
+    }
+  },
+  {
+    "title": "Congress let a hemp ban take effect. Now businesses are paying the price - The Hill",
+    "description": "Congress let a hemp ban take effect. Now businesses are paying the price  The HillHow the new US hemp ban will affect access to THC gummies and drinks  Medical News TodayNew federal hemp restrictions won’t affect California cannabis dispensaries  KRCRWhat the new federal THC ban means for Maine  The Portland Press HeraldHemp Product Ban Threatens Thousands Of Vape Stores  Bisnow",
+    "published date": "Wed, 16 Dec 2026 11:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiRzNDSFltTHJkMy1BWHZaekJtWktiYUdfamYyLVMzX1hPMTQzT0RwOFp6bmpyMEphNVVkS1g0MTB1YVIxTmpLSmRPQWJjYVBnWUpjbG82c1FrQS1FV2YybC1WNFpjSlk4RVN1WldtdEhEQXFGb3o2NnRfUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://thehill.com",
+      "title": "The Hill"
+    }
+  },
+  {
+    "title": "TSMC selects Texas for new chip campus - Taipei Times",
+    "description": "TSMC selects Texas for new chip campus  Taipei TimesGov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan  CNBCTexas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion  The New York TimesTSMC picks Texas for new $22.6 billion chip campus, governor says  ReutersTSMC project moves forward as Wellborn SUD works to address water concerns  KBTX News 3",
+    "published date": "Wed, 16 Dec 2026 16:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSmNYT0xzczA1MlpZQWZaVU1Od1g4VjM1UFNBd1g1Q2NyeDZLOS1ybjA5SXdVQ0QtTVhJSzN3WmpNUThrTE1VSVhXMFFFSm9HQWFZSDBCTW5uQlRQdVFsXy1NTWlZdnFJSmVSRU5jNWFhX2FjRlpWaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.taipeitimes.com",
+      "title": "Taipei Times"
+    }
+  },
+  {
+    "title": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked - Forbes",
+    "description": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked  ForbesAnthropic halts work with AI data startup Mercor after cyberattack, Forbes reports  ReutersGoogle may have paused its work with data-labeling startup Mercor  TechCrunchAnthropic Data Supplier Mercor Hacked For Second Time This Year  The InformationAnthropic says it found no evidence cyberattack reached its models or customer data  Cryptonews.net",
+    "published date": "Thu, 17 Dec 2026 02:40:42 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4enJjLXRrdHBOZ204dmQ4dFJYLWE0MTFkTUpxN0trdURYSlZVNm5OV29Ed1Fwdm9KME9NTUZaNW50SGpRMXNQM3ZzZ3k5UzZ6QW9kU0UzS2FpcVhYeTd1Z1ZBdjVRbGhleWk4bkJNTDRyUUszZW5lV29B?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo - The New York Times",
+    "description": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo  The New York TimesWashington bets $4.8 billion on Utah heat. Google gets to buy the power  Deseret NewsFervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google  TechCrunchTrump admin underwrites largest enhanced geothermal project in world  Fox BusinessUtah geothermal site gets $4.3B Department of Energy loan  KSL News",
+    "published date": "Wed, 16 Dec 2026 16:37:24 GMT",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkptTG5PSlpGaUQyQkZTSDVVNDE1MXNiSTNtYnVUOHBkb0VKRVJRaEhvaGpKcjA3dTljZHZnYWRVSDNXZmlMYm9IQWdac3RydlByQU1aVXpXSjVBT0xrODF0ME1UaUJkbHA1bUhUQWFnWjBOZ0VVdzM0eFgyYjdaX2JmYThjamF0MnNHdEhOcHVhUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.nytimes.com",
+      "title": "The New York Times"
+    }
+  },
+  {
+    "title": "24 states challenge Trump admin’s “unlawful power grab” over sports gambling - Ars Technica",
+    "description": "24 states challenge Trump admin’s “unlawful power grab” over sports gambling  Ars TechnicaOklahoma AG Drummond sues Trump administration over sports betting  KOSUCoalition of 24 states seek to halt federal regulator’s prediction market rule  CNBCState Attorneys General Sue CFTC Over Sports Betting Rule  WSJPennsylvania joins 23 other states in suing Trump administration over new rules for prediction markets  6abc Philadelphia",
+    "published date": "Tue, 15 Dec 2026 17:39:31 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWW1wSjJXaW9FUFFmZmh1SklHSVhaTzNzeDl5emQ2eWgyQlI1aklld0ZDUXAxa05tTjBabmxWaGp4cnRsSXFsSHVldzE1NU1VTXdYMDhtc202c0dkRW1nZkNCRG1hZ012Skc4Y2hlYTZWbl9XMFluSWR3WmZvYk1SdXkwUEFTWGIxTlZwV2Y5WHNvWlhyNkEzRVdmLW1ieG53X2gtRmg1MWc1UlA2VF8wa01KbDdhZ0E?oc=5",
+    "publisher": {
+      "href": "https://arstechnica.com",
+      "title": "Ars Technica"
+    }
+  },
+  {
+    "title": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal. Why SpaceX Stands Apart. - Barron's",
+    "description": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal. Why SpaceX Stands Apart.  Barron'sInvestor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval  The Motley FoolRKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover  Yahoo FinanceRocket Lab Stock Tumbles Wednesday: What's Going On?  BenzingaRocket Lab drops 10% alongside FCC approval of Iridium acquisition (RKLB)  Seeking Alpha",
+    "published date": "Wed, 16 Dec 2026 17:18:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmowUjNOSGtEckl3X240UE16SDF6VDMxeGFhNjJrN3BVQVYyV3pWX0Z1RndheFdackhPcmRiZGtpekpLLWhlWXZuUVBma1NlYUFFVE9LQVBhWHRNRk1tV0hmR2RLSFhxSWN4MUFLRk1JWHhpZ3VzSVhodzJCZzJSUTduUUhwMUg0U2h1UA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.barrons.com",
+      "title": "Barron's"
+    }
+  },
+  {
+    "title": "Tax filers to get $5 million in refunds under bombshell decision — how to claim - New York Post",
+    "description": "Tax filers to get $5 million in refunds under bombshell decision — how to claim  New York PostH&R Block to pay $5 million in refunds in free tax filing settlement  CNBCH&R Block to pay $5 million settlement over tax-filing practices. Do Virginians qualify?  WRIC ABC 8NewsPennsylvania part of multi-state settlment with H&R Block  ABC27H&R Block settlement to pay restitution to 14,700 Washington residents  MyNorthwest.com",
+    "published date": "Wed, 16 Dec 2026 14:59:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmtuZElkLUdzS21CenFXa0ZrNlhwbjNZb1Y2VVFkU01kSloySUVTSDRoVEVUYVlRX050Vm9FenFWVTFHdUdSYTNPVmwwUVZIY3VBOUZVcmJKYjlhaTRzdmhJQkYtcGh1N3FBMFVlNGhMeS1ZdDZsSmZYRkVSNlVGVThFcmIxdEdsYUpSMUpNa1dDQTg1SGZZSWMyV3VVYkZBdjFHckhLUHhfRGxqOTFHRkllVTlDVUtO?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://nypost.com",
+      "title": "New York Post"
+    }
+  },
+  {
+    "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - AP News",
+    "description": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream  AP News5 Possible Ways AI Could End Humanity—and 1 Threat That’s Already Emerging  Inc.comHere's what people are saying about AI doomsday fears, which went mainstream in 2026  WRALTo Be a Good, Wise, Virtuous Agent  Los Angeles Review of BooksAI researchers’ big fear: being responsible for a technology they do not control  Nature",
+    "published date": "Wed, 16 Dec 2026 14:03:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://apnews.com",
+      "title": "AP News"
+    }
+  },
+  {
+    "title": "Security Startup Cyera Is Now Worth $20 Billion, Making Its Founders Billionaires - Forbes",
+    "description": "Security Startup Cyera Is Now Worth $20 Billion, Making Its Founders Billionaires  ForbesCyera raises $1 billion at $20 billion valuation, bringing 2026 funding to $2.4 billion  CTechCyera, a cybersecurity startup focused on agent safety, raises $1B  TechCrunchCyera hits $20 billion valuation as investors bet on AI security  ReutersIsraeli firm Cyera hits $20 billion valuation, a record for local cyber startups  Haaretz",
+    "published date": "Wed, 16 Dec 2026 11:30:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTBKcmpueU1DUWhDaXVreDFwZ3BZdXFKdk4teDQ5aFpIOW5DLTYtbDRENlR6SVlna1hPUmdnVlpqazFmUGZzSVNlSXRhaEdSZ2ZVSFVOUlV6ZmxrcVlnbFFENG1hTzNjZzFsNW01bFlySFBSYy1zSkxleXQwSHhHa0R4dVdqQmdnY3ptM2NFZTVtbmVHSUVfLXpRd0Y5d3I0LW9SaWdZaFNfY19TZGFYZi1qMU9ZSVVld3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "Senate Democrats unveil bill to tax AI data centers - The Hill",
+    "description": "Senate Democrats unveil bill to tax AI data centers  The HillDemocrats want to tax AI data centers' power use as household utility bills rise  CBS NewsDemocrats want AI datacenters to pay for their power habit  The RegisterWhy taxing AI energy use could gain steam  AxiosWarren to File Bill Creating New Tax on Data Centers  Time Magazine",
+    "published date": "Wed, 16 Dec 2026 15:55:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmZPNm5GRE9NRTlvV1Y3Nkd5RjNKT25HV2hPdDJFM19DUTAxSmlUR0NFTmpLWFZXeVFVaFNvcHhCQXR6XzdaemtRYmZyRkxBQ3lheVV0QVY4ZS1uaEpNdERSMjhHR3lNLXpvUEQ3YW1UdmdldkItRnpqSWZQc1pzdlhwLW1LMGPSAYwBQVVfeXFMUEZfaEFYZ0hRX1lJS1V0SmVKRVVmd1RwaXd3eWVWV3FJZzBuSEczUGlGQkRlYzJyY3FoTUZLTVZWcDVsZ2ZoTGQ0eWVUOXBldXRhWDdTcjc5cHRwamljV2kyVmsxZ0lYbEtZSWFFSW1CalQ3U3RBaC1IcFpWa2t3cVB0ZTBFaXM2eEYyaFM?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://thehill.com",
+      "title": "The Hill"
+    }
+  },
+  {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks - TechCrunch",
+    "description": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks  TechCrunchAllstate Says It Suffered AI-Driven Cyberattack in November  Insurance JournalAllstate Discloses Suspected AI-Driven Cyberattacks Behind Weeks Of Service Outages  ForbesAllstate blames technology outage on AI cyberattack  Crain's Chicago BusinessAllstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.  Barron's",
+    "published date": "Tue, 15 Dec 2026 23:48:41 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdm1qTms4d3ZIbzRjOUNlZk9ZR0pKSDRkUWZ3SUhrNF96bnl1eWZseVNnX2x4RnM2OXdRSTJqbXBnRmM4dnhHZjM3ZHZBSnFYMFpUd0QzcC1MSlN1N1R3alZENXhVUjMyZXUtXy1LRjdHT08xajBpRkZ5MHQ0N21MbDNMa0hoZFJZSGIxazFRQ0w4SW9UYTlWLVVFRzg0R0F2a0VxRDdOWm92bEYtTzgyRjRZamZ4Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://techcrunch.com",
+      "title": "TechCrunch"
+    }
+  },
+  {
+    "title": "Oil Glut Forecasts Face a Major Wild Card in 2027 - Crude Oil Prices Today | OilPrice.com",
+    "description": "Oil Glut Forecasts Face a Major Wild Card in 2027  Crude Oil Prices Today | OilPrice.comOil prices rise 3% on Middle East tanker attacks  CNBCOil climbs over 3% on surprise US crude draw, Middle East tanker attacks  Yahoo FinanceOil Extends Gain as Iran Tanker Attacks Dampen Supply Optimism  BloombergOil Futures Pick Up From Four-Month Lows  WSJ",
+    "published date": "Wed, 16 Dec 2026 23:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFlRM1VHQ3ZLa21DU3NSS21wa2VnalpOMlFTRzJWQVhSX0RSNkhGTld2LTZPa0lPM2xENzdLZEU5SEpGaDVjb05KQ1M3SzhTTG9LMWZESGtPRktWM0Y4STg2aDFTa3N4dTVIeGJSUXo4R0N4REFfVkJ2el9aMHhDRTU2UFhPQ1FzOUlWUUZIaE1qOXAtWm9F0gGcAUFVX3lxTE9xTWRDR2lpbFpDb0hRUVF5aHhEWTloN1BrNXZMS3NZUDJpV2g0ei1ndUEyanZiaVZWUHJFdjF4Y0ZfZ0VUM21uWWF4WW1VVTlGSkh6ME1xeHNhOGNXd2QwYnFwYXRnM0M4MEVwNUxmUnMwYTFNemhhYmg4cFhqWk5tSmxOcnJnM3hrUE9SOE1DLUdhZXh3TzRUVF9aNg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://oilprice.com",
+      "title": "Crude Oil Prices Today | OilPrice.com"
+    }
+  },
+  {
+    "title": "Mazda recalls 142,000 older vehicles over Takata airbag rupture risk - Fox Business",
+    "description": "Mazda recalls 142,000 older vehicles over Takata airbag rupture risk  Fox BusinessMazda recalls more than 142,000 US vehicles over Takata air bag rupture risk, NHTSA says  ReutersMazda recalls 142,000 vehicles over airbag issue  CBS News‘Deadly’: 90k Aus cars added to mass recall  News.com.auMazda issues urgent recall affecting 142,000 U.S. vehicles  TheStreet",
+    "published date": "Wed, 16 Dec 2026 21:03:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTVRNkZncTk0akVwUDZiMXVpb3RyemF4RWlvdHA3ZG5QRExMbmw5N3lJOS1wY212blQ2NU1vZGw3VzZjeXZ0a2N5d2RlXzVlaElmYlhzTldnTWlyQlp5TkwzRHhtb0RURFJmOEl6Q0xocDFLcHlNWGxONXF0ZWRkRmFzNnE1bWZVa0lyTUN1MHE3U19PRHFwaGZHX3pfbFVKdU9KVlFDVm7SAa4BQVVfeXFMUHZFbkU4UncySVdnMTBubU1VY1B0aWp5NG5YQlZ5YldLOWZDTDZ0amVfOE9QbUp4aTl1dEh0TWtEUnAyeG1iYXVUeDlieFZqd2dXcjFIN2loSWxFaVJzSnhZaldJS2ZzTTMxYkxJZ1FDekhGSW81YjVrWXdadVBDV2NUTGw1Um85ZnRYeThuR0c4OGdGdVl0X3d5YV9FMXptRjNFNG81ZFpvV1pUQWd3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.foxbusiness.com",
+      "title": "Fox Business"
+    }
+  },
+  {
+    "title": "Exclusive | CNBC talent grumbling over two staffers named in Warren Buffett’s will: ‘It’s an embarrassment’ - Page Six",
+    "description": "Exclusive | CNBC talent grumbling over two staffers named in Warren Buffett’s will: ‘It’s an embarrassment’  Page SixWhy CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift  CNNIn Buffett’s Will, Friends, Family—and a CNBC Anchor  WSJWarren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will  The New York TimesCNBC journalist won’t take money from trust fund in Warren Buffett’s will  Los Angeles Times",
+    "published date": "Thu, 17 Dec 2026 02:12:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV0dEb1AwdFoxbHZPMXNiT2lrV3hoeUlrWGlCS0dRMkZBcTdRZzFlZ1F0SlRzb3ItMHpaZ0pLNHdxZTlneV9CcmZ2Q3I1aWlQVEZGRS0wbkRBeGswMG82X3IweG1pZWVJamNVZ2Mwc2FZQkY3Q25SSUJ1b0toTmFQZmM4RDVoUUUzSnBxYnZ3Qi10YnIxcGpOblgxOF9fcXc3QnJHeDZsWDBrUG5YSFlUWVVhaUp2b0k?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://pagesix.com",
+      "title": "Page Six"
+    }
+  },
+  {
+    "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark - The New York Times",
+    "description": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark  The New York TimesResy reservation system is down, sending Boston-area restaurants into chaos  The Boston Globe‘We Have No Visibility Going Into the Evening’  Grub StreetAmex’s Resy Platform Down During Busy Restaurant Reservation Season  BloombergIt’s Not Just You: Resy’s Down Due to ‘Suspicious Activity’  Eater",
+    "published date": "Thu, 17 Dec 2026 04:18:39 GMT",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQm9wbURfdWJ5cjBjb2k3bWE5eDVvVWZ3eWUxeTdwcEE2YWg2c2ZucGJ6TURJc0NVemcwS3U2SDVSY2hfckFtS24xNm5Ra3FnMnl2N2EzakNhWEpWX0FMSnJRT0w5N21PdWsyWGJSbHlSNGFqTDFGN1FERmV1amYwYW9yYjZzclA3WGRvNGFjSUFQa1NlWXVn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.nytimes.com",
+      "title": "The New York Times"
+    }
+  },
+  {
+    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact - CNBC",
+    "description": "New York Fed President Williams points to more rate hikes, cites AI's impact  CNBCGoldman Sachs shifts Fed rate hike forecast to January after Williams' remarks  ReutersFed’s Williams Says More Rate Hikes Needed to Curb Inflation  Yahoo FinanceNew York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year  WSJNew York Federal Reserve president forecasts more rate hikes in 2027  The Hill",
+    "published date": "Tue, 15 Dec 2026 18:15:05 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5",
+    "publisher": {
+      "href": "https://www.cnbc.com",
+      "title": "CNBC"
+    }
+  },
+  {
+    "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs - CNBC",
+    "description": "Samsung ups Texas investment to $133 billion, will build three more chip fabs  CNBCSamsung Raises U.S. Semiconductor Investment Plans to $133 Billion  WSJSamsung to increase chips investment in Texas to $133 billion  ReutersSamsung to Spend Up to $133 Billion to Expand US Chipmaking Operations  BloombergSamsung to spend $75B on additional chip plants in Taylor  The Business Journals",
+    "published date": "Wed, 16 Dec 2026 15:15:04 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13ZVhFM1E3SlVobWJ4eDdMXy1yWjljdG1TemgwY3g4aEZjMnB6TmVXajZmTzRoTVJ3WmpJX0pZU1VGbmJpaDRqcVlTZHJSeld4UFRIZF8xb295QUZZczZheld5VHFRV0tuLWlNcGQyNWVOLXJSdVNrQtIBfkFVX3lxTE11cURvdFhYX0lCampUNnd0RG9Fa3BRS0E3MG5JdTZLX2JTRUtTN044MnJLOWUtLVg5aEhSbkJHcGMxUDI3RjVVUXpiY3VTSHh6RVhkaFQzNlIzSEdWSXZucHB0MmZQbXBBdl9sMnp4UEJEQVh0RGRHRmRua21FZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cnbc.com",
+      "title": "CNBC"
+    }
+  },
+  {
+    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
+    "description": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say  ReutersSpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.  Barron'sMusk calls report of SpaceX-Broadcom AI chip 'not true' (SPCX)  Seeking Alpha‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal  BenzingaSpaceX Developing An in-House AI Chip With Broadcom: Reuters  Bloomberg",
+    "published date": "Thu, 17 Dec 2026 03:08:25 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.reuters.com",
+      "title": "Reuters"
+    }
+  },
+  {
+    "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low - CNBC",
+    "description": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low  CNBCHomebuilder sentiment slides again, hitting 15-year low  Yahoo FinanceUS Homebuilders Sentiment Falls to Match Lowest in 15 Years  BloombergUS homebuilder sentiment falls to 15-year low in December  ReutersUS homebuilders’ confidence falls to 15-year low in warning for 2027 economy  The Guardian",
+    "published date": "Wed, 16 Dec 2026 15:00:01 GMT",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbTRvTm5aZWxESWpFc0g4WEk4ZWVXWmEzcFU4SDZTNUQ1VmRhX1pQSGd0T29yN2VmbWhVaDBEbzlvU0gwTUtXRzJObUFPUUhCU1VDcl95MEtlWUFwZElpT1l6MFB5ejlEZDlnNXA2UkpCRmVLUHpiM3hFS2VMREJ0eXlGNm0tc1BHelNCMVJ5eTZPNUQyR09NQVFLX3VmblVaRjFsMdIBqgFBVV95cUxPUngtS3l4UEhUNjdKYklMWEJIR2J4d1QtZkFPeVo0cWdkUUpJblVvUlNVN0stZFBYUkRib0E3YlZOYl9OakVsVlF4amI2Z0dxa0kweldtUjkyMGpjY0h6ajZ5WXktUFdsODBIVzRiM1NlbXdRWUlNT3Y5SVdkQlp3cFZHNkc3Q0xyUjg3WFJBZ2tiLW5zUDY5LXk5d011Umk1bmU1UERjRU56QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cnbc.com",
+      "title": "CNBC"
+    }
+  },
+  {
+    "title": "Cybersecurity experts say don't panic about recent AI announcements - Yahoo Finance",
+    "description": "Cybersecurity experts say don't panic about recent AI announcements  Yahoo FinanceThe Economist Pro newsletter: A world of suffering from continually updated encryption  The EconomistNSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks  AxiosDefender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography  Palo Alto NetworksAI Labs’ Encryption Limits Rile Researchers Trying to Secure Web  Bloomberg",
+    "published date": "Wed, 16 Dec 2026 18:52:51 GMT",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQakRFSFZEb2N0OVhJRGU2MkFOTzFHQ1hEWXNBcXM3azZab3picXNjck45bVlNY1dSMTJLVEZBcDdURGR4cjZCQ2FpTTcyLTRRLVRsUmwwdlJ4WTJpeHotRDhjTWU3R0owTjB4ZTY2YWRfVDBCRkRCZUVuZ3RBelM4bTdJcDBKNjBIRWJkejRidHNVR0tUT1VObGpjQzRmVlVCMXNvVWZSdWY0YjQ1eGVfVkZudk1sZGw2N1Atc1hZX29KclZo?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://finance.yahoo.com",
+      "title": "Yahoo Finance"
+    }
+  },
+  {
+    "title": "OpenAI Executives Discussed Springtime IPO - The Information",
+    "description": "OpenAI Executives Discussed Springtime IPO  The InformationOpenAI targeting spring IPO date: Report  Yahoo FinanceOpenAI thinks AI agents need to get simpler  The VergeOpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me.  The Motley FoolMicrosoft Put $12B Into OpenAI; Its 24% Is $300B at $1.25T  FourWeekMBA",
+    "published date": "Wed, 16 Dec 2026 16:46:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0gxekF1OXMta3c5Q1lBa2tyQmNEaF95aWQ1ZXowSC1yWHloQW9xSk1UamN2YkxkUUtzQjRRS2RfcEVGWlpwdldlTlhhQXVkaGctUU9OODBQbFNKSm9leXh0VG44Y0NRc3B4TmRKZHQza2F4YUZpQ3VGeVVGMktPSTczaDZZRGxleUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.theinformation.com",
+      "title": "The Information"
+    }
+  },
+  {
+    "title": "UnitedHealth restructures pharmacy benefit unit as sector scrutiny grows - Reuters",
+    "description": "UnitedHealth restructures pharmacy benefit unit as sector scrutiny grows  ReutersUnitedHealth sees membership drop in sign of continued pressure  Modern HealthcareUnitedHealth to shift specialty pharmacy, home delivery to Optum Health unit  Fierce HealthcareUnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook  CNBCUnitedHealth's comeback faces a costly new challenge  Yahoo Finance Singapore",
+    "published date": "Wed, 16 Dec 2026 20:40:10 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGt1RFNLbzZtS2FxWFJQRkdXQmVJUENxTFlzVGs5a1Rqd0FUbXFWNmcxWVhXU21pc0ZvTlU4WEpWTW13bGd6THpYV3BJNU1GWmRXN2NNaXZXOHh3MkVBRnlPajdUWXdkWFEzdkJtMkFkTU15dTlWV3RZWHlqZldzMW9kNUZ4S0tGdVRsWWQzNmlWSFJIVFFRSmRpaUdZb0M4NG1kd1JCWDFpMDNUWkhkNnhYX2xPRXJfNGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.reuters.com",
+      "title": "Reuters"
+    }
+  },
+  {
+    "title": "Fed's Bowman says any energy pullback, AI slowdown could shift rate path next year - Yahoo Finance",
+    "description": "Fed's Bowman says any energy pullback, AI slowdown could shift rate path next year  Yahoo FinanceFed's Bowman closely watching inflation for clues on next interest rate move  ReutersFed’s bank regulator says preventing AI cyberattacks is ‘top of our focus’  NBC NewsAI boom could trigger financial crisis, warns Fed rate-setter  The TelegraphFed’s Bowman: I Am More Focused on Upside Risks to Inflation  WSJ",
+    "published date": "Wed, 16 Dec 2026 16:34:49 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSGFHb2Rxdkp6X1duSFJydDlVZDNuQ0EySUk5NWYtODNxaE5MenBmWVlRekNkbXpfalJ2TUExaDZLbXQyckFtSkdsTUx0S1Zzc19pTVRwdHk4c3FPMlVnM2hLaGRiODlFRDI4Z0lKTEdrM1lwQ29CLUhkOGtIdTVpUW0wdFFydmVZb2ZUVXptSldfejhYWjNTRzZJbXM2cnZGLXo2WTBrR1lqRFR3SGpNUmFMUnlZNnd6Ulkxeng1X084UnZFVktfNXpRSHRzLTE4WjFWY09pZ1RuRmVI?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://finance.yahoo.com",
+      "title": "Yahoo Finance"
+    }
+  },
+  {
+    "title": "Ranked: The 20 Biggest Economic Risks of 2027 - Visual Capitalist",
+    "description": "Ranked: The 20 Biggest Economic Risks of 2027  Visual CapitalistThe Biggest Economic Risks of 2027  Council on Foreign RelationsYEAR-ENDER - Global economy in 2026: War and inflation contrast with AI-driven growth  Anadolu AjansıThe global economy holds firm in a still challenging environment  CaixaBank ResearchTop 10 economic stories of 2026  Philstar.com",
+    "published date": "Wed, 16 Dec 2026 14:52:18 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2xtTEY4RVlEV3haLXhOMkxqSHliOU4wdU5DeHZfTHZoOGlNSnZPZ3F1NkpWd1VHVVRKdEEzR2FCTEVvcHlRbWM1Uy1MUmR6QVdkRjNtVEFzQWY2NnZUaTJULUVmVFJ1UldVUjhEUzFNcWEzZkM0M2ItLUpwZnlJd2pjOHFSWWJFQnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.visualcapitalist.com",
+      "title": "Visual Capitalist"
+    }
+  },
+  {
+    "title": "The mortgage market is 'frozen,' says MBA economist - CNBC",
+    "description": "The mortgage market is 'frozen,' says MBA economist  CNBCMortgage and refinance interest rates today, Wednesday, December 16, 2026: Purchase mortgage rates moving higher  Yahoo FinanceMortgage Rates Hold Almost Perfectly Steady  Mortgage News DailyDid a small decline in rates really push housing demand higher last week?  HousingWireU.S. Mortgage Applications Fell in the December 11 Week  Haver Analytics",
+    "published date": "Wed, 16 Dec 2026 12:00:01 GMT",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTJselhZWjRBLTA4LUJTcVZPdkI3YW9aNEFrRHlUWXhUTXFxQzY4bks4Uko1QXdOWHpqdmtLOERSb3lCbnhJNHR0dmpmRmR0RkFUeFFIU3paUGQyRXhPS2ZwMmNuSlhDYjYwRGktWnBoLVZYNnJISXhnaFhDMHpjRHR5VTZTT0REZ3AwTzB30gGTAUFVX3lxTE5Ha2NTMnZMYnpTVG5CSHRmQ2M5YU1TX3g1QzgwN0ZqUGtMRUxRZHZGUDVxTnlfZzNLZHZSdlEyUWMxU2JDVUJzTVBUdnhIbDRuQXFVVUx3c0lyWUpaMXBrQUpGUUpXNlhMSHNoazRULV95eDhuOWJNRk5hRWx5ZmxHSEtHeWRfMDZnU1JqZUg1akc4OA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cnbc.com",
+      "title": "CNBC"
+    }
+  },
+  {
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry - CNBC",
+    "description": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry  CNBCPlunging Bank Stocks Are a Dangerous Sign for Market and Economy  BloombergBank stocks plunge due to cybersecurity concerns  Morning BrewBank stocks are crashing. 8 of America's biggest banks are now in a bear market.  Yahoo FinanceWhy Bank Stocks Are in a Bear Market  WSJ",
+    "published date": "Wed, 16 Dec 2026 17:23:58 GMT",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWNUbGI0YzB2WVJDdjA0VEYtVm9zU3BlRnRXUUlUMzVfOU5hWjRjc3B5SG5tV0xmd3F1WnVGUE5ZaGtTX2wzbUtKdExBMGRabkhyMlBral9QQ2hTYWNTRVZMbzVCUUsxN01FdktFWGVrcUFfUzlRMkVLcTBid2dveVVkb3owUnBCU0c4cXNfLWpjdGVGd3BLOFo1dWXSAaIBQVVfeXFMUGlmV1NaMGN4dTljWS13TjVMMWhwNnBVQ1k5bmI4ZXJSWm9nRGxHSFVPRG83YXFySEhIYkJzOWNKcDcwWnZGZ0RPalVMREhhQ3RmY2dGQkV3QkRydWttXzBYMWRuek9pQmFmREtHZzNQYjZMV2NfWlJTd0dzNGM1bGpoM2pscGU2VVVWbjBmS01ZemZNUjhUQWR4d1hHWkdxMUZB?oc=5",
+    "publisher": {
+      "href": "https://www.cnbc.com",
+      "title": "CNBC"
+    }
+  },
+  {
+    "title": "Hochul Moves to Weaken N.Y. State Ban on Surveillance Pricing - The New York Times",
+    "description": "Hochul Moves to Weaken N.Y. State Ban on Surveillance Pricing  The New York TimesNew NYC law bars businesses from using surveillance pricing  NBC New YorkHochul Poised to Gut State Surveillance Pricing Bill  The American ProspectNY Gov. Hochul Plans to Gut Surveillance Pricing Ban  GizmodoMayor Mamdani Celebrates Landmark Law Banning Surveillance Pricing  NYC.gov",
+    "published date": "Wed, 16 Dec 2026 15:29:21 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLTVkSkVTbEotWjZBVWlhOXVPdlRRd3RlYklENjAxZUx5ZUt0QVp0WUxMemE5V1JEQzZBSFR2MTdJYXVjTVZGZHd0TWhTY3dtRW9hYXgyOHFtc1JOOWZZNGlLSVVpOVA1SzVpd080YWlGWlQ4dnE0dWtFZUs5VU9McHRPOFhaVmZxWnR3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.nytimes.com",
+      "title": "The New York Times"
+    }
+  },
+  {
+    "title": "Exclusive | The Biotech Company Bringing Magic Mushrooms to Big Pharma - WSJ",
+    "description": "Exclusive | The Biotech Company Bringing Magic Mushrooms to Big Pharma  WSJThey tried psychedelics. The complications lingered : Short Wave  NPRPsychedelic medicines face another challenge beyond FDA approval  Drug Discovery NewsBritish Biotech Files to Put Synthetic Psilocybin Through the FDA  Yahoo FinancePsychedelics Are Nearing Market. Can the System Deliver Them?  PharmExec.com",
+    "published date": "Tue, 15 Dec 2026 19:30:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMHJsZmZIWXQ0X1Roa3Y5bmJrWkNEdFI3WkdQREFTM0E4VkdoSjJYZ19oMUZhdHFQYW42eG1hZHZtYjNiWTR6aEUtcTNFOWdfYndJUHVQdnJUeWstVWxxWDNQUlI3dFpoUFgwZFQzT08xajVONFRuUW5DelNSaDMteF8yQ2lrQjZOZlFIOWV2aWc5NG5pRFdLZW9XbGh4V3JlQS1n?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.wsj.com",
+      "title": "WSJ"
+    }
+  },
+  {
+    "title": "NYC faces period of economic volatility, recessionary fears, report says - Gothamist",
+    "description": "NYC faces period of economic volatility, recessionary fears, report says  GothamistNYC Budget Gap Could Hit $12.7 Billion in AI Bust: Comptroller  Bloomberg.comStorm clouds gathering over NYC? Comptroller sees risk of economic downturn and job losses despite Wall Street’s banner year | amNewYork  amNewYorkMamdani admin warned to find cuts in massive NYC budget as fiscal turbulence looms  New York PostComptroller Levine Remarks on the State of New York City's Economy and Finances: Preparing New York City for the Age of AI  NYC.gov",
+    "published date": "Wed, 16 Dec 2026 15:01:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmo2MVVBR0NfR0VXMnNfbHkyWWJPLWFrYWx3XzJURkpWZ1pLVTdTZDB5dnhfN0ZreXVGay15MEFQVEo4dlhPd3dXUXBFR3J5cTRSU1VtdVQ2dUZxTGdCNFROM3RjdVU0MTZVT1FzWldKbVBUTldFR29FWWV2WTN6X0gwcFR6T0laZmpnU3Z4SnVJS29uY041MFllc0ZHZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://gothamist.com",
+      "title": "Gothamist"
+    }
+  },
+  {
+    "title": "Exclusive | Databricks Hits $236 Billion Valuation With New Investment - WSJ",
+    "description": "Exclusive | Databricks Hits $236 Billion Valuation With New Investment  WSJDatabricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year  DatabricksDatabricks' valuation soars to $236 billion as investors chase AI growth  ReutersThe Context Layer for Enterprise AI: Our Investment in Databricks  Summit PartnersDatabricks Valued at $236 Billion, Passes $8 Billion Revenue Pace  The Information",
+    "published date": "Wed, 16 Dec 2026 13:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzM1NldSUUtLaXpDaktQV0xEMDc0aVEyZnltbVNEN3RsMVdwTlNvZWR2ZmFwUi1aQ2dhN2RCcnBLRGQwTTh3bEgxQ3U0U3NaMHVkU3ktVFZzVkppbDF1a0hnZXhMZnBMRi1KN0xQUzJsX3dCRG1mYXVHRW5IaFlvbmplOHdhWFMtekc0WWJjcV93NEZBcF9JLVJxSDBpT2M?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.wsj.com",
+      "title": "WSJ"
+    }
+  },
+  {
+    "title": "Artificial intelligence drives divergent emission futures - Nature",
+    "description": "Artificial intelligence drives divergent emission futures  NatureAI could increase global emissions by 11% by 2040, study finds  Phys.orgStudy: Only eight per cent of organisations routinely consider AI's environmental impact before deployment  BusinessGreenAI and climate change: Opportunities and challenges  CEPRAI Isn’t Going Away  Rochester Institute of Technology",
+    "published date": "Wed, 16 Dec 2026 13:38:34 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.nature.com",
+      "title": "Nature"
+    }
+  },
+  {
+    "title": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic - Bloomberg.com",
+    "description": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic  Bloomberg.comAnthropic in talks to buy $17 billion in Nvidia chips  Yahoo FinanceApollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work  The InformationAnthropic in talks for $17 billion financing to buy Nvidia chips, source says  ReutersBreaking News: Anthropic Debt Talks Lift NVDA Demand  Moomoo",
+    "published date": "Wed, 16 Dec 2026 17:16:15 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.bloomberg.com",
+      "title": "Bloomberg.com"
+    }
+  },
+  {
+    "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Motley Fool",
+    "description": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027  The Motley FoolRecapping NVIDIA's Rollercoaster Of A 2026 With CNN's Lisa Eadicicco  Yahoo Tech(NVDA) Technical Analysis and Trading Signals (NVDA:CA)  Stock Traders DailyNVDA valuation, technicals, and the risks keeping the stock under pressure  Investing.comNvidia Stock (NVDA) Rises 3.4% on Reports of US Chip Exports (Dec 16)  Gotrade",
+    "published date": "Wed, 16 Dec 2026 12:52:02 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUY2LVFqb0dhcF9reDM1WTk1TFlma1FkU2tuWHhKb25BS3BYZEpxSmdyTzI4TmlCeHltZFhDRUhXS0RCQTJZMkVBcVplOHk0NzllSGpJalFBUUlRb3pxVTc4X1doOXFTYmtfUVRuY2FySVhzcXpsc3ZOcklsTzYtSzFUb1BvajRERkh5SlZKZlRKLXhHTWpsMzIxNGFodnZKaWFTX1RZWTVoUXJDQ1N4dA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.fool.com",
+      "title": "The Motley Fool"
+    }
+  },
+  {
+    "title": "United Airlines taps former American exec Raja to run lucrative loyalty program - CNBC",
+    "description": "United Airlines taps former American exec Raja to run lucrative loyalty program  CNBCFormer American Airlines Exec to Oversee United Loyalty Program  WSJUnited Airlines taps former AA exec Vasu Raja to lead MileagePlus in latest loyalty shakeup  The Points GuyUnited Taps Former American Airlines Exec Vasu Raja to Run MileagePlus  SkiftVasu is Back!  The Airline Observer",
+    "published date": "Wed, 16 Dec 2026 17:00:01 GMT",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1melpvYXFBZTZWd1NkOF9VTkVEZEJ4dEhsY1JIWV9keTkwaGVTVEtSRTFBU0staEpORW5HLUJQNDQ1aWRaaWt0MTlkdEswY1FSQ2RoWkRlMjQzV3Z5d0p2Q3JtRUt5VzFabHlFNll2bXVadXRibUFYSG5neDRtS1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cnbc.com",
+      "title": "CNBC"
+    }
+  },
+  {
+    "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations",
+    "description": "How China Obtained Export-Controlled AI Chips—and How to Stop It  Council on Foreign RelationsChinese companies hunt for access to AI chips in cat-and-mouse game with US  ReutersCFR finds a trade gap exceeding $31 billion in China’s chip and server imports  Superpower DailyWhy Washington’s AI Chip Controls Now Follow the Compute  The National InterestChip Export Curbs on China Tighten and Loosen Simultaneously  Legis1",
+    "published date": "Wed, 16 Dec 2026 18:00:58 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cfr.org",
+      "title": "Council on Foreign Relations"
+    }
+  },
+  {
+    "title": "American Airlines is making a big change to its frequent flyer program - Dallas News",
+    "description": "American Airlines is making a big change to its frequent flyer program  Dallas NewsAmerican Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing  CNBCAmerican Airlines is revamping its loyalty program and adding a new status tier  Yahoo FinanceAmerican Airlines Overhauls AAdvantage For 2027 — Credit Cards Get You Status, Non-Elites Earn 40% Fewer Miles  View from the WingAmerican Airlines is changing how you earn miles and elite status. Here’s what it means for you  CNN",
+    "published date": "Wed, 16 Dec 2026 16:20:39 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFNPQzhuR0dmbnJwdGdUSmpxNEUyZzNobDJHRUNGX0F0Tnl0MVd3WXZuUWQ4R0dYTW9TcXlpc25xZ1B1VmVqdW4wSmt6akZObzhsZkg0TkxTdUd1NHBhaGU4U0pURjlYcDZtTHJ2NDYtZzVVTkZOcHhsMlNjZVRMTkdQUHpYUlllSzZEdXpBU3M5eEdMZngwd083T2V4dGxKdHVCZVpGaUlIenZ3eVIycjZheXFFc1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.dallasnews.com",
+      "title": "Dallas News"
+    }
+  },
+  {
+    "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings - Yahoo Finance",
+    "description": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings  Yahoo FinanceApple announces $8.5 billion deal with Micron for memory  CNBCApple, Micron Announce Multibillion-Dollar Deal for Memory Chips  WSJApple and Micron Enter $8.5 Billion Partnership for Memory Product  BloombergApple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.  The Motley Fool",
+    "published date": "Wed, 16 Dec 2026 18:06:52 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://finance.yahoo.com",
+      "title": "Yahoo Finance"
+    }
+  },
+  {
+    "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble - Investor's Business Daily",
+    "description": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble  Investor's Business DailyThe Dow just wiped out its 2026 gains  CNNThe Dow and Nasdaq have erased their 2026 gains. These markets are still ahead  CNBCStocks fall again on Wall Street as Big Tech remains unsteady  AP NewsProducer price data adds to Wall Street's rate worries  Yahoo Finance",
+    "published date": "Wed, 16 Dec 2026 21:50:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzZ0c19mdy1RLU1kZ1NVUV9fUUFnN2xuMzlzRjVmcDVNT3EwUHNmN1hnRzZKejZxa0ozelZDbVl2Nzl5YnJtaWxMMmoxX3JGV002Q0hrVHZ5RU56QXJ3aWhMMEw3cDBDZ3k1QUhYb2dKdTVHeFBWMFd2UkVELXVGVjl1d09NQkVSb21MTVVhQWc5UjNXSDIwZnV2Z29WZHkzcEwtamx6Z2lGWVZLN2tkeQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.investors.com",
+      "title": "Investor's Business Daily"
+    }
+  },
+  {
+    "title": "Stock market today: Dow sinks, S&P 500 and Nasdaq drift higher as Nvidia stock rebounds - Yahoo Finance",
+    "description": "Stock market today: Dow sinks, S&P 500 and Nasdaq drift higher as Nvidia stock rebounds  Yahoo FinanceSee more headlines & perspectives on Google News",
+    "published date": "Wed, 16 Dec 2026 14:41:57 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWZDbDJRc2oyb3VLNlN4YzB3R05lYUNFN0VuZ0d1aldVN19WT3N0S2czOUpyVks1RDJKN2dPODNNZ05xc21ndEZfc0xkaDRXcm9tNW1OWkpidllrQmpfMDVOQVdQamYzeHJyakhsZVkybGxEbHdZQ0FQQ1B1NkJMcG1hN3pHOGRMa3NVZndXdFFGUE5lNWJiTm4wS1drRUFVOUdrUlpod1R1Y21HdWZjV3Nn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://finance.yahoo.com",
+      "title": "Yahoo Finance"
+    }
+  }
+]
