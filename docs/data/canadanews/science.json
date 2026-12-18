@@ -1,15 +1,5 @@
 [
   {
-    "title": "Meteor showers spotted throughout the years in Perth County - Midwestern Newspapers",
-    "description": "Meteor showers spotted throughout the years in Perth County  Midwestern NewspapersReflections: Shooting stars and local headlines  Stratford Beacon Herald",
-    "published date": "Thu, 17 Dec 2026 16:58:26 GMT",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwc2UtUndhdnVvaFo4NmhacGJnLXp1NS02bVpGTWVEc2YyOVdTM0tBLTFfQm1sRTFHRG01MWt0MU9XcTNMOHpreHdwQ2xCcURMRC1sSkNyMXMwa1pRZEFnYW4zWklrUEpGdXBaZFAzbGhJMThDOGtRUVd2UWE?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://midwesternnewspapers.com",
-      "title": "Midwestern Newspapers"
-    }
-  },
-  {
     "title": "Study finds ‘pit bull raptors’ were plentiful in Alberta 70 million years ago - Toronto Star",
     "description": "Study finds ‘pit bull raptors’ were plentiful in Alberta 70 million years ago  Toronto Star'Pit bull' dinosaur's face revealed by new fossils  CBCRare fossils found near Drumheller, Alta., reveal ‘pit bull-like raptors’  CP24Rare Drumheller fossils give shape to raptor’s ‘pit bull-like’ head  Calgary HeraldRaptor Dinosaur Known Only by Its Jaws May Finally Have a Face  Sci.News",
     "published date": "Wed, 16 Dec 2026 19:57:25 GMT",
@@ -17,6 +7,16 @@
     "publisher": {
       "href": "https://www.thestar.com",
       "title": "Toronto Star"
+    }
+  },
+  {
+    "title": "Meteor showers spotted throughout the years in Perth County - Midwestern Newspapers",
+    "description": "Meteor showers spotted throughout the years in Perth County  Midwestern NewspapersReflections: Shooting stars and local headlines  Stratford Beacon Herald",
+    "published date": "Thu, 17 Dec 2026 16:58:26 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwc2UtUndhdnVvaFo4NmhacGJnLXp1NS02bVpGTWVEc2YyOVdTM0tBLTFfQm1sRTFHRG01MWt0MU9XcTNMOHpreHdwQ2xCcURMRC1sSkNyMXMwa1pRZEFnYW4zWklrUEpGdXBaZFAzbGhJMThDOGtRUVd2UWE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://midwesternnewspapers.com",
+      "title": "Midwestern Newspapers"
     }
   },
   {
@@ -30,13 +30,13 @@
     }
   },
   {
-    "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life - Space",
-    "description": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life  SpaceThe Importance of Finding Carbon in a Prestellar Core  Universe Today",
-    "published date": "Wed, 16 Dec 2026 17:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObEFpZ3RQeEdUUjljT0U0WDdlVHRGcXR5eU9tQjQ2OHlnYzhad0E1V1d2dGhIZmpuUi1OdHdrbkNObVpYYmE3WjllNDh1LW9uQ2szZWNLbzZ4TEo0UEIxNm9PbmNabmdlWk55RjZ5MllHczV4MjF4ckJMYmo0Qm9rV28wM2RrT2pOTG81bmtZbnM5WnZtSmR4UG9ibWhkZ2Y0M3hNVi0xWkZ6WGNUUXhzVE9VakNBSzh2OUVPUXp3ajE2cDJnMUdSUjlnRnJmbXN2N0hoemFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile - WebWire",
+    "description": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile  WebWire‘Universe in Motion’ Review: New Views of the Sky on PBS  WSJWatch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)  SpaceDOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile  Rubin ObservatoryNSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile | NSF - U.S. National Science Foundation  U.S. National Science Foundation (.gov)",
+    "published date": "Wed, 16 Dec 2026 18:22:18 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IaWhxRnUwajJtS0FWZ3VnWERhaTdIVkxSeHJ2S0RyNUwyVndnQWVwNkNWMk5tX3JHRDlyQVljTGJQd3BPVXdfdzh6MmI5Q2ZLNU45TDNJWDdMelc3N0V5NQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.space.com",
-      "title": "Space"
+      "href": "https://www.webwire.com",
+      "title": "WebWire"
     }
   },
   {
@@ -50,33 +50,33 @@
     }
   },
   {
+    "title": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life - Space",
+    "description": "Astronomers discover 'chemically unique' star that could help hunt for the building blocks of life  SpaceThe Importance of Finding Carbon in a Prestellar Core  Universe Today",
+    "published date": "Wed, 16 Dec 2026 17:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObEFpZ3RQeEdUUjljT0U0WDdlVHRGcXR5eU9tQjQ2OHlnYzhad0E1V1d2dGhIZmpuUi1OdHdrbkNObVpYYmE3WjllNDh1LW9uQ2szZWNLbzZ4TEo0UEIxNm9PbmNabmdlWk55RjZ5MllHczV4MjF4ckJMYmo0Qm9rV28wM2RrT2pOTG81bmtZbnM5WnZtSmR4UG9ibWhkZ2Y0M3hNVi0xWkZ6WGNUUXhzVE9VakNBSzh2OUVPUXp3ajE2cDJnMUdSUjlnRnJmbXN2N0hoemFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.space.com",
+      "title": "Space"
+    }
+  },
+  {
+    "title": "Baby squid grow their brains with neurons made outside the brain - Earth.com",
+    "description": "Baby squid grow their brains with neurons made outside the brain  Earth.comThis Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ  Smithsonian Magazine🦑 These squids make their neurons outside their brains  Techno-Science",
+    "published date": "Thu, 17 Dec 2026 23:46:03 GMT",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRXBfSGMwdzdRVnRkREFlWGNzS1VEbnVPV2pBWFZuR0hseHZjSTNrRkFXYjlmUEhjNUJ5WkNNTTkwYllrcEtjeVo3eHd6cUtmRE5wMm4zNUlYY2hHVkNlbGJzT0JaSm95Zzh5RWxVa1VJaW5kVjhUa3hXcTNXaFVrNGQ0Vlh6d2t0MTF0NUp0d0tkaFpMbUhwb0dZcw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.earth.com",
+      "title": "Earth.com"
+    }
+  },
+  {
     "title": "NASA's Sun-spying MUSE observatory set to launch on SpaceX's Falcon 9 rocket in late 2027 - Starlust.org",
     "description": "NASA's Sun-spying MUSE observatory set to launch on SpaceX's Falcon 9 rocket in late 2027  Starlust.org",
-    "published date": "Thu, 17 Dec 2026 10:23:30 GMT",
+    "published date": "Thu, 17 Dec 2026 10:35:01 GMT",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzZ2b2pNdkYxVm44NjdjRnpmTVpPX0pKWUFJQndrNE14aUh0MnpKQWZmMGVtallpREJNUFNlUHBNS094VlhwQXF6d3lza21DbmlMRVFDZlE0RUFvRVVIVFVoVl9sZ19zUjZTdmpTUkRBbkFKa1hQcWRlSUtwNk5FaDBpZ3ZtQ2JxenlZVDFibTBhQ0gtenY4MVRud1dreFBtcDl4RU5MZkxsTjJHVVE?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://starlust.org",
       "title": "Starlust.org"
-    }
-  },
-  {
-    "title": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile - WebWire",
-    "description": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile  WebWire‘Universe in Motion’ Review: New Views of the Sky on PBS  WSJWatch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)  SpaceDOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile  Rubin ObservatoryNSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile | NSF - U.S. National Science Foundation  U.S. National Science Foundation (.gov)",
-    "published date": "Wed, 16 Dec 2026 18:22:18 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IaWhxRnUwajJtS0FWZ3VnWERhaTdIVkxSeHJ2S0RyNUwyVndnQWVwNkNWMk5tX3JHRDlyQVljTGJQd3BPVXdfdzh6MmI5Q2ZLNU45TDNJWDdMelc3N0V5NQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.webwire.com",
-      "title": "WebWire"
-    }
-  },
-  {
-    "title": "Inside an audacious Canadian planet hunter’s search for the next Jupiter - Be Giant",
-    "description": "Inside an audacious Canadian planet hunter’s search for the next Jupiter  Be Giant",
-    "published date": "Thu, 17 Dec 2026 11:00:04 GMT",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pc3ExMXE5MmZoY3hDb1I3WXFrWE90cnQxRE9sSEdXS0V6ZFdpeWFucGt0UmdibGVYVFhwc0JLaURQN1RPNnp4alVTNHpnVFNRTFV5Y3AxNVhITVAtcnZ4dUpBXzVDa3pqcVhnbHhfMmZ0N28?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.begiant.ca",
-      "title": "Be Giant"
     }
   },
   {
@@ -90,33 +90,13 @@
     }
   },
   {
-    "title": "Saturn’s Moon Titan Is Making Molecules That Could Help Explain How Life Began - ZME Science",
-    "description": "Saturn’s Moon Titan Is Making Molecules That Could Help Explain How Life Began  ZME ScienceStepping stone to amino acids discovered on Titan  Phys.orgALMA Detects Key Ingredient for Life’s Building Blocks in Titan’s Atmosphere  Sci.News",
-    "published date": "Thu, 17 Dec 2026 14:41:18 GMT",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XYUdqalFWNDFUM1BwcmpwRGNOMlYtSVV2QWNzWnBqcS1DdTZDUTduV1NNNzRiRVUyY19KZ0hBaDcwWGNQTG5TM3J1SmJiRWNPZkZCREJtck1kYWhLcno5VWJrX2cyeERxZ1lNdWNRclZqMHgwbDlVQzduXzFfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Inside an audacious Canadian planet hunter’s search for the next Jupiter - Be Giant",
+    "description": "Inside an audacious Canadian planet hunter’s search for the next Jupiter  Be Giant",
+    "published date": "Thu, 17 Dec 2026 11:00:04 GMT",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pc3ExMXE5MmZoY3hDb1I3WXFrWE90cnQxRE9sSEdXS0V6ZFdpeWFucGt0UmdibGVYVFhwc0JLaURQN1RPNnp4alVTNHpnVFNRTFV5Y3AxNVhITVAtcnZ4dUpBXzVDa3pqcVhnbHhfMmZ0N28?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.zmescience.com",
-      "title": "ZME Science"
-    }
-  },
-  {
-    "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form - WIRED",
-    "description": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form  WIREDAstronomers find the most pristine galaxy ever observed  Popular ScienceAstronomers 'can see how stars form' with galaxy discovery - Durham Uni researchers  BBCNearly pristine gas in a galaxy one billion years after the Big Bang  NatureSurprise find of pristine galaxy promises insights into first star formation  Phys.org",
-    "published date": "Thu, 17 Dec 2026 11:30:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVlkVU0xc084NUFZT3Z1UUMya1hDaVd0UzRFdHFZVkpuUl9zcWNpS0s3NXJkSXNvMVA5ZVZ5cFR0WWpOT2dmeWVtYXY1dVdvSGt0UGluTWNuNU9hOWZwWVQwbTR0VFhHN3M1MGRiU1pSSTZfeFhQUHpDWTRyLWdQa3d0UHpQV3BRSmU4STNXT0dtcm5EN1R0WmNVMA?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.wired.com",
-      "title": "WIRED"
-    }
-  },
-  {
-    "title": "🦑 These squids make their neurons outside their brains - Techno-Science",
-    "description": "🦑 These squids make their neurons outside their brains  Techno-ScienceBaby squid grow their brains with neurons made outside the brain  Earth.comThis Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ  Smithsonian Magazine",
-    "published date": "Thu, 17 Dec 2026 08:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1FfUXp0dzVESE5INTczbVNWTnVCZEJrOVBOeWhzTEdJZ0RtenNPd29BVC00LVVCbHh2WjNOSV9yRlpaZHNtT0ExbGphZ0p5RGl3MDFsWWNZU2VnZURsN1dFMUVPZjlSNlR2ZVRPOEVtSjg3dm9FdmZvNWIyRVRtTGJfc0tmUWU1Q3dv?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.techno-science.net",
-      "title": "Techno-Science"
+      "href": "https://www.begiant.ca",
+      "title": "Be Giant"
     }
   },
   {
@@ -130,33 +110,13 @@
     }
   },
   {
-    "title": "UK Space Agency awards £350,000 to support international space debris studies - Innovation News Network",
-    "description": "UK Space Agency awards £350,000 to support international space debris studies  Innovation News Network",
-    "published date": "Tue, 15 Dec 2026 10:29:51 GMT",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVdFLXVEQThidEpGYzM3SzJtdGtneHpWZkJ3V1FheEtzYXVTbHFOZ0dQTHNtM2xjMFlSSU5GVGt4SFNtUE1fTFh5ck9HNFVPMnQtUlc1dmhybTdtMzhKcllaZy1QQmdZTWRsTHpCQUY4TV9DWmxsbGNlNDVoTEtTWllmUzJXUEpISlFfWFF1aTZrQXZybE9qbWtJWjdUZk0?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Saturn’s Moon Titan Is Making Molecules That Could Help Explain How Life Began - ZME Science",
+    "description": "Saturn’s Moon Titan Is Making Molecules That Could Help Explain How Life Began  ZME ScienceStepping stone to amino acids discovered on Titan  Phys.orgALMA Detects Key Ingredient for Life’s Building Blocks in Titan’s Atmosphere  Sci.News",
+    "published date": "Thu, 17 Dec 2026 14:41:18 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XYUdqalFWNDFUM1BwcmpwRGNOMlYtSVV2QWNzWnBqcS1DdTZDUTduV1NNNzRiRVUyY19KZ0hBaDcwWGNQTG5TM3J1SmJiRWNPZkZCREJtck1kYWhLcno5VWJrX2cyeERxZ1lNdWNRclZqMHgwbDlVQzduXzFfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.innovationnewsnetwork.com",
-      "title": "Innovation News Network"
-    }
-  },
-  {
-    "title": "The Hubble Probes a Dark Nebula and Finds frEGGs - Universe Today",
-    "description": "The Hubble Probes a Dark Nebula and Finds frEGGs  Universe TodayHubble Reveals the Darker Side of Star Formation  NASA Science (.gov)",
-    "published date": "Thu, 17 Dec 2026 15:50:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSklQY2xiVmtnc3E5Sk9xcjB5ek9yS1VTNU02ZTh2NUlZdkI5b05Cc2lBcmkwR2RnSzM1Z3BBckVtZmtFNXY3Q3FkVndVWEowSXhuTnRuM1hvZHNYbkdVMHk2Uzdyc0FCMkZqN2JJRWFmaGN5OW91dVlSTDQ2M0VVSTF1R3V5MXVpZlo3bkw1Vng?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.universetoday.com",
-      "title": "Universe Today"
-    }
-  },
-  {
-    "title": "WESTERN UNIVERSITY Western study offers new insights into science of earthquakes - Education News Canada",
-    "description": "WESTERN UNIVERSITY Western study offers new insights into science of earthquakes  Education News Canada",
-    "published date": "Thu, 17 Dec 2026 08:25:18 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY0ltajFkSi1TemZmNEpmTE9PUTJLRTFDSkZNMHBvbVdxbU9FOGhrZjRCOXRsS2l6S2Y3YW9qNTZqSGY1aV9VSUx4SXNUQW1oN2ZNbTliX0w4NHdYTW9XWElfNUVMN3F1el9GRGF4eE54clRxbjFNaFV2cnEyWEd2ZmR6LWk3SDFpdTl0U0F0UTA1X0FEQlBVTXpCTHJlaFpma0hwZFNMS0E0TXkyejY5RzVsLTAxRVRlM0cwMGVmVHQzTExMZFBjRGcxNnRHRTJkYmVTMG9YeGxoS2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://educationnewscanada.com",
-      "title": "Education News Canada"
+      "href": "https://www.zmescience.com",
+      "title": "ZME Science"
     }
   },
   {
@@ -170,33 +130,23 @@
     }
   },
   {
-    "title": "Oil exploration leaves an unexpected mark on Alberta’s boreal forest - Earth.com",
-    "description": "Oil exploration leaves an unexpected mark on Alberta’s boreal forest  Earth.com",
-    "published date": "Thu, 17 Dec 2026 13:15:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaXN0NjFMV0wwYlRDc0xFb2lyRHVmYUhDV0dKd25KZWk1Vk51SUxWcHhOVkpTb0R0VlRQdHVYMmJtRXdQc3hnMEk4dERHQVJITUJBX2t1LWpGdzdEb1dzOFZuWFJzb1l4cUNSSnhyZHhoSy12T00tOTE3MzhCeF8zOGw5WWVfbmMwd1FSb1NXVC01cDlHNmZaSzhDSXVUN2p0dkdrZg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "WESTERN UNIVERSITY Western study offers new insights into science of earthquakes - Education News Canada",
+    "description": "WESTERN UNIVERSITY Western study offers new insights into science of earthquakes  Education News Canada",
+    "published date": "Thu, 17 Dec 2026 08:25:18 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY0ltajFkSi1TemZmNEpmTE9PUTJLRTFDSkZNMHBvbVdxbU9FOGhrZjRCOXRsS2l6S2Y3YW9qNTZqSGY1aV9VSUx4SXNUQW1oN2ZNbTliX0w4NHdYTW9XWElfNUVMN3F1el9GRGF4eE54clRxbjFNaFV2cnEyWEd2ZmR6LWk3SDFpdTl0U0F0UTA1X0FEQlBVTXpCTHJlaFpma0hwZFNMS0E0TXkyejY5RzVsLTAxRVRlM0cwMGVmVHQzTExMZFBjRGcxNnRHRTJkYmVTMG9YeGxoS2c?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.earth.com",
-      "title": "Earth.com"
+      "href": "https://educationnewscanada.com",
+      "title": "Education News Canada"
     }
   },
   {
-    "title": "We talk with two guys in space - NPR",
-    "description": "We talk with two guys in space  NPR",
-    "published date": "Wed, 16 Dec 2026 22:50:45 GMT",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcm1Kc3NXVjVuVnAtWE1VNlFXRHpqeXpBazQ4eUExRnI2Z0ZmUmVwalFBbms5VExjU0Z6MUlKUmZHc201QUJTZWJ0dVRKSXlMZ1prRGhObGcyVHN0el82Znp4OUxoazQyV2pWcU5WbDhOMWliMkIwaGh2X0JrOU5qZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Could hungry Martian microbes be breathing in the Red Planet's thin air? - Phys.org",
+    "description": "Could hungry Martian microbes be breathing in the Red Planet's thin air?  Phys.org",
+    "published date": "Fri, 18 Dec 2026 01:40:04 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vdm5JcFNkSjc0UE9hVWJvRTVfQkU0QXRtMWlNbzFOYmpwbGNLODJpdzd1enFDZ1dham5UTUxyejM1My0zRWU1ay05cFdqcHJFaGtBZkRBdDltTzlKT2dGbkVhWmJiZjhGOEJRUk9uX0tnRzZ0enZCMQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.npr.org",
-      "title": "NPR"
-    }
-  },
-  {
-    "title": "Scientists Discover How Plants Fight Parasitic Weeds - Farms.com",
-    "description": "Scientists Discover How Plants Fight Parasitic Weeds  Farms.comHost Plants Can \"Talk Back\" and Switch Off Genes in the Parasitic Dodder Vine Feeding on Them  Nature World News",
-    "published date": "Wed, 16 Dec 2026 13:13:45 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVVhcVUyYV9MaVBKR3NiZ0MtTFlSenNyQW54S2tuOTlsYU1RMGRWMUlGM2w2YklUdURaTlo1Vk1kVXVjNDhTalNfVTZWTUthQm1paWVTUXdGakZzTE1kcW1vRFE0dHRYT2dmaUtOcS1wUlcyeUp4SE9JeFEtOUJPMHlhX0psTUJZUm8xaHRaQndoVkVhQzF0dzlQSHpxSnhWMmc?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.farms.com",
-      "title": "Farms.com"
+      "href": "https://phys.org",
+      "title": "Phys.org"
     }
   },
   {
@@ -210,43 +160,13 @@
     }
   },
   {
-    "title": "Biodiversity has an overlooked partner: Chemodiversity - Anthropocene Magazine",
-    "description": "Biodiversity has an overlooked partner: Chemodiversity  Anthropocene MagazineChemical diversity may matter more than biodiversity for healthy ecosystems – new study  The Conversation",
-    "published date": "Wed, 16 Dec 2026 13:45:56 GMT",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaE5Ddk94dEpaVlZtVmdZZm5TajFtbUZCR0s2VUYzWjdRUm1mSWp5OTZYZktpMV9Rd2dMQlpyY2pvellERVJGZWpRZWwtcXNqcXhvOU44aXNhUVFabjVram1ySHBQQVVOenJMYmFsVDZodXhoWEttczNOOTdXWHNkUDVLY2lzV2ZmcnFaUUd2dTYtYlhVSzRvdDB4RTk1MzZh?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "We talk with two guys in space - NPR",
+    "description": "We talk with two guys in space  NPR",
+    "published date": "Wed, 16 Dec 2026 22:50:45 GMT",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcm1Kc3NXVjVuVnAtWE1VNlFXRHpqeXpBazQ4eUExRnI2Z0ZmUmVwalFBbms5VExjU0Z6MUlKUmZHc201QUJTZWJ0dVRKSXlMZ1prRGhObGcyVHN0el82Znp4OUxoazQyV2pWcU5WbDhOMWliMkIwaGh2X0JrOU5qZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.anthropocenemagazine.org",
-      "title": "Anthropocene Magazine"
-    }
-  },
-  {
-    "title": "U of T PhD student finds new dwarf planet candidate, thanks to Claude - Yahoo News Canada",
-    "description": "U of T PhD student finds new dwarf planet candidate, thanks to Claude  Yahoo News CanadaClaude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers?  Business InsiderHow an astronomer discovered another potential Pluto in 5 hours  The Washington Post",
-    "published date": "Wed, 16 Dec 2026 18:27:29 GMT",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YUzFWRmNuWmRsdUlFWkp1eWcwODY1a2xIRkFhLXVSU3hNekxHX2lmdi1NenY0dUtHODdma1pvNFkxcFlscDJpSktaZldwN09GbDJDZTI4VmJkeWNqSFFnS3A2dXRkdmoxdkxzWnhvSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://ca.news.yahoo.com",
-      "title": "Yahoo News Canada"
-    }
-  },
-  {
-    "title": "Raven: Blue Origin Renames Its Spacecraft As The Moon Race Heats Up - Mashable India",
-    "description": "Raven: Blue Origin Renames Its Spacecraft As The Moon Race Heats Up  Mashable IndiaBlue Origin Renames Blue Ring as Raven and Outlines Two Planned NASA Tasks  NeoTeo",
-    "published date": "Thu, 17 Dec 2026 11:48:04 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFRXSDdPc2VjU1VPbFNTbEc4QWQxVFpUYk1Gc0EtNVZmYzhoa19PMndrQ3RGYWg0OFRCS01abGF3QUc4NlliVWdNMmVRa01DcnFKMjJhN2wxZ18zMWNrWURZajNFMzNLTU5MMWxnYnY2cEoySVZuWFo4amI2RTZtVG8tN0RVbk1UeF9wLW91b1FrbkZXLWo4Z0VubzFDUm04MjVLemFHMWo?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://in.mashable.com",
-      "title": "Mashable India"
-    }
-  },
-  {
-    "title": "Missed the Geminids' peak? Islanders still have a chance to see shooting stars - CBC",
-    "description": "Missed the Geminids' peak? Islanders still have a chance to see shooting stars  CBCThe Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it  SpaceThe 'granddaddy' of meteor showers peaks this weekend. Don't miss it  CBCThis Week's Sky at a Glance, December 11 – 20  Sky & TelescopeWatch the Geminid meteor shower online with these free livestreams  Space",
-    "published date": "Mon, 14 Dec 2026 15:02:55 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pcFZxamNyR3o4NHVJTDJLTldSQWs4OHFFRWZRY0JPZGJHdjY4Q3N0Xy1DUnljaUZsamF5TVQ4UmtsZmN6bXJRcE5KRTl0RU9i?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.cbc.ca",
-      "title": "CBC"
+      "href": "https://www.npr.org",
+      "title": "NPR"
     }
   },
   {
@@ -260,13 +180,73 @@
     }
   },
   {
-    "title": "NASA's NICER X-ray telescope will burn up with a Cygnus cargo ship in May - MLQ.ai",
-    "description": "NASA's NICER X-ray telescope will burn up with a Cygnus cargo ship in May  MLQ.ai",
-    "published date": "Wed, 16 Dec 2026 22:59:16 GMT",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblRJRC04M1B1Z1BfYkt5dGR0Rm5zUGlnRVVzZzFoaUJ3TDVNNC1wN2xmV2ZCOE05QVJRX1BJbm5kQlVyWGp5NHgyYnE4VUlUQTZTUzd4Wl9wLWJ1UVIwYmxfaTNYdXg0UFpsMGhtcVNoaXplUmVYTXJxa3dfcmxKU1FoUXIxbzFPeFlCdmZCQ1ZkX19PV253Xw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Scientists Discover How Plants Fight Parasitic Weeds - Farms.com",
+    "description": "Scientists Discover How Plants Fight Parasitic Weeds  Farms.comHost Plants Can \"Talk Back\" and Switch Off Genes in the Parasitic Dodder Vine Feeding on Them  Nature World News",
+    "published date": "Wed, 16 Dec 2026 13:13:45 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVVhcVUyYV9MaVBKR3NiZ0MtTFlSenNyQW54S2tuOTlsYU1RMGRWMUlGM2w2YklUdURaTlo1Vk1kVXVjNDhTalNfVTZWTUthQm1paWVTUXdGakZzTE1kcW1vRFE0dHRYT2dmaUtOcS1wUlcyeUp4SE9JeFEtOUJPMHlhX0psTUJZUm8xaHRaQndoVkVhQzF0dzlQSHpxSnhWMmc?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://mlq.ai",
-      "title": "MLQ.ai"
+      "href": "https://www.farms.com",
+      "title": "Farms.com"
+    }
+  },
+  {
+    "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form - WIRED",
+    "description": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form  WIREDAstronomers find the most pristine galaxy ever observed  Popular ScienceNearly pristine gas in a galaxy one billion years after the Big Bang  NatureAstronomers 'can see how stars form' with galaxy discovery - Durham Uni researchers  BBCSurprise find of pristine galaxy promises insights into first star formation  Phys.org",
+    "published date": "Thu, 17 Dec 2026 11:30:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVlkVU0xc084NUFZT3Z1UUMya1hDaVd0UzRFdHFZVkpuUl9zcWNpS0s3NXJkSXNvMVA5ZVZ5cFR0WWpOT2dmeWVtYXY1dVdvSGt0UGluTWNuNU9hOWZwWVQwbTR0VFhHN3M1MGRiU1pSSTZfeFhQUHpDWTRyLWdQa3d0UHpQV3BRSmU4STNXT0dtcm5EN1R0WmNVMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.wired.com",
+      "title": "WIRED"
+    }
+  },
+  {
+    "title": "Biodiversity has an overlooked partner: Chemodiversity - Anthropocene Magazine",
+    "description": "Biodiversity has an overlooked partner: Chemodiversity  Anthropocene MagazineChemical diversity may matter more than biodiversity for healthy ecosystems – new study  The Conversation",
+    "published date": "Wed, 16 Dec 2026 13:45:56 GMT",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaE5Ddk94dEpaVlZtVmdZZm5TajFtbUZCR0s2VUYzWjdRUm1mSWp5OTZYZktpMV9Rd2dMQlpyY2pvellERVJGZWpRZWwtcXNqcXhvOU44aXNhUVFabjVram1ySHBQQVVOenJMYmFsVDZodXhoWEttczNOOTdXWHNkUDVLY2lzV2ZmcnFaUUd2dTYtYlhVSzRvdDB4RTk1MzZh?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.anthropocenemagazine.org",
+      "title": "Anthropocene Magazine"
+    }
+  },
+  {
+    "title": "The Hubble Probes a Dark Nebula and Finds frEGGs - Universe Today",
+    "description": "The Hubble Probes a Dark Nebula and Finds frEGGs  Universe TodayHubble Reveals the Darker Side of Star Formation  NASA Science (.gov)",
+    "published date": "Thu, 17 Dec 2026 15:50:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSklQY2xiVmtnc3E5Sk9xcjB5ek9yS1VTNU02ZTh2NUlZdkI5b05Cc2lBcmkwR2RnSzM1Z3BBckVtZmtFNXY3Q3FkVndVWEowSXhuTnRuM1hvZHNYbkdVMHk2Uzdyc0FCMkZqN2JJRWFmaGN5OW91dVlSTDQ2M0VVSTF1R3V5MXVpZlo3bkw1Vng?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.universetoday.com",
+      "title": "Universe Today"
+    }
+  },
+  {
+    "title": "U of T PhD student finds new dwarf planet candidate, thanks to Claude - Yahoo News Canada",
+    "description": "U of T PhD student finds new dwarf planet candidate, thanks to Claude  Yahoo News CanadaClaude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers?  Business InsiderHow an astronomer discovered another potential Pluto in 5 hours  The Washington Post",
+    "published date": "Wed, 16 Dec 2026 18:27:29 GMT",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YUzFWRmNuWmRsdUlFWkp1eWcwODY1a2xIRkFhLXVSU3hNekxHX2lmdi1NenY0dUtHODdma1pvNFkxcFlscDJpSktaZldwN09GbDJDZTI4VmJkeWNqSFFnS3A2dXRkdmoxdkxzWnhvSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://ca.news.yahoo.com",
+      "title": "Yahoo News Canada"
+    }
+  },
+  {
+    "title": "Missed the Geminids' peak? Islanders still have a chance to see shooting stars - CBC",
+    "description": "Missed the Geminids' peak? Islanders still have a chance to see shooting stars  CBCWatch the Geminid meteor shower online with these free livestreams  SpaceThe Sky Today on Monday, December 14: Catch the year’s best meteor shower  Astronomy MagazineOne of the biggest meteor showers of the year peaks Sunday. Here's how to see it  NPRGeminid meteor shower peak 2026: How and when to see it  BBC",
+    "published date": "Mon, 14 Dec 2026 15:02:55 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pcFZxamNyR3o4NHVJTDJLTldSQWs4OHFFRWZRY0JPZGJHdjY4Q3N0Xy1DUnljaUZsamF5TVQ4UmtsZmN6bXJRcE5KRTl0RU9i?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cbc.ca",
+      "title": "CBC"
+    }
+  },
+  {
+    "title": "Oil exploration leaves an unexpected mark on Alberta’s boreal forest - Earth.com",
+    "description": "Oil exploration leaves an unexpected mark on Alberta’s boreal forest  Earth.com",
+    "published date": "Thu, 17 Dec 2026 13:15:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaXN0NjFMV0wwYlRDc0xFb2lyRHVmYUhDV0dKd25KZWk1Vk51SUxWcHhOVkpTb0R0VlRQdHVYMmJtRXdQc3hnMEk4dERHQVJITUJBX2t1LWpGdzdEb1dzOFZuWFJzb1l4cUNSSnhyZHhoSy12T00tOTE3MzhCeF8zOGw5WWVfbmMwd1FSb1NXVC01cDlHNmZaSzhDSXVUN2p0dkdrZg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.earth.com",
+      "title": "Earth.com"
     }
   },
   {
@@ -290,13 +270,13 @@
     }
   },
   {
-    "title": "Exceptional taphonomy of a large tetrapod in a burrow and evidence of the earliest secondary occupancy (early Permian, Germany) - Nature",
-    "description": "Exceptional taphonomy of a large tetrapod in a burrow and evidence of the earliest secondary occupancy (early Permian, Germany)  Nature",
-    "published date": "Thu, 17 Dec 2026 17:42:18 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MY1lBR283TjJsWDdSRlQ3V0E2TDEwaXNzWWZmZlREZHBEMzZsaTBJMVRXc2M2YXVjSkZOWjQ4Y0pjcW93R2xPcnA0dkZmSDNRTTgyT19CWGFJb0ZsZTBj?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "UNIVERSITY OF OTTAWA Naked mole-rats breathe through their skin, study finds - Education News Canada",
+    "description": "UNIVERSITY OF OTTAWA Naked mole-rats breathe through their skin, study finds  Education News CanadaNaked mole rats have ability rarely seen in mammals — they can breathe through their skin  Live ScienceOne of The World's Weirdest Creatures Just Got Even Weirder  ScienceAlert",
+    "published date": "Fri, 18 Dec 2026 05:05:21 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXRyX0lNOUp3M1B2RUNsRmREYlhKZnhoUTJDSXcyajB0REtyWE9pZGdEdkVXczAxaGZ2NWFvMjU1WHN0YkdWd2ZEQlVWc2k3c2FnZzhWNFRSbFFoU3I3N2JWSWc5NTcyZklSa2o1dTZidFNuMlphaXdObzI5aTlySkc1c3U1Ylg5S3NZU29kVDN1QUp4ZmhtX0ZhQ2t2amk1UndmSjlQdjNCTG5hQVJ6bkhhRHlxT0tYRUxQR1FVVWpjcGRLdWRIdmFXYmdkcHAwa2c?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.nature.com",
-      "title": "Nature"
+      "href": "https://educationnewscanada.com",
+      "title": "Education News Canada"
     }
   },
   {
@@ -320,13 +300,13 @@
     }
   },
   {
-    "title": "Projected AMOC weakening linked to numerical rather than physical mixing - Nature",
-    "description": "Projected AMOC weakening linked to numerical rather than physical mixing  NatureNumerical mixing accounts for most projected Atlantic overturning slowdown in two climate models  The Watchers - Watching the world evolve and transform",
-    "published date": "Wed, 16 Dec 2026 16:49:57 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzaTVwVjRHRG1RX3lpeHBDVThPdG5WZ0dValhueXI4OGVuNklzRzZ6QWhuejZqbEtTSHVQVXdMWUZFenRIaXpROXRqYUR2eW9ORGxfSFJGLVc0TG9UYmhV?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "🐚 These snails decorate their shells - Techno-Science",
+    "description": "🐚 These snails decorate their shells  Techno-ScienceThese Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories, Study Suggests  Smithsonian MagazineHome Decor? These Snails Have Real Thoughts on the Subject.  The New York Times",
+    "published date": "Wed, 16 Dec 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLS02elpTbmYwY1NJZHpmNmJlTXNFdlM1VkJDNW43akRXNW5UamVjZW9BLXFSRnZiWm9pb05IRkRPbFpDRjd0cjd6bVRUckw2UUlkbGFGNjVVSmdMYzlTXzY5MGYyZmdHMUVxVTF2blZfcGRvT2ZKM2dMQjBMc2EzWkx1VU91RzdGbFlJ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.nature.com",
-      "title": "Nature"
+      "href": "https://www.techno-science.net",
+      "title": "Techno-Science"
     }
   },
   {
@@ -340,23 +320,13 @@
     }
   },
   {
-    "title": "🐚 These snails decorate their shells - Techno-Science",
-    "description": "🐚 These snails decorate their shells  Techno-ScienceThese Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories, Study Suggests  Smithsonian MagazineHome Decor? These Snails Have Real Thoughts on the Subject.  The New York Times",
-    "published date": "Wed, 16 Dec 2026 08:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLS02elpTbmYwY1NJZHpmNmJlTXNFdlM1VkJDNW43akRXNW5UamVjZW9BLXFSRnZiWm9pb05IRkRPbFpDRjd0cjd6bVRUckw2UUlkbGFGNjVVSmdMYzlTXzY5MGYyZmdHMUVxVTF2blZfcGRvT2ZKM2dMQjBMc2EzWkx1VU91RzdGbFlJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Adaptation to complex environments reveals pervasive trade-offs and genetic targets with pleiotropic effects - Nature",
+    "description": "Adaptation to complex environments reveals pervasive trade-offs and genetic targets with pleiotropic effects  Nature",
+    "published date": "Wed, 16 Dec 2026 11:50:08 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91ZVA2RmtpeUNkTUl2NFFjcTZmMklXNE81MEVVX1BkZ3dzLVBEcGdXLTBQNW84QVZlOWdQUEdWQlpMXzJxcl9oTWNqSHJoQkt2RFp3bVhpU2RTWEpBZGVz?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.techno-science.net",
-      "title": "Techno-Science"
-    }
-  },
-  {
-    "title": "Iran's Taftan volcano hasn't erupted in about 710,000 years. Satellites caught its summit rising 3.5 inches in 10 months - Futura, le média qui explore le monde",
-    "description": "Iran's Taftan volcano hasn't erupted in about 710,000 years. Satellites caught its summit rising 3.5 inches in 10 months  Futura, le média qui explore le monde",
-    "published date": "Thu, 17 Dec 2026 23:07:43 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZ2gxM3ExSFdTY2FIZ1JIRFpDcUpIZXFrbUpwZWJ1ZHpJSGNOd2RpUm5vSEZYeGNuMUlRY2VZQURYNVZueWw1bDhyYVNyemdPTEVqOHF3VV96NnhKSDVMbU9Xd1J1a0JGRmlUdWdvdzZ4STJNV1gtdVBrdVRLMnQ1czBvNkpLaXJpYnVCV1EwY0tEMEUxdWJhaTE5c3BOdHVERGs3cTJvZmM5akFuWVRYZmh4OW55WDh0X3BKLWgwTEQtZXRVOG1xcFM0TFkwTzdoOVRtamx4TlQxNV9GbFppMFZJZXU4dktFUmNTeUw0cU0?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.futura-sciences.com",
-      "title": "Futura, le média qui explore le monde"
+      "href": "https://www.nature.com",
+      "title": "Nature"
     }
   },
   {
@@ -370,16 +340,6 @@
     }
   },
   {
-    "title": "In Mars's northern lowlands, researchers mapped what looks like a continental shelf. It suggests an ocean once covered a third of the planet - Futura, le média qui explore le monde",
-    "description": "In Mars's northern lowlands, researchers mapped what looks like a continental shelf. It suggests an ocean once covered a third of the planet  Futura, le média qui explore le monde",
-    "published date": "Thu, 17 Dec 2026 22:08:51 GMT",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ1ZHQWZRZWs3aGNUanRTSlNlRmFwZ2NPTXMybFJTWFlVcy0xT1RMQzB4TWVabkE3VmR4VzVBUXpaeVJRWTdKZDBtX2VJSE00LU9BdDh3YklNSWRuMUt6N1lYd0xKWlZvSGl5NFZpeU9WWkdRTEo1ZEozcGpRd2g4MmpCd0JFTHRaY1pMUlhibmVoMGVBWE4ybjRIRVRfUUhzNG9pUTFVaF9RUDlUWnNsVE9mNzU5LUI2eHBLYzdkb3RaZTdnYjZYb1FnMHpUZmE5R3FQMU9qejVET3ZKNGxxSC1XaFM5SlMxeWFSWmZEUl9pa2h0Yk1VY0JXYUU1YWFiYUhaZXhnUmx4R2NO?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.futura-sciences.com",
-      "title": "Futura, le média qui explore le monde"
-    }
-  },
-  {
     "title": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact - Phys.org",
     "description": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact  Phys.org",
     "published date": "Thu, 17 Dec 2026 21:10:03 GMT",
@@ -390,6 +350,56 @@
     }
   },
   {
+    "title": "Rock diversity revealed by pinpoint landing: Japan’s first lunar lander uncovers mantle-crust evolution at Mare Nectaris - Science | AAAS",
+    "description": "Rock diversity revealed by pinpoint landing: Japan’s first lunar lander uncovers mantle-crust evolution at Mare Nectaris  Science | AAASJapan's Upside-Down Lunar Lander Finds Evidence The Moon Once Turned Inside Out  ScienceAlertJapan’s moon lander has found a rock from the lunar mantle for the first time  New Scientist",
+    "published date": "Fri, 18 Dec 2026 05:22:33 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5icGNhQi1MN0FTQ3hSZ09HUFA3alpTZDhLNkVrWUVaX2JjSjlXSGZxbnJPQ2w2Uy13R2ZveUxJeWo5X0kxd2VxWF9Ya05kWUxpR0V5cXNocTEyY19IcUtB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.science.org",
+      "title": "Science | AAAS"
+    }
+  },
+  {
+    "title": "In Mars's northern lowlands, researchers mapped what looks like a continental shelf. It suggests an ocean once covered a third of the planet - Futura, le média qui explore le monde",
+    "description": "In Mars's northern lowlands, researchers mapped what looks like a continental shelf. It suggests an ocean once covered a third of the planet  Futura, le média qui explore le monde",
+    "published date": "Thu, 17 Dec 2026 22:08:51 GMT",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ1ZHQWZRZWs3aGNUanRTSlNlRmFwZ2NPTXMybFJTWFlVcy0xT1RMQzB4TWVabkE3VmR4VzVBUXpaeVJRWTdKZDBtX2VJSE00LU9BdDh3YklNSWRuMUt6N1lYd0xKWlZvSGl5NFZpeU9WWkdRTEo1ZEozcGpRd2g4MmpCd0JFTHRaY1pMUlhibmVoMGVBWE4ybjRIRVRfUUhzNG9pUTFVaF9RUDlUWnNsVE9mNzU5LUI2eHBLYzdkb3RaZTdnYjZYb1FnMHpUZmE5R3FQMU9qejVET3ZKNGxxSC1XaFM5SlMxeWFSWmZEUl9pa2h0Yk1VY0JXYUU1YWFiYUhaZXhnUmx4R2NO?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.futura-sciences.com",
+      "title": "Futura, le média qui explore le monde"
+    }
+  },
+  {
+    "title": "Attachment styles, coping strategies and generalized anxiety in older adults with psychiatric disorders: a network analysis - Nature",
+    "description": "Attachment styles, coping strategies and generalized anxiety in older adults with psychiatric disorders: a network analysis  Nature",
+    "published date": "Fri, 18 Dec 2026 07:18:53 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BUW1uOXhQcXlxYVJBWjFUb3pEMEltVmRWNjlFdXNVUE1Jc0Ruckd2M0JzLUZNajRIVmU1VW9VNm4xSmQzUTBQaDNPNUMxV1dXY1NLQjNaRi1KcGdYZGMw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.nature.com",
+      "title": "Nature"
+    }
+  },
+  {
+    "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another - European Spaceflight",
+    "description": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another  European Spaceflight",
+    "published date": "Fri, 18 Dec 2026 06:00:27 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb09XSU15Y3NUWS1CLU5fcEtWZHdFRm9KZHp5T2FWYUo0S0kxT3ljMExiQ0JKTGItaFJ1dWFydGRZVWVlVTBSdnM2ekpPWmZIMkZkOTlqQmpaUm80RFhHRmE3bElKYXEtbHh3OVNmWGUxSkZvSm9qVmhxcHVXU3hreGtOTXdJSGZsZ2RHbU5JVjJxY3RUakFYT3NPaThBNEdGU0JWSjY2WXNDOFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://europeanspaceflight.com",
+      "title": "European Spaceflight"
+    }
+  },
+  {
+    "title": "Synthetic spike-in controls validate accuracy across sequencing platforms - News-Medical",
+    "description": "Synthetic spike-in controls validate accuracy across sequencing platforms  News-Medical",
+    "published date": "Fri, 18 Dec 2026 04:55:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWURpMDZCR09KVEwxeUVqUnZsb2xJdjZHX09kc1IySFhqb3FHNmtRcThVQXFSVk40TXVJLTlNMURYVnJCRHFUV2RsOHY2eFhHWnoxQWMyc1hKSGRnNllmNW9ndzVQcUotOG1rdlhGdXVVUVM1QzVtSm9jcmxXQ1JITlk0bHc5aWpwaG52Rlc5SlBUSUc5X0hGa19lbkF6YmVPQmg2S3MtaEl5b1VXOGFTQkVqRExEbTVMQWppLVB3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.news-medical.net",
+      "title": "News-Medical"
+    }
+  },
+  {
     "title": "Preview Of The 2026-27 ANSMET (Antarctic Search for Meteorite) Field Season At Dominion Range Main Icefield - Astrobiology Web",
     "description": "Preview Of The 2026-27 ANSMET (Antarctic Search for Meteorite) Field Season At Dominion Range Main Icefield  Astrobiology Web",
     "published date": "Thu, 17 Dec 2026 16:52:38 GMT",
@@ -397,6 +407,116 @@
     "publisher": {
       "href": "https://astrobiology.com",
       "title": "Astrobiology Web"
+    }
+  },
+  {
+    "title": "New calibration dataset improves ruby pressure sensing - AIP.ORG",
+    "description": "New calibration dataset improves ruby pressure sensing  AIP.ORG",
+    "published date": "Fri, 18 Dec 2026 05:04:47 GMT",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVVqeTRfeWNpZXJMTER3VXFlZUlNZWVsdlRtQWpaRnJRRW84SlYycHB2YldzWW8zY0tGOTRIR3haaThBNzE0ZFBCQVBlX3RwMU9TMHN4R3pqVzdldVlLQnhlMll6bTJ4aDFrNHJSY2tVSlZvcWw2VXoxTXNzNWttb3BTR2l3eW5aNFg3Wg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.aip.org",
+      "title": "AIP.ORG"
+    }
+  },
+  {
+    "title": "+2 reading frame plasticity and sequence repurposing drive functional overlapping gene birth in human and other animal genomes - Oxford Academic",
+    "description": "+2 reading frame plasticity and sequence repurposing drive functional overlapping gene birth in human and other animal genomes  Oxford Academic",
+    "published date": "Fri, 18 Dec 2026 04:23:28 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2ZJZjhHQTZhNVNKYjUwS0c1VmNyeTJib3dTVTJpaGxQWlFqSUZ5X04wVUpCUjhpSmpNWTVWUFRhSV9IU3g0a3UyU044ek5FeWdrWDJlVE5lV1U3ZmNlbWVxZlNQMC1IUzF6dzdtLWthOEVGVzZYYlRFeW9ZdVdpaEVJRXJLa1k?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://academic.oup.com",
+      "title": "Oxford Academic"
+    }
+  },
+  {
+    "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates - Phys.org",
+    "description": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates  Phys.org",
+    "published date": "Fri, 18 Dec 2026 02:20:04 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlUxSFZPc0tvcWJVZmZoZFBtMGljRk5Xam5FX3h6UkppZ2piM1cyVnVJR2hmVDIzQ1JHSDhuUzEyajZGWkpKd29CRFc4RXZqV1RXOXA1OFRnLTNkV3RpVjlHOHNFV2E2WHVzNk1LZExvb2cwMUV3Q1lKU3FZNFAtQk53?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://phys.org",
+      "title": "Phys.org"
+    }
+  },
+  {
+    "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi - Space",
+    "description": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi  SpaceNASA: A \"Life-threatening Situation\" On Boeing Starliner  NASA WatchULA starts preparing Atlas V rocket for new Starliner mission to the ISS  SpaceNASA Invites Media to Boeing’s Starliner Launch  NASA (.gov)ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1  NASA (.gov)",
+    "published date": "Fri, 18 Dec 2026 00:04:09 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.space.com",
+      "title": "Space"
+    }
+  },
+  {
+    "title": "A CRA2–CEPD shoot module promotes root nodulation competence in elevated CO - John Wiley & Sons",
+    "description": "A CRA2–CEPD shoot module promotes root nodulation competence in elevated CO  John Wiley & Sons",
+    "published date": "Fri, 18 Dec 2026 03:57:15 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uYi1JMkllOFBkQWFFTWVhc2ZsWld5Q0REdDJOb2Uya3RkTVRULXQ1ODVkMmsyY3ExTDRMeFRHMENmR05ZZlhhWVk4d1F0ZFhtd0xCT0xialYzWDVtaENVdkcybVVZeVFJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://nph.onlinelibrary.wiley.com",
+      "title": "John Wiley & Sons"
+    }
+  },
+  {
+    "title": "Comparative genomics of orchid mycorrhizal fungi reveals lineage-specific trophic strategies - John Wiley & Sons",
+    "description": "Comparative genomics of orchid mycorrhizal fungi reveals lineage-specific trophic strategies  John Wiley & Sons",
+    "published date": "Fri, 18 Dec 2026 03:57:05 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYakI5Y2hfNks0aHV3UGJhUWhCVlJrZEdpVjQtR3RSYWlTWDBHMDhFRW1HQmhndGQ0eEZSTGZ4VHo4QXZ1QjVPMHdHYUJCWGtuU1VXVDJrM1RxcUF6RkVFWk5kallURzJX?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://nph.onlinelibrary.wiley.com",
+      "title": "John Wiley & Sons"
+    }
+  },
+  {
+    "title": "Characteristics of intrinsic BOLD oscillations in the developing adolescent brain and their structural mappings and cognitive correlates - Nature",
+    "description": "Characteristics of intrinsic BOLD oscillations in the developing adolescent brain and their structural mappings and cognitive correlates  Nature",
+    "published date": "Fri, 18 Dec 2026 03:22:52 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RS1NOUTJtVHlfdUNOMmNVMGU0aUotVVFlLVBIRDdKQTZESnVjODhJTzFDaVAwLTR3OHc1SkdvYm0tM0JBeTgwRXplVk5pdnA4R1JSc3NnQm5NODZMRXJ3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.nature.com",
+      "title": "Nature"
+    }
+  },
+  {
+    "title": "Cumulative exposure to trauma and socioeconomic stressors and mental health across eight countries - Nature",
+    "description": "Cumulative exposure to trauma and socioeconomic stressors and mental health across eight countries  Nature",
+    "published date": "Fri, 18 Dec 2026 03:53:17 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GUWZwdl9qRFJHb3c0SUNrTzdfaWY3WHRWX0JrR1NZcTZrNFoweV9FMllHUzljNE9Ec25kaEhnWHRCbzZidktQVURfVzVNd29YMGV4VUx3U2RadkdJVG1F?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.nature.com",
+      "title": "Nature"
+    }
+  },
+  {
+    "title": "Celebrate the holidays with this nanoscale Christmas tree - Ars Technica",
+    "description": "Celebrate the holidays with this nanoscale Christmas tree  Ars TechnicaWorld’s tiniest Christmas tree created at 1/50,000th the width of a human hair  The GuardianLab says it created the world’s smallest Christmas tree  CTV NewsHenriques: Watch: Scientists create world’s tiniest Christmas tree, make it twinkle  The Times of India",
+    "published date": "Thu, 17 Dec 2026 20:51:14 GMT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXhSQjRnekJIckpicTdfOUdCQnhOc1c1elRRX2wtdlRDTHU2NlRsbGwyUnhIcWFpRWVma21MNlZ1cHVjRF95bVE0YTFHM2JSRDJSWjNzWWpsZ0dmTmZnSkktZjFuX0JVYWRJRnBSbDFtY0E0NTliRHFDUFR6WTM4TUVPTzVyREllOXJYRlVDWF9tZ05FRnNFMmxyaGlVNlE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://arstechnica.com",
+      "title": "Ars Technica"
+    }
+  },
+  {
+    "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel - Space",
+    "description": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel  Space",
+    "published date": "Thu, 17 Dec 2026 21:57:09 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVmVwc1NSNTdpRGNfNFVZTV9VWmMtcFJKZzROUkxrTjhmb0EwNW5yQUlCaEVaaUNLYUZLdE5TRlNsZW1qV3dvYW9DNW9iREllWmpwQ2kwY3RFVGllVlpSODRFRkgxaUZZZWI0RFR5bmJzY3VkRjQ3M3EwTkplUWZ3RUZNR1dfQTRSWFVEYmE3bmhoQUhsaHRwM2I5dzRNaUl0WkwwQWZVTWkxUmhhZWtMS0tXOFlmc2dINkZucDRLQVN3UDFBTnhHVFE5VFp2UnRhQU55TEpmRDVtNG9RVXRv?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.space.com",
+      "title": "Space"
+    }
+  },
+  {
+    "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope - The Conversation",
+    "description": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope  The Conversation2026 gave us the greatest map of our galaxy ever. Here’s how to read it  Scientific AmericanHeaviest known 'sleeping' black hole may be a relic of the young Milky Way  Phys.org",
+    "published date": "Thu, 17 Dec 2026 21:56:26 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbXNvSFBVODlFNTZMa1FENGlNZlppUTlMQURzcU52QzNxejBnNWZaQlgwbFBCUWRhNDFJMUpxVDJFQlFod0Y3TXZ0Y0J3YmlxNGdoV2lJSjBDMTgzalEwb2lkNzJQY0I3WS1XRm9jMXN0VTFtVTVQeDZoQi0yeWwxT3NXOXBQb0huVUowelRuemplTmtxMThtVVBPVWFzN3dCR2JpZ0JRaXNFLVNNaEpIOUMwbU9mSl9ubi1CbWdlc2NEQjJDM2pmU2tiU0lkeGVrQmZyNzl5MW5ISGtNUkRfNnpDYzJkU3M?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://theconversation.com",
+      "title": "The Conversation"
     }
   },
   {
@@ -420,6 +540,16 @@
     }
   },
   {
+    "title": "Taking quantum computing from lab into industry - New Scientist",
+    "description": "Taking quantum computing from lab into industry  New Scientist",
+    "published date": "Fri, 18 Dec 2026 03:35:05 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWndiQzNYVEdVNE5Lc0dXUnM3c3RULURxLWVUMUd5RHFOckExTm1ZV1BxV1FZd1pqcjVFNFVaNHZXS0FybzRfRWl2NTBGQzlIQ2kzRjlsbWh3aXJsR1VtdE50d2tQSUt5Y2hLSFhaYTEwaFhrX1lNS3NYZUdMNlBPa0ZxMlZLX1N5ZF95bVo4Z3c3UHB4S2dtemcwUGRGNFgwYVROZ0JGbWN3c3hlbVRmbHoyTWpWcmpSaEZsb1lIcXlCQ2dRSnh4b05FM0lNSmNGVjE1RzhHY3Boa1FpWVJqXzlzVHpsMlQ1a1FFcEtmNERJTzhoVWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.newscientist.com",
+      "title": "New Scientist"
+    }
+  },
+  {
     "title": "Hera closes in on worldlet in motion - Phys.org",
     "description": "Hera closes in on worldlet in motion  Phys.orgSee more headlines & perspectives on Google News",
     "published date": "Thu, 17 Dec 2026 18:20:07 GMT",
@@ -427,6 +557,16 @@
     "publisher": {
       "href": "https://phys.org",
       "title": "Phys.org"
+    }
+  },
+  {
+    "title": "Antarctica compared to a marshmallow as ground rises up to 2 inches a year amid melting - Yahoo News Canada",
+    "description": "Antarctica compared to a marshmallow as ground rises up to 2 inches a year amid melting  Yahoo News CanadaSee more headlines & perspectives on Google News",
+    "published date": "Thu, 17 Dec 2026 23:28:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkFHN0poQUpfYnQ3ZDlsVE5VVV9ka3dIeXh5UUROaEpNMFZUUEZIU1dmQ1hPWDV4eFZLTm1mLTlSNllTcGRWMFp3SDkzQWIzdGk2TXZKRGt0dEdFOV9NVlg0VTUzZVMzdzE4OWhwNVowX255QlMtalEzYUl4UEd4Y2psVTVtaHF2NjFjaEd3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://ca.news.yahoo.com",
+      "title": "Yahoo News Canada"
     }
   },
   {
@@ -441,7 +581,7 @@
   },
   {
     "title": "In 2002, an expedition dug a bird-like dinosaur out of the Gobi. Its arms turned out to be strangely short - Futura, le média qui explore le monde",
-    "description": "In 2002, an expedition dug a bird-like dinosaur out of the Gobi. Its arms turned out to be strangely short  Futura, le média qui explore le mondeNew dinosaur discovery shows bird relatives evolved along different paths  Phys.orgA new story about the evolution of birds  The Economist",
+    "description": "In 2002, an expedition dug a bird-like dinosaur out of the Gobi. Its arms turned out to be strangely short  Futura, le média qui explore le mondeA new story about the evolution of birds  The EconomistNew dinosaur discovery shows bird relatives evolved along different paths  Phys.orgShort-Armed, Bird-Like Dinosaur Unearthed in Mongolia  Sci.NewsAncient predator with tiny arms tears up the rules of dinosaur evolution  New Scientist",
     "published date": "Thu, 17 Dec 2026 13:33:25 GMT",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa0UwbGJfa0ZFNm1sN3dINnFhYy1qODFJTWlYODhOUGltOG9SUkxDMGZNZHJtZHFpa3cxVXNSa2RYU1VteXI3bjFoUkkzYVhHMWZxVEpNYUlBYXlwOWNFcjAteUlCZjA2Q1pVMU4ySFl2NEZLX0l0YU8wUDJPWjhQaG1UZ0pfZVFnbFpQTFMyaEY5Z2d1MVNucFZzZ1YybmNqUDNpLXoxUE42RWZnVElISkpuTFNpZGM4eG1MbnRidWdVVV9FRU9TejduYUpWTTFwRFNhcFZFYU1CUkFSZVhKUEw0ekI?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -450,13 +590,13 @@
     }
   },
   {
-    "title": "🎨 A few hundred grams to paint an entire airplane? - Techno-Science",
-    "description": "🎨 A few hundred grams to paint an entire airplane?  Techno-Science",
-    "published date": "Thu, 17 Dec 2026 12:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYW5WNzQzVHdEMElvUTFnQkI5R0U5MDRUTkZmVmdoZEVrUFFiWmJDdm9lNUU1cmJJWmthMDJTNXU5Z2ZqU3NPeEp4V3RyVVFTOE42SE1EUFhyNnFvVTVnOWtzN19pcUI3b0d5dExJRGltNUN6MHBtcGJHQ1ZfZTdrRnViTWs1S2t2bkgwdWVaVm5CRVpOdkM3MmFZOEczd1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Hundreds of bones of extinct ice-age bears discovered in a cave high in the Alps - Live Science",
+    "description": "Hundreds of bones of extinct ice-age bears discovered in a cave high in the Alps  Live Science",
+    "published date": "Thu, 17 Dec 2026 10:17:27 GMT",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXRrYmdBblJWTFg4STloTUxNRHdBTHAxNEZnWmxjcUpmcFRTM0NtemZCVmRfNW5YNFBXRVVYY0w5X1pWSjdEdjZpRGFseVZYR3B5N0N4R0YzeU5hbFEwOElmRW1VS1B3b3kxZTR1NGt5TWNCYlJ4eWJMS2NMajVTWlRiT1VwUVBXcWxjWFdmR3B5eTZWYUhzNWt1NUpmNXU5cXh5cW1zNVAyUVZwMTlqRTFscUlZOEYwYUxPWEVR?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.techno-science.net",
-      "title": "Techno-Science"
+      "href": "https://www.livescience.com",
+      "title": "Live Science"
     }
   },
   {
@@ -470,18 +610,18 @@
     }
   },
   {
-    "title": "Deep ocean began oxygenating 600 million years ago, ancient seafloor rocks reveal - Phys.org",
-    "description": "Deep ocean began oxygenating 600 million years ago, ancient seafloor rocks reveal  Phys.orgStudy Finds Deep Ocean Began Oxygenating 600 Million Years Ago  Chinese Academy of Sciences (CAS)",
-    "published date": "Wed, 16 Dec 2026 20:00:06 GMT",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01Yl9QTTJPU1MyUWFNRDZORENnRkNTMEF3Vm4yM0FvTXNqT0pGR2VBcHdqWDVZY3prR0tRWWRoNzViRGVBUFhHQ09CaVY3UDhLNHhTVFhOUWFnNjlvTUtNZHJRT050Q1gzc2dQanVybVJMVkYtVDNtWWN3NA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "🎨 A few hundred grams to paint an entire airplane? - Techno-Science",
+    "description": "🎨 A few hundred grams to paint an entire airplane?  Techno-Science",
+    "published date": "Thu, 17 Dec 2026 12:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYW5WNzQzVHdEMElvUTFnQkI5R0U5MDRUTkZmVmdoZEVrUFFiWmJDdm9lNUU1cmJJWmthMDJTNXU5Z2ZqU3NPeEp4V3RyVVFTOE42SE1EUFhyNnFvVTVnOWtzN19pcUI3b0d5dExJRGltNUN6MHBtcGJHQ1ZfZTdrRnViTWs1S2t2bkgwdWVaVm5CRVpOdkM3MmFZOEczd1E?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://phys.org",
-      "title": "Phys.org"
+      "href": "https://www.techno-science.net",
+      "title": "Techno-Science"
     }
   },
   {
     "title": "NASA's Hubble catches an exploding star - Phys.org",
-    "description": "NASA's Hubble catches an exploding star  Phys.orgNASA’s Hubble Catches an Exploding Star  NASA Science (.gov)",
+    "description": "NASA's Hubble catches an exploding star  Phys.org",
     "published date": "Wed, 16 Dec 2026 21:00:07 GMT",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uMWtoa09VQjBsTGF3U0xYSnE4b2lUMGNCYld5bk90MUJCd1dIVTFsSWdQMVlSdDdUQThHZ0EtSDRQTWJzazJtY0hwNXozZHNUY05XUHl5WXE0T05mc0lpTg?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -490,13 +630,33 @@
     }
   },
   {
-    "title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos - The Guardian",
-    "description": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos  The GuardianWhat Theologians See in NASA’s New Photos of the Universe  The New York TimesThe first photos captured by the Nancy Grace Roman Space Telescope | story | Kids News  CBCNASA's Roman captures oddball stars blinking in Large Magellanic Cloud  Phys.orgNASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos  Space",
-    "published date": "Thu, 17 Dec 2026 09:58:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYkczNnJ5dTZ0VEZRVjRVZ2xLLUZXbzRTT3pYMHNxTlpOMGdjZXVNQWFFSGJvT2FBNlg2WTZBeEhpQ3NNUzFDSm1oVVVObFhjVFlMMV9wUEplSTFkTjNlX21ZS25TaFJHTWk0SVphd2Rtc1plMTBJQmlLNnhxTnZraVJvazlzMUoxWHE4UnpkU2M0ZEhzeDJDY2RBUzJHaXRLVDltMzAxQldZeEt0MXBWaG50Y0FPaU5YaUxmR0NUTDVWLW9zMEVXalZMZlhyNW1lSXlIWTZQM2g2R1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Deep ocean began oxygenating 600 million years ago, ancient seafloor rocks reveal - Phys.org",
+    "description": "Deep ocean began oxygenating 600 million years ago, ancient seafloor rocks reveal  Phys.org",
+    "published date": "Wed, 16 Dec 2026 20:00:06 GMT",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01Yl9QTTJPU1MyUWFNRDZORENnRkNTMEF3Vm4yM0FvTXNqT0pGR2VBcHdqWDVZY3prR0tRWWRoNzViRGVBUFhHQ09CaVY3UDhLNHhTVFhOUWFnNjlvTUtNZHJRT050Q1gzc2dQanVybVJMVkYtVDNtWWN3NA?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.theguardian.com",
-      "title": "The Guardian"
+      "href": "https://phys.org",
+      "title": "Phys.org"
+    }
+  },
+  {
+    "title": "Asteroid Bennu sample contains molecules tied to DNA, RNA, and cellular energy - The Brighter Side of News",
+    "description": "Asteroid Bennu sample contains molecules tied to DNA, RNA, and cellular energy  The Brighter Side of NewsBennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years  Phys.orgPolyphosphates in samples from asteroid Bennu  Nature",
+    "published date": "Thu, 17 Dec 2026 15:07:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGJmNjYwcHROR3p5cVV6dnpZSGpPckg4NnVKSmctNGJXbXVMX0hNaEZHOTJ2MU5JVVU1X1dpN19DNzV0d2hZSnFFV2g1ZTd5VDVxZkZ4djVaVWc1YTdIWnZzRDk1QjAyZzUtWGxFVF9jeU5BU2g3ak9nVEFjcENfbWdwVVVFMl83OVRRZnNYNDVYdFplY2VTcmdqQ3BJaXlfU1V2Y2I2bmw5ZG53V3Vndml0QVRVUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.thebrighterside.news",
+      "title": "The Brighter Side of News"
+    }
+  },
+  {
+    "title": "NASA's Jason Rhodes: Roman Telescope Arrives as Evidence for Changing Dark Energy Grows - BigGo Finance",
+    "description": "NASA's Jason Rhodes: Roman Telescope Arrives as Evidence for Changing Dark Energy Grows  BigGo Finance‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos  The GuardianWhat Theologians See in NASA’s New Photos of the Universe  The New York TimesThe first photos captured by the Nancy Grace Roman Space Telescope | story | Kids News  CBCNASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos  Space",
+    "published date": "Thu, 17 Dec 2026 20:08:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PNEVEN2Q0T3dDMExWYkRBUnBScU9aWnVUU0dkcEZjUlFkc09JdVl0RXI1US1yNjE5TXFmYXpHMUxyNjBFZE5RZnhiN3FheGdkUk9uRUk0X3VfeGM?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://finance.biggo.com",
+      "title": "BigGo Finance"
     }
   },
   {
@@ -510,20 +670,20 @@
     }
   },
   {
-    "title": "Stone Age carvers cut a 12-foot moose into rock beside a Swedish river. Researchers think it pointed hunters to game - Futura, le média qui explore le monde",
-    "description": "Stone Age carvers cut a 12-foot moose into rock beside a Swedish river. Researchers think it pointed hunters to game  Futura, le média qui explore le monde",
-    "published date": "Wed, 16 Dec 2026 14:06:22 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbktScUZIeVFxTm1JZlFRYWpPb09RdVRNd2NDeFZqbW92cXRPQlY5aHhmUTZPN1VNSnFMOGNIOHpEQ2JCTkgwNHBlakd5cDEzYTROYk5rdUgwMHhtY3B2QzZKd1czYnpudDVpbHlIUnQ3amNzbjk5TFNGaEZoQ2J0Vjl3ZjFVdy1uSlQ1a2ZVM0lnWjFSTm01Y0ZlS0dWUjAtR2Z3SDhjVTl4bzl6MU9KaG9KT3ZaeFAzS09CaldnTW00M2JkNGZHODBIOXpycmhIZkpRaEw3UzdJekFMZmNtLWN6REI0ZVU5amJSSDctSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.futura-sciences.com",
-      "title": "Futura, le média qui explore le monde"
-    }
-  },
-  {
     "title": "How many gigantic sandworms exist in Dune? Seismology has an answer - Phys.org",
     "description": "How many gigantic sandworms exist in Dune? Seismology has an answer  Phys.org",
     "published date": "Wed, 16 Dec 2026 22:40:06 GMT",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QWC1NYjdveTZOZ3AwMXotdDBtNXhTdnNEaUp3WW0weENYSTl4UHJLWEY4UVNPZWd1eWZFejVGUGJjbGF0Q0pTX0pvQXdhRkp2alFabHZGTzNWZ0YzMHFreFJRbUhZRlZSdFR5VE5Wdm5wM0x5dFBmeg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://phys.org",
+      "title": "Phys.org"
+    }
+  },
+  {
+    "title": "The Star of Bethlehem may not have been a real star - Phys.org",
+    "description": "The Star of Bethlehem may not have been a real star  Phys.orgNothing in astronomy explains the Star of Bethlehem  Popular ScienceStar of Bethlehem was no comet. So was it a legend or a miracle?  The TimesScientist who did not see the light claims star of Bethlehem was not real  The Telegraph",
+    "published date": "Thu, 17 Dec 2026 21:00:10 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NR3RtRW9lWHBjOGkxc0tkdG1Yc2xuWnZsbGNkTnpOVGdnUWwzdjJURDVIQ1NFaW43QU5uS0lTdjlpYW5YWGh5NFdCVWJQVlk3UktqTmkzSXpIRTNsN2R1SWxrV3I?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://phys.org",
       "title": "Phys.org"
@@ -537,166 +697,6 @@
     "publisher": {
       "href": "https://www.space.com",
       "title": "Space"
-    }
-  },
-  {
-    "title": "Physicists Discover a Flaw in a 125-Year-Old Theory of How Light Reflects Off Metal - ScienceAlert",
-    "description": "Physicists Discover a Flaw in a 125-Year-Old Theory of How Light Reflects Off Metal  ScienceAlertNew Experiment Exposes a Flaw in a 125-Year-Old Theory of Light  SciTechDaily",
-    "published date": "Thu, 17 Dec 2026 06:00:58 GMT",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDlWZHpMN1ZNSzNIampSOFBPTzcxdGJkcDlIUnRRY0ZJTGxNS3lMa0wzdkJwZkQyai01bGFDeV9zR2dBSmROak5UYjBkbmg0MkVmOHBwdHVVNEJ1ZlgtQ2dabDNIM3ZIYUtKZWhJU0hpcGVkUjJqajdubHdhSkQzNTZwQl9xeUtaLWQzX2d4Q1ZLR0pXalUtclM4VWFTRjhrN0ZWUjRGRTJLV3dL?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.sciencealert.com",
-      "title": "ScienceAlert"
-    }
-  },
-  {
-    "title": "The Star of Bethlehem may not have been a real star - Phys.org",
-    "description": "The Star of Bethlehem may not have been a real star  Phys.orgNothing in astronomy explains the Star of Bethlehem  Popular ScienceScientist who did not see the light claims star of Bethlehem was not real  The Telegraph",
-    "published date": "Thu, 17 Dec 2026 21:00:10 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NR3RtRW9lWHBjOGkxc0tkdG1Yc2xuWnZsbGNkTnpOVGdnUWwzdjJURDVIQ1NFaW43QU5uS0lTdjlpYW5YWGh5NFdCVWJQVlk3UktqTmkzSXpIRTNsN2R1SWxrV3I?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://phys.org",
-      "title": "Phys.org"
-    }
-  },
-  {
-    "title": "How accurate is Santa’s annual classification of children? - EurekAlert!",
-    "description": "How accurate is Santa’s annual classification of children?  EurekAlert!Scientists Question Santa's List: Is it Right to Divide Children into \"Good\" and \"Bad\"?  Gazeta ExpressSanta doesn't exist. But scientists want his 'Naughty List' to be scrapped  WION",
-    "published date": "Thu, 17 Dec 2026 07:07:43 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96TFc2cHE0WkJlQUJRaUktcTBTNkVNZmFhcmNlSUJNWnR2d1FpY2psN1ZvNm4zSzctekxGNnBQQkxiLWF0RzdtNFVFMHNEb2NlLTlaQWQxVkkzc1RN?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.eurekalert.org",
-      "title": "EurekAlert!"
-    }
-  },
-  {
-    "title": "Physicists link flying plane to single atom across 10 km quantum link - MLQ.ai",
-    "description": "Physicists link flying plane to single atom across 10 km quantum link  MLQ.aiPhysicists Link a Flying Plane to a Single Atom in a Quantum Internet First  ScienceAlert",
-    "published date": "Wed, 16 Dec 2026 11:59:14 GMT",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3ZwUjVhWFN6SGF4Mk5TaGNSX2s1Z1RNOG9tQzliMTFscm5Pc1d1NU1iR3pvbTJEYU1vNzQ5VVY5ZFFLYTZTaDFNMV8yUzJTczlaR3hUQVllOWpQNmx0UVp6ZUpDUlBHSEFOWDNvaVdJVGtlVmtOME1FRGlLQWxRTE9WNkgwR1FjalZ1eWtYOFU0MG1X?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://mlq.ai",
-      "title": "MLQ.ai"
-    }
-  },
-  {
-    "title": "Asteroid Bennu sample contains molecules tied to DNA, RNA, and cellular energy - The Brighter Side of News",
-    "description": "Asteroid Bennu sample contains molecules tied to DNA, RNA, and cellular energy  The Brighter Side of NewsBuilding blocks of life found in samples of asteroid Bennu that NASA returned to Earth  SpacePolyphosphates in samples from asteroid Bennu  NatureBennu sample reveals life's phosphorus chemistry, answering a question U of A scientists have pursued for nearly 30 years  University of Arizona News",
-    "published date": "Thu, 17 Dec 2026 15:07:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGJmNjYwcHROR3p5cVV6dnpZSGpPckg4NnVKSmctNGJXbXVMX0hNaEZHOTJ2MU5JVVU1X1dpN19DNzV0d2hZSnFFV2g1ZTd5VDVxZkZ4djVaVWc1YTdIWnZzRDk1QjAyZzUtWGxFVF9jeU5BU2g3ak9nVEFjcENfbWdwVVVFMl83OVRRZnNYNDVYdFplY2VTcmdqQ3BJaXlfU1V2Y2I2bmw5ZG53V3Vndml0QVRVUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.thebrighterside.news",
-      "title": "The Brighter Side of News"
-    }
-  },
-  {
-    "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen. - Reasons to be Cheerful",
-    "description": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.  Reasons to be CheerfulMimicking the Sounds of the Sea To Send Secret Signals #ASA191 | Newswise  Newswise",
-    "published date": "Thu, 17 Dec 2026 08:02:06 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcndyb3BqNnZpTFRldEtPYlR0Q3dHbzlWTFhfd19OLVl3U1ZLUGRZNVBzVW5JNTItaHdSVXNtenVYcGZ0eTFOTmtVWXA2LVlJOXBWMm5QWks4Nnhld3dfV2ZIMU9fZ1BxNjBYeXlSVldrY01haVFPT2xkYTR6NVhwazZlS0JxbFNLV3Vr?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://reasonstobecheerful.world",
-      "title": "Reasons to be Cheerful"
-    }
-  },
-  {
-    "title": "Clearest evidence yet of Milky Way's last 'galactic firework' - Phys.org",
-    "description": "Clearest evidence yet of Milky Way's last 'galactic firework'  Phys.org",
-    "published date": "Wed, 16 Dec 2026 17:00:06 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZG1LOUZMcTlmbkstT1o1NDloUE5BNVlYZ2cwakh2TFd0MnJlY1hlbW9oMGlEWlR2Wm0zNFc2RVlROEdBSDFsWW5WLTB4NWlpZGtNTWdlOEhsVHk0OFlMdHVRNUlpTWdRdnNUelFkb1psOHRMLWdzODJJU3B4TUhDU19n?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://phys.org",
-      "title": "Phys.org"
-    }
-  },
-  {
-    "title": "The Japanese were long thought to descend from two ancestral groups. A study of 3,256 genomes points to a third - Futura, le média qui explore le monde",
-    "description": "The Japanese were long thought to descend from two ancestral groups. A study of 3,256 genomes points to a third  Futura, le média qui explore le monde",
-    "published date": "Wed, 16 Dec 2026 10:40:15 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObHIwT295cXliLUlBdDZKcEVIMUZVeWRvN2NwZU8wbE9iUkh1bjYzaUpXNzE5UWtkZUJPQXh6SVEzV3BvOG5vcFNzemVCNVpDVzZ6N21jeWhNak9BWkxLVkVPUUNkUjRMUVJ2dTNhdlRRc3VwcGdJTm1vOVlHNlBsbWpYODMySm5pcmZfd2U4NElIVlRmS2F6RlhMdzM0c1ppRTZ2Njc0VmZHUnBfOHhadG9xOXBmcmdJSVpoWElRNlRQSlhhbGlRbWI3blFSNFVnenVYeVQyM3RZZmo3VlVUS3FnenZJaHVhLTRr?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.futura-sciences.com",
-      "title": "Futura, le média qui explore le monde"
-    }
-  },
-  {
-    "title": "Chemical clue leads custom AI model to new family of superconductors - Phys.org",
-    "description": "Chemical clue leads custom AI model to new family of superconductors  Phys.orgElectron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb  Nature",
-    "published date": "Wed, 16 Dec 2026 10:00:04 GMT",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkVFlublNSY1U2V3pxYkZmTUNTUklrTVpGZ3ljZnlyS0hEb29Scy1KV0VDTnh5MWd1UTRtWlQwZGMwVFZoVlo3WVdHaWFJZHlFYmhpV2stT19Cek1hTndkRGZxVTd1aldTSGdqNFBTVVo0RUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://phys.org",
-      "title": "Phys.org"
-    }
-  },
-  {
-    "title": "Scientists Solve 150-Year-Old Fossil Mystery Involving A Gigantic Scorpion That Predates The Dinosaurs - BroBible",
-    "description": "Scientists Solve 150-Year-Old Fossil Mystery Involving A Gigantic Scorpion That Predates The Dinosaurs  BroBibleA scorpion the size of a coffee table roamed Earth before trees existed  Science Daily",
-    "published date": "Thu, 17 Dec 2026 15:11:10 GMT",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjJ1MWUyZGlzNm5jYmh1MlpZWlpva0xaV0pYQlNlM0Z5YVlOM09mMDdxZDg1R25SVk5UTVBmbmtwamN6QVo1d3lOOFhRTjVVTGtWODk4eFE4WGdaMFBCVkhMSXR4emRCdnhJeXQwVE5RVW03OERUVDFUY2hDTG5odmRibENRVHVKZjVIb04tRFY?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://brobible.com",
-      "title": "BroBible"
-    }
-  },
-  {
-    "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates - Nature",
-    "description": "A paired superficial adenohypophysis is ancestral for jawed vertebrates  Nature",
-    "published date": "Wed, 16 Dec 2026 23:00:37 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40UE5NSDZWTGd4OVNkZW5yVmFZYTl6UWVrbTgyYzBFUER2QUkxYmFqS2dyM3BSUU5fMTJsaDREeHhKckZQOWp4Qmxna0ZzOHZEMTNEbTFjZWJwZ2pBQVR3?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.nature.com",
-      "title": "Nature"
-    }
-  },
-  {
-    "title": "NASA Has Looked at Earth From Millions of Miles Away to See What an Alien Astronomer Might See - ScienceAlert",
-    "description": "NASA Has Looked at Earth From Millions of Miles Away to See What an Alien Astronomer Might See  ScienceAlertSpectral observations of Earth as a habitable exoplanet analogue  NatureNASA Looked at Earth From 10 Million Miles Away as If It Were an Alien Planet and Made an Exciting Discovery  ZME ScienceAn alien ocean’s glint could lead us to a habitable world  Science NewsSpacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint  Phys.org",
-    "published date": "Wed, 16 Dec 2026 16:00:58 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.sciencealert.com",
-      "title": "ScienceAlert"
-    }
-  },
-  {
-    "title": "PET CT Images - EurekAlert!",
-    "description": "PET CT Images  EurekAlert!",
-    "published date": "Thu, 17 Dec 2026 00:21:01 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DcU80NTdhelVlVTM1V19IM3piZjNFQzZ6OVFKWC1GeS1zYjRoSEZzNS1RRm1xTWd5bEdXZktrU1Y2SGJUOUVjZEdHYndjY3dRTU80MWRKd2k?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.eurekalert.org",
-      "title": "EurekAlert!"
-    }
-  },
-  {
-    "title": "From Oxygen Demand to Electron Flow: Redefining Microbial Fuel Cell-Based BOD Sensing - ACS Publications",
-    "description": "From Oxygen Demand to Electron Flow: Redefining Microbial Fuel Cell-Based BOD Sensing  ACS Publications",
-    "published date": "Wed, 16 Dec 2026 08:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmF1cFJIdm5NMXBaVmNnR3l2VDktVVVQZEFaNlJYZXdsSEdBVzBTTzRGQ1lIX19OSEdUMHF2RHFVRG5hd3BMSFNaUlVCLWdhRTJmSEI3WGJFNUdtRi1YUGo4bTE0d2N1VFdWSFdqTmNxTDZFRFQ5emc5OU83bkplSVF2ckQzaVNVVm56SXlBR3ZCTDNNbjllYjBiM2ZKcXBSVjBqYnNialBjeHQ3dU1KY1hNVTkyOF9YWmRhVzU3SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://pubs.acs.org",
-      "title": "ACS Publications"
-    }
-  },
-  {
-    "title": "Biggest supermoon of the year rises soon. Here’s how to see it in Beaufort Co. - Yahoo News Canada",
-    "description": "Biggest supermoon of the year rises soon. Here’s how to see it in Beaufort Co.  Yahoo News CanadaThe Biggest Supermoon of 2026 Is Coming Just Before Christmas  National GeographicLast supermoon of 2026 will be the closest full moon since 2018  AccuWeather‘Closest supermoon of the year’ peaks soon over Kansas. Here’s when to see it  Yahoo News Canada",
-    "published date": "Wed, 16 Dec 2026 10:29:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FUF9NLV9ycnVhaW5JVmNlMjRZcEhqUURMSlY4dzVvdlZLdE9taFBmWXFhSG1HUkRoOElRNUJxZVdYaTNyWVkyWk1LQzNEYzNxTWRqeDVzWmRKZksyNW9nWEowU21iTE5jZEU3TXRYM1VqVm1OWF8yWGNHM3ZKQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://ca.news.yahoo.com",
-      "title": "Yahoo News Canada"
-    }
-  },
-  {
-    "title": "Science preprints to pass 900,000 in 2026, up 25% on year - AI Weekly",
-    "description": "Science preprints to pass 900,000 in 2026, up 25% on year  AI Weekly",
-    "published date": "Wed, 16 Dec 2026 09:12:01 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWNsN0lOLXZ1NnM5T3BjNnlBUFB2SEVQNVdKSXJleTREZG5hSkdSSC1SUm42NmRrVGg2TDVVcExhbFFCNDVBZTVEcDlNZ3JXLVd2amxSdGpQYXgydXJuU0R1V1N0MUVNMXd3X0tHUjBjT0REbFROZmktbTdmczN5bjZrM1QtNi1k?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://aiweekly.co",
-      "title": "AI Weekly"
     }
   }
 ]
