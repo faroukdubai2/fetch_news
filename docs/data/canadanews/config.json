@@ -11,6 +11,7 @@
     "science": "https://raw.githubusercontent.com/faroukdubai2/fetch_news/main/docs/data/canadanews/science.json",
     "sports": "https://raw.githubusercontent.com/faroukdubai2/fetch_news/main/docs/data/canadanews/sports.json",
     "technology": "https://raw.githubusercontent.com/faroukdubai2/fetch_news/main/docs/data/canadanews/technology.json",
-    "top": "https://raw.githubusercontent.com/faroukdubai2/fetch_news/main/docs/data/canadanews/top.json"
+    "top": "https://raw.githubusercontent.com/faroukdubai2/fetch_news/main/docs/data/canadanews/top.json",
+    "world": "https://raw.githubusercontent.com/faroukdubai2/fetch_news/main/docs/data/canadanews/world.json"
   }
 }
