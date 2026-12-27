@@ -1,15 +1,5 @@
 [
   {
-    "title": "Rogers warns customer data may have been accessed in cybersecurity incident - CBC",
-    "description": "Rogers warns customer data may have been accessed in cybersecurity incident  CBCSee more headlines & perspectives on Google News",
-    "published date": "Sun, 27 Dec 2026 10:03:53 GMT",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxV3ZDVkFZRlVORGRaaHlqVzJyWkpodjRmNm9zdE9kZ0tUNll3TlRyYVoyV2E2MFNmaGlENDBxWUprX1ppV3RPajlnTDVCdXdaalpZSXJXUmNwWVZhdGtMay1Id3RhcGpWMHNIVWxDMGt5ZTZu?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.cbc.ca",
-      "title": "CBC"
-    }
-  },
-  {
     "title": "The key milestones coming down the pipe in 2027 for Canada's energy patch - CTV News",
     "description": "The key milestones coming down the pipe in 2027 for Canada's energy patch  CTV NewsSee more headlines & perspectives on Google News",
     "published date": "Sun, 27 Dec 2026 12:57:20 GMT",
@@ -17,6 +7,16 @@
     "publisher": {
       "href": "https://www.ctvnews.ca",
       "title": "CTV News"
+    }
+  },
+  {
+    "title": "Boxing Day Fight Breaks Out at Square One Mall - Culture Alberta",
+    "description": "Boxing Day Fight Breaks Out at Square One Mall  Culture Alberta200 youths involved in fights that forced Square One to close early on Boxing Day in Mississauga  insauga.comBoxing Day brawl involving 200 teens shuts down Square One mall  CityNews TorontoBoxing Day fight involving more than 200 people shuts down Square One in Mississauga  CP24Disturbances by more than 200 youths at Square One prompted Boxing Day closure: police  CBC",
+    "published date": "Sun, 27 Dec 2026 09:03:26 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ2hxdFdWTTVPMERZcWIwRDBqalN2QjZZbVl1bUZPcmFGUy1aaERQUWd6M2lUV2tiTGFBSWhiaGZxd3JCOGxlY2h4T0EyOGlScDN0SHQ3Q0szNE41cUFYVG00Wm1IcDJrd0MzY2FZckJ2WF9vZmtRdnJaNTFyNEhXbTIycGFUanNIeXZGb0I0LWlZLVdaTHM4ZFFyZ1BlcnZzN0gxbERqUDFBODNoYnhBWF9aZ0FTaGthMldVMlMtNjJyLWRic3RyVWFBV2NsZ3JBM2g1eXhxbw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.culturealberta.com",
+      "title": "Culture Alberta"
     }
   },
   {
@@ -30,6 +30,16 @@
     }
   },
   {
+    "title": "Newfoundland Customers Affected in Rogers Cybersecurity Breach - VOCM",
+    "description": "Newfoundland Customers Affected in Rogers Cybersecurity Breach  VOCMSee more headlines & perspectives on Google News",
+    "published date": "Sun, 27 Dec 2026 10:06:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92cklILS1VNThCa2VEZ0lxTFUwa1IxdXNGYm44TWFnc0hlc0tjWTlzQ2ZrZzNraE5qcUJxUHZQdGhFS3FYRGxLZ3ZGbw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://vocm.com",
+      "title": "VOCM"
+    }
+  },
+  {
     "title": "$460 million in EV rebates claimed this year but Canadian sales still lag - Global News",
     "description": "$460 million in EV rebates claimed this year but Canadian sales still lag  Global NewsCanadians claimed $460M in EV rebates through November, but EV sales still lag  CBCCanada’s EV market rebounded in 2026 with big changes to government policy  Electric Autonomy CanadaEV sales are SURGING in Canada, up nearly 50% through Q3  ElectrekCanadians claimed $460 million in EV rebates through November but EV sales still lag  Winnipeg Sun",
     "published date": "Sat, 26 Dec 2026 15:38:04 GMT",
@@ -40,18 +50,8 @@
     }
   },
   {
-    "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags - CityNews Toronto",
-    "description": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags  CityNews TorontoSee more headlines & perspectives on Google News",
-    "published date": "Sun, 27 Dec 2026 09:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZThhemdqM3k5RFNKRlpkUE85UEY3TGUzbHk3cURkVXFoaWNCNEt5WkQ2MENZemRwOE1TZVltUnVvODdaX3owTnd2TlJlZVB4TWVKRWRqV25mY0JYOG9rcFlfSjM2Zlg1ZVNVTkVYMEU5cWpIYzQtTWF5dVBYTXJzR0plUXdfSHBhM0dBZG44TjdLaFNuaks1VW9malVKcjlWSHI4V05lclJMTjg?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://toronto.citynews.ca",
-      "title": "CityNews Toronto"
-    }
-  },
-  {
     "title": "Here’s how Canadians are preparing for a potential cyberattack - The Globe and Mail",
-    "description": "Here’s how Canadians are preparing for a potential cyberattack  The Globe and MailEast Coast oysters are dying by the millions. Meet the scientists trying to save them | CBC News  CBCFrom stocking cash to buying survival gear, why Canadians are preparing for an AI disaster  Toronto StarSome bank branches running out of cash after Ottawa’s cyberattack warning  Global NewsHere’s what Canada’s big banks say after reports of banks running low on cash  CTV News",
+    "description": "Here’s how Canadians are preparing for a potential cyberattack  The Globe and MailHere’s what Canada’s big banks say after reports of banks running low on cash  CTV NewsEast Coast oysters are dying by the millions. Meet the scientists trying to save them | CBC News  CBCB.C. man surprised by cash withdrawal limits after federal cyberattack warning  Global NewsFrom stocking cash to buying survival gear, why Canadians are preparing for an AI disaster  Toronto Star",
     "published date": "Sat, 26 Dec 2026 11:00:00 GMT",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkxkVFVNbTd5SzR0UVlJVFRSMDNNbkVOUW1UODVsZFNZQVVncVlyLVhNRjE2Y2w3MXBiRHJrR05CRV9PNV9iQ3dsenVyNV80VGgwbFVIZ2xoNDNOSmtka1ZPclFrYUd5RElTaGF3T0JYVzB1cFRTUTFwNl8tdHhQem13c2p5dUJVVnh1N00xcHNiZ0FvalE?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -60,23 +60,33 @@
     }
   },
   {
+    "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags - CTV News",
+    "description": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags  CTV NewsSee more headlines & perspectives on Google News",
+    "published date": "Sun, 27 Dec 2026 12:42:24 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHVoQkhXUklqT1ZDNXFVb0VhZzJLSUs5NThhZndRbzhOS3FRSGxKUkE1MU56cmJqOWFvY2d1VVJCTG5CdXJHeFgzdm1ZYXdCMmNQTDRDU0lCRE91cW5mT1NqcW9LLTNOXzVGbDRuQjVTdXRQbzFEMkRHdDJRT3dPMGJXcWt3S25iV1pGQWJ6aXloSTlLajZLS21DWlkwVU1NSkFOSzV2TEpEUFRw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.ctvnews.ca",
+      "title": "CTV News"
+    }
+  },
+  {
+    "title": "Health Canada issues food recall warnings for BBQ rubs, hot chocolate - CTV News",
+    "description": "Health Canada issues food recall warnings for BBQ rubs, hot chocolate  CTV NewsFood products recalled in Canada over undeclared allergens  CP24",
+    "published date": "Sun, 27 Dec 2026 17:28:32 GMT",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGJ6dV8wR1dTUzVFWjhuNmxRdEFBZkVZeWtTei12RVc1VnJXNF9HZG5NSHh5Vmh1ZEJvSjgxYnpWbnVQdWw1YXljbVhRZE00ZnRNN1VsbWlCdHhMR01qOHJtb1dWRVJCQ1hyWmp1Y256cnhIeTdySk9QQVhFS2ZPTUtuNUd2VnJJQXI3Umc2bkctN056YmVBdlR2V3BRUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.ctvnews.ca",
+      "title": "CTV News"
+    }
+  },
+  {
     "title": "Builder of East St. Paul daycare sues province, Peguis real estate trust for non-payment of $2.4M - CBC",
     "description": "Builder of East St. Paul daycare sues province, Peguis real estate trust for non-payment of $2.4M  CBC",
-    "published date": "Sat, 26 Dec 2026 12:47:01 GMT",
+    "published date": "Sat, 26 Dec 2026 12:48:06 GMT",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdllxVTlKZlVtYl9IT2Y1Qk5DdS1YU19EWnh4ZndyelZJTzBYUktQS3ZvYW40RTVVQUdfa3BtUjBOZUVFamczc0dVSTEyMUJkZFE0NEdId090bkVhMm1MaDJCNkdMM1FqT1NyV3hRdFFlTEN5MTZ4TVNqME9wTlVYc05iQTBmbFR1YlVHeF9Zc3U?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://www.cbc.ca",
       "title": "CBC"
-    }
-  },
-  {
-    "title": "A wake-up call for Canadians, from NY Times columnist Bret Stephens - National Post",
-    "description": "A wake-up call for Canadians, from NY Times columnist Bret Stephens  National Post",
-    "published date": "Sun, 27 Dec 2026 14:16:12 GMT",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYzE1T1lPR3dENHJ5ZkN2WFRzcGNGcXFhczdHcjVXTTluNzdvdTMyTEo0TGl4Q2xLVHpjY3NENktqc2k2aW0zNXRlRENPMFgtRm42ME5WVk8zQU1IN1VkODhsR250bjg0SXRXT2p0NHozek15SkRwQlc4elB6R19nUjZxWkVWWExQOFRwMW5BWk5Ob0U1bE5xcjM2UVlYNUFtbzNzY19ScVR5eWdjZEo4aUJQNl9CdlN0YU16c21FUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://nationalpost.com",
-      "title": "National Post"
     }
   },
   {
@@ -90,28 +100,8 @@
     }
   },
   {
-    "title": "Amazon is selling a $190 smartwatch for $40, a mattress for 70% off, plus 18 more extended Boxing Day deals - Yahoo Lifestyle Canada",
-    "description": "Amazon is selling a $190 smartwatch for $40, a mattress for 70% off, plus 18 more extended Boxing Day deals  Yahoo Lifestyle CanadaThe Curator: Best Boxing Day home deals in Canada 2026 - National  Global NewsThe best Boxing Day deals on Amazon Canada, vetted by our editors  Winnipeg SunIn pics: Boxing Day sales in Toronto, Canada  Global TimesBoxing Week 2026 deal roundup  MobileSyrup",
-    "published date": "Sun, 27 Dec 2026 10:30:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGJSWnlUZEpwREpfRFFZam1hZ0xLRU1GS2J4ZHV2SnJ2dVNsQjZpUWxPVk55Rk9NUWJBVXp0QXZBdDZIZk8zQXE1MVJ4aWdIMkxKLTdWeS1pZTl2ZG5Ta1hHSTFrTXRhMzhpMlB5ZVc4WmVEMkNsM3djRGpXaWNobzRpOW1OR0hDQmNXalBuRGdYZHZrSVJ1Y3pOVzBRTkdNSjJfeTlVR3lhQUt6am1XcXZhSHZiT1lMVXhDZVhlTVpSSUFZQ3RUN0xvRVhzeS01OXdpVTF0aFdWWG1a?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://ca.style.yahoo.com",
-      "title": "Yahoo Lifestyle Canada"
-    }
-  },
-  {
-    "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings - CTV News",
-    "description": "Some Canadians stocking up on cash, others shrug at cyberattack warnings  CTV NewsSee more headlines & perspectives on Google News",
-    "published date": "Mon, 21 Dec 2026 01:02:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkNPdnNjcWdiRE5rQzk5QkpzY0NrelJsRFFDYml1R3RqUkprLWhhY3IwVnBTNDBrdXBzZVRfQXFNY0xtOUd3Tm9aWG1Hc0ppREhSa0ZOVHhaVTVIbmxzM0p4bVVmX1NRUEN6SG9nWGk4Wnpia09uX1BJUWtyX2ZvUk1ZWlNlZV90Yk93ZWVsak1DMXNJSXA3bE8zczhURzd2UFNkcWI1VmtwMlgw?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.ctvnews.ca",
-      "title": "CTV News"
-    }
-  },
-  {
     "title": "Lotto Max jackpot hits $90 million for only second time in history - CP24",
-    "description": "Lotto Max jackpot hits $90 million for only second time in history  CP24See more headlines & perspectives on Google News",
+    "description": "Lotto Max jackpot hits $90 million for only second time in history  CP24Top stories of the week: Lotto Max jackpot climbs, a quadruple amputee’s journey after a rare disease, and a Kitchener pizzeria’s free Christmas Eve gift  CTV NewsHere is where all the winning lottery tickets were sold across Canada  insauga.comWinning $100K Lotto Max Ticket Sold in CBS  VOCMNo winner in $85M Lotto Max Christmas draw, jackpot climbs to $90M  CityNews Toronto",
     "published date": "Sat, 26 Dec 2026 15:09:07 GMT",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3RFMTJ2RGJpOUNHQjZOU2VUek5XTG80bmNQVUh6bWw3bC1TVjRUMkJfbVJHbE1PTjBJZ1J4cTN5bzBjWExGV0dNTzA3SHZWUHlBcVZxb0pVVW5TVFNJenhaaWtyNy1ScTJpV3E4aFU2V0hmaXR0aVBDN0ZkWnVvR0xkeVQ2azAwenlxSHY0NFVfaDBzSThIT0VKNUtwTnp5WFA2YmROdm50VEQxLV9SRg?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -120,13 +110,23 @@
     }
   },
   {
-    "title": "NL Attracts High Interest at London Mining Conference - VOCM",
-    "description": "NL Attracts High Interest at London Mining Conference  VOCM",
-    "published date": "Sun, 27 Dec 2026 12:03:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBucFc0ZGEybFVPUUpJREtoYmh5Q216YkdCbGp3XzM4U2pyaVo4cmpOWElualVSb3JwVl9zZ0M3ZHhwekRPWllya2xrZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Amazon is selling a $190 smartwatch for $40, a mattress for 70% off, plus 18 more extended Boxing Day deals - Yahoo Lifestyle Canada",
+    "description": "Amazon is selling a $190 smartwatch for $40, a mattress for 70% off, plus 18 more extended Boxing Day deals  Yahoo Lifestyle CanadaThe Curator: Best Boxing Day home deals in Canada 2026 - National  Global NewsThe best Boxing Day deals on Amazon Canada, vetted by our editors  Winnipeg SunIn pics: Boxing Day sales in Toronto, Canada  Global TimesThe Best Early Boxing Day Deals On Amazon Canada: 2026 Edition  CTV News",
+    "published date": "Sun, 27 Dec 2026 10:30:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGJSWnlUZEpwREpfRFFZam1hZ0xLRU1GS2J4ZHV2SnJ2dVNsQjZpUWxPVk55Rk9NUWJBVXp0QXZBdDZIZk8zQXE1MVJ4aWdIMkxKLTdWeS1pZTl2ZG5Ta1hHSTFrTXRhMzhpMlB5ZVc4WmVEMkNsM3djRGpXaWNobzRpOW1OR0hDQmNXalBuRGdYZHZrSVJ1Y3pOVzBRTkdNSjJfeTlVR3lhQUt6am1XcXZhSHZiT1lMVXhDZVhlTVpSSUFZQ3RUN0xvRVhzeS01OXdpVTF0aFdWWG1a?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://vocm.com",
-      "title": "VOCM"
+      "href": "https://ca.style.yahoo.com",
+      "title": "Yahoo Lifestyle Canada"
+    }
+  },
+  {
+    "title": "No. 9 Restaurant in B.C. to turn off the lights as costs burn profits - Global News",
+    "description": "No. 9 Restaurant in B.C. to turn off the lights as costs burn profits  Global NewsIt hasn’t shut since 1997. But 24-hour No. 9 Restaurant will soon close doors forever  Toronto Star",
+    "published date": "Sun, 27 Dec 2026 18:20:29 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Wl9UMlhfT2hkb0NJY0pQdXQ5Ri11dHpWTlpyc2pqSDhTYXdpTFpmV2ZTSmRrUXdCSGF5MC1kZjZkRlNhLTVybllzbVdQMDRkLXIwakhPUUYwMVV4V19hMThSb2xJc2t0TUdIRUdzX1dBY0JMV1FRRExSRk4?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://globalnews.ca",
+      "title": "Global News"
     }
   },
   {
@@ -140,46 +140,6 @@
     }
   },
   {
-    "title": "Good morning, Sault Ste. Marie! Here's today's weather! - SooToday.com",
-    "description": "Good morning, Sault Ste. Marie! Here's today's weather!  SooToday.com",
-    "published date": "Sun, 27 Dec 2026 11:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT09JQVVqV01PZnR3eXdlUDY5YV9XdEdWeEs4TWlqeUtOOTlRRkhvTXJIYVB2dVZzc3ZBS2NtQlZuZXBPNFMxVndBTUJZTWo4ZnBOS2Z5bHotMUh2ZU1RaVZyMGtMLTJhVkxfQ2lweGlhbUhpMTN1S0lwQ0k5NnQ3WUNTU29TbjIya2RIdU5HU2gyMDg0Zm9mSVF3U1Y?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.sootoday.com",
-      "title": "SooToday.com"
-    }
-  },
-  {
-    "title": "More than 16,000 households still without power on Christmas Day - CTV News",
-    "description": "More than 16,000 households still without power on Christmas Day  CTV NewsHydro-Québec Restores Power After Christmas Outages Across Quebec  cwibc.co.id",
-    "published date": "Fri, 25 Dec 2026 15:29:50 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDIxLVZUOUR6a1RsUjE3V2E0Z3RCQmV3SFVFbWs2OVBuOHpPQ04zR3BJNVRMQXFRMG5GeG5la2VfS3pzT0xiX2lwd1F5eFlfdG1zMll0WEM5WDZscDBOZV9WVHo5RzBycGdQeHk5TlByaFMybHB2bkZvVlgxNnlsYlBnTmp5b2poUGVaZnF2ZmdWcFd3Qm9kZkhUQWxKRzhsc2g2M2FWSmNvVXBiOEFmUUpyZW5aU0I4XzZj?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.ctvnews.ca",
-      "title": "CTV News"
-    }
-  },
-  {
-    "title": "Boxing Day shoppers hunt for deals in the GTA as small businesses look to draw customers - CityNews Toronto",
-    "description": "Boxing Day shoppers hunt for deals in the GTA as small businesses look to draw customers  CityNews TorontoIs Boxing Day still a big deal for shoppers?  CTV NewsIs Canada’s Boxing Day losing momentum and consumers?  CityNews VancouverShoppers grumble about underwhelming Boxing Day sales  Montreal GazetteBoxing Day bargains still draw Calgarians out, even as shopping habits change  Calgary Herald",
-    "published date": "Sun, 27 Dec 2026 00:27:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUERlNUdNTzFmbHhiMEo0SEJ5elVsYjR0bm1abUNiOEo3SlFIY1JreEdmWDlpTkVjRnFhYlJkZDF6M1ZpcVZ5bmhRQS1ZTnl6Unh6bzY0cWhOSVdDZGZxdmZ4dlVRR0p2QWkwY0p3dnlzRThKTGk1bWo0OUJwaE5kUjJCcVktSkZGTzZ6WnlKRmVXWU1WQ0pVcXRVeWsySFZuMEIyakktdUJ0TXR3b2pLUUV5S192WWpCUFR5V3dUNDdjQU1RWVhr?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://toronto.citynews.ca",
-      "title": "CityNews Toronto"
-    }
-  },
-  {
-    "title": "How to Play Applied Materials Stock as AI Curbs Rattle Semi Shares - Barchart.com",
-    "description": "How to Play Applied Materials Stock as AI Curbs Rattle Semi Shares  Barchart.comChina warns of global economic chaos over US chip law  BBCSupply chain ‘chaos’: China warns US against signing export bill  Al JazeeraTrump says he will approve crackdown on Chinese access to advanced AI chips  The GuardianTrump says he will sign a bill curbing China’s access to advanced U.S. computing chips  BNN Bloomberg",
-    "published date": "Sat, 26 Dec 2026 21:46:58 GMT",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOW5SeExKM25FODR1YkRsR3BPd2owMkk4X1BBTXN5VFBqSnU5UzZPWTdYVFlETGxiWXpaMU50cXVTclZoZzRKM2dtTV8tM1haVXI3VWg5aFYyXzFIS1EzaU1VX1dmN21scUhCZ3RQaE1UNXF6ZDdScFI2ZHJoMTczRFBLWTBBVmlnMXRfS0JncXJYVXdELW9USGxYSVRodUJVUkRaTmNqanpOZWVROHlR?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.barchart.com",
-      "title": "Barchart.com"
-    }
-  },
-  {
     "title": "Who is Azur, the hacking group claiming responsibility for Alberta's cyberattack? - CBC",
     "description": "Who is Azur, the hacking group claiming responsibility for Alberta's cyberattack?  CBCAlbertans affected by massive cyberattack to be contacted soon: officials  Global NewsAlbertans to wait until new year for cyber attack notification as dozens of government sites taken offline  Edmonton JournalHere’s how to deal with offline sites while Alberta handles a cyber breach  CTV NewsDanielle Smith and Nate Glubish need to come home and answer some unscripted questions about the data breach  Alberta Politics",
     "published date": "Wed, 23 Dec 2026 06:01:55 GMT",
@@ -190,13 +150,83 @@
     }
   },
   {
-    "title": "HelloFresh says some customer information accessed in AI cyberattack - Global News",
-    "description": "HelloFresh says some customer information accessed in AI cyberattack  Global NewsSee more headlines & perspectives on Google News",
-    "published date": "Thu, 24 Dec 2026 16:21:05 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXlWUU5zME1DVzFzQk5DeDVvc0lBc0c5SmoyMFVONk9mX29US0tiYU5DRWRUaDc1eDRuMTRiS2NZUWZWLWVGUGZNaE1qbm85ektrLTZ3N3Fxc3dabUFnaVBJWkw1RnBKTm00ZmlGNTI1N29GTEEwNS1PMk9GNzd6bXZ1NjZ5ckhnM0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Boxing Day shoppers hunt for deals in the GTA as small businesses look to draw customers - CityNews Toronto",
+    "description": "Boxing Day shoppers hunt for deals in the GTA as small businesses look to draw customers  CityNews TorontoIs Canada’s Boxing Day losing momentum and consumers?  CityNews VancouverOttawa shoppers hunt for Boxing Week deals as holiday budgets tighten  CTV NewsBoxing Day sales are now more than just price reductions  Vancouver SunIs Boxing Day still a big deal for shoppers?  BNN Bloomberg",
+    "published date": "Sun, 27 Dec 2026 00:27:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUERlNUdNTzFmbHhiMEo0SEJ5elVsYjR0bm1abUNiOEo3SlFIY1JreEdmWDlpTkVjRnFhYlJkZDF6M1ZpcVZ5bmhRQS1ZTnl6Unh6bzY0cWhOSVdDZGZxdmZ4dlVRR0p2QWkwY0p3dnlzRThKTGk1bWo0OUJwaE5kUjJCcVktSkZGTzZ6WnlKRmVXWU1WQ0pVcXRVeWsySFZuMEIyakktdUJ0TXR3b2pLUUV5S192WWpCUFR5V3dUNDdjQU1RWVhr?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://globalnews.ca",
-      "title": "Global News"
+      "href": "https://toronto.citynews.ca",
+      "title": "CityNews Toronto"
+    }
+  },
+  {
+    "title": "NL Attracts High Interest at London Mining Conference - VOCM",
+    "description": "NL Attracts High Interest at London Mining Conference  VOCM",
+    "published date": "Sun, 27 Dec 2026 12:03:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBucFc0ZGEybFVPUUpJREtoYmh5Q216YkdCbGp3XzM4U2pyaVo4cmpOWElualVSb3JwVl9zZ0M3ZHhwekRPWllya2xrZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://vocm.com",
+      "title": "VOCM"
+    }
+  },
+  {
+    "title": "Two major lottery prizes won in lottery draw in Canada last night - insauga.com",
+    "description": "Two major lottery prizes won in lottery draw in Canada last night  insauga.comTime running out on $1M lotto jackpot. Here is how long you have to claim the winning ticket  CTV News",
+    "published date": "Sun, 27 Dec 2026 13:25:39 GMT",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONml3V2JmRTJlOUR4ZS1ITFNqNGZ2NkhrUGJWUmxKVDl2b2lUN0doNUlDM0lXNUFheUJuNHlFdUF1WVVfREpFWkFsSjN4bC1uWjdJN2c3ZEhxTmhyQmtDeVBjZl9PTzIzX1dXTjUwMUdFeDUzZ1JRcUlwZEZUNkVzYnpVR0ZLaWkweUt2ZlhZUWc2RlY5?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.insauga.com",
+      "title": "insauga.com"
+    }
+  },
+  {
+    "title": "How to Play Applied Materials Stock as AI Curbs Rattle Semi Shares - Barchart.com",
+    "description": "How to Play Applied Materials Stock as AI Curbs Rattle Semi Shares  Barchart.comChina warns of global economic chaos over US chip law  BBCSupply chain ‘chaos’: China warns US against signing export bill  Al JazeeraTrump says he will approve crackdown on Chinese access to advanced AI chips  The GuardianRare-earth stocks rebound as Trump vows to sign chip curbs bill  Mining.com",
+    "published date": "Sat, 26 Dec 2026 21:46:58 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOW5SeExKM25FODR1YkRsR3BPd2owMkk4X1BBTXN5VFBqSnU5UzZPWTdYVFlETGxiWXpaMU50cXVTclZoZzRKM2dtTV8tM1haVXI3VWg5aFYyXzFIS1EzaU1VX1dmN21scUhCZ3RQaE1UNXF6ZDdScFI2ZHJoMTczRFBLWTBBVmlnMXRfS0JncXJYVXdELW9USGxYSVRodUJVUkRaTmNqanpOZWVROHlR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.barchart.com",
+      "title": "Barchart.com"
+    }
+  },
+  {
+    "title": "Ottawa getting a break from the freeze but snow returning before New Year’s - CTV News",
+    "description": "Ottawa getting a break from the freeze but snow returning before New Year’s  CTV NewsRain, snowmelt expected to raise Ottawa water levels; residents warned to be cautious  Ottawa CitizenFreezing rain, high winds expected in Ottawa through parts of Tuesday-Thursday  CBCWind and rain warning issued in Ottawa for Christmas Eve  CityNews OttawaOttawa could see 10 to 20 cm of snow this week: Environment Canada  CTV News",
+    "published date": "Sun, 27 Dec 2026 16:18:38 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQnhRTThaUHVYMlpRb1FzcDVEdmJTcjFHclQ2RTZ6Mk5lMVloVktKclZNUjFVVEw4VHg1YV9YYzM4dU1UeE42clVuLTVtcWVWeEFCVGZXelJYblluay1XRUViclptWXRLZWdnV3VfaGJnNnR5REVGSURKeEQwVnJwS01DTnAxQVVFZGFWd0lUTmozTzBUbnFvTlItNVNGR0pBbmpGVk9yZkppdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.ctvnews.ca",
+      "title": "CTV News"
+    }
+  },
+  {
+    "title": "CPP rate drops and EI rate inches up on 2027 paycheques - haligonia.ca",
+    "description": "CPP rate drops and EI rate inches up on 2027 paycheques  haligonia.caHere are Canada's income tax brackets for 2027  blogTONew Canada Laws And Rules Coming In January 2027  INC News",
+    "published date": "Sun, 27 Dec 2026 13:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uRlNtM3hoeGwzQTF4enN5QjV0SURmaEJhbVI0UDlSeVhHY1dwRjNmTFFWejF1LVlqMGhUUG5lVzMydVp2WW50VllUVGVOaUlMOU1QQTFRb1pHelZTaURlWXVYN3J0QkJn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://haligonia.ca",
+      "title": "haligonia.ca"
+    }
+  },
+  {
+    "title": "For the price of a benchmark Vancouver home, you could buy this 6-bed villa in Thailand - Vancouver Is Awesome",
+    "description": "For the price of a benchmark Vancouver home, you could buy this 6-bed villa in Thailand  Vancouver Is Awesome",
+    "published date": "Sun, 27 Dec 2026 20:06:14 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVEJYMUlBY1F3VmtHdG5mLUh6bjhNUW5hWkJuTUVyMU5UeHVJaVJfZnNBMTNfM0lBSW5ZRGgxcjNNSGFzeHZFY1Btd2hUZFBzVlFfWkJlZC1CWHNCYmxXczU4clNJVGZ0bkZtRkNTWXdxZm82U192NUQ0cjlqWVlGY2t4VDVzTEtNa2o2U0RXTWViQ2RmUDc3R2h1Vi14aXotMXF4MTVRZmVjV3o3a29VSWZIZFJLVnRnaUtGVFBNUlNnS1c3TW9FVl9xTnozcGE0TzgzYTczeDBXQV9CWTlqZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.vancouverisawesome.com",
+      "title": "Vancouver Is Awesome"
+    }
+  },
+  {
+    "title": "Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product - CBC",
+    "description": "Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product  CBC",
+    "published date": "Sat, 26 Dec 2026 22:05:35 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2JXdHFYTWd6RzNvakdrVTA0SE0zN2hxcHFmdUpJVVhxc0ZUNTh3X3F2OWgxZy1MMDFJNU1RdkJIVnpDS0JfTGIyQi1UcWdnOFM1V0VEOVJsZXFfMXZDV0ZxZnAtRW9qeFFRNDgzYjFkTml3RklVRWs4OFpqSkl6YzZoTFJxNjRDRzZfbnFHRlFkTWdPSnVCMlhiRWN1RlR2VXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cbc.ca",
+      "title": "CBC"
     }
   },
   {
@@ -210,18 +240,8 @@
     }
   },
   {
-    "title": "2027 Luxury Car Preview: 6 Premium vehicles worth the wait - Driving",
-    "description": "2027 Luxury Car Preview: 6 Premium vehicles worth the wait  DrivingThese Are the New Cars We’re Most Excited to Drive in 2027  Car and Driver2027 Performance Car Preview: 9 Fun cars worth waiting for  Driving2027 Supercar Preview: 9 High-speed machines to hold out for  Driving",
-    "published date": "Sat, 26 Dec 2026 11:29:01 GMT",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2pSaTdDNEM0WmdTRVVrUmdqUzZuNHRUWWl0SDQ0d19rb2l0Z1cxRkQ3U2xjOWlRVUpVVElDWlZLRTlWbXdlTEdncVh1NVJTdW1xbmg3LXY1ckc5N0NPSTBTNWJDaVVnY0c3UUJ1ZVlWNFZtdHRocVAxZng3dWZ4QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://driving.ca",
-      "title": "Driving"
-    }
-  },
-  {
     "title": "Canada’s economy appears to be withstanding U.S. trade war, but at a cost: expert - CTV News",
-    "description": "Canada’s economy appears to be withstanding U.S. trade war, but at a cost: expert  CTV NewsEconomy rebounds in October but Q4 is tracking below Bank of Canada's forecast  CBCReal GDP up 0.2% in October as resource extraction surges: StatCan  BNN BloombergCanadian GDP Rises 0.2% on Oil Restarts Before November Flash Dip  Better DwellingGlobal Markets: Canada’s economy grows in October  The Western Producer",
+    "description": "Canada’s economy appears to be withstanding U.S. trade war, but at a cost: expert  CTV NewsEconomy rebounds in October but Q4 is tracking below Bank of Canada's forecast  CBCCanadian GDP Rises 0.2% on Oil Restarts Before November Flash Dip  Better DwellingCanada's GDP edges higher but what do economists have to say?  Wealth ProfessionalReal GDP up 0.2 per cent in October as resource extraction surges: StatCan  CityNews Ottawa",
     "published date": "Thu, 24 Dec 2026 13:25:23 GMT",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVktWVEJNYjhsb1Q5WlRMVDdLMkczYzNNRXNlTHdSNHp4QVB0aWJ6WGJ5Mlo3WVlmc0ZOQnYybVhEYllkaWQ4ZFg0eDZvdXR0bkxZMDdEM2JwNFZSaENGMmlHdTU5dnF0Yk9uenFZUmRKN3k2N1hWVU53RjR0cTdMWnNJQ0s2MFlMYVNqZjJKd2R3VXBkZGQxSGJOR19tZnlCT1pXOVROV3B6b2VzVm5EYTd0N0RPdFdHZEhrME1KZWN1NU5WYXpxSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -250,33 +270,33 @@
     }
   },
   {
-    "title": "Ranked: The Countries That Order the Most Takeout Online - Visual Capitalist",
-    "description": "Ranked: The Countries That Order the Most Takeout Online  Visual CapitalistUAE Tops 54 Markets in Monthly Online Food Delivery  cwibc.co.id",
-    "published date": "Sat, 26 Dec 2026 11:04:24 GMT",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55ZXVGXzA3UHhNWnhQZmF2aEJ6X1hpLU0zam9Ib2pZTGpUOFhoV21LbFpNOGNGWWd5Q1l6cHZldXNwVGRReHVxWnJockQzcml3MFp0YndIUnBTRThXZlQ4MUgyT3Q3QnhTN0RB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "HelloFresh says some customer information accessed in AI cyberattack - Global News",
+    "description": "HelloFresh says some customer information accessed in AI cyberattack  Global NewsSee more headlines & perspectives on Google News",
+    "published date": "Thu, 24 Dec 2026 16:21:05 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXlWUU5zME1DVzFzQk5DeDVvc0lBc0c5SmoyMFVONk9mX29US0tiYU5DRWRUaDc1eDRuMTRiS2NZUWZWLWVGUGZNaE1qbm85ektrLTZ3N3Fxc3dabUFnaVBJWkw1RnBKTm00ZmlGNTI1N29GTEEwNS1PMk9GNzd6bXZ1NjZ5ckhnM0E?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.visualcapitalist.com",
-      "title": "Visual Capitalist"
+      "href": "https://globalnews.ca",
+      "title": "Global News"
     }
   },
   {
-    "title": "Canadians will get these government benefits in January — some are increasing - Daily Hive",
-    "description": "Canadians will get these government benefits in January — some are increasing  Daily HiveCanada Groceries and Essentials Benefit payments coming in January  MoneySenseAll the new and existing benefit cheques coming to Canadians in 2027  insauga.comCanadians can get the grocery benefit, CCB, OAS, CPP and other government payments in January  Narcity",
-    "published date": "Sat, 26 Dec 2026 19:24:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vQWk3U2hPWXN3aGRVZ3AwTllUZWo3R1J5SjdFY1JfY00tQWhMZzVMWHprcXRoY2pFYWJZY2dsSHZianh5VHVHamFIbGVfLWdlUmI4WWpmM2VPNGx5UTMxWURMZEN6OXhhNDY0VE1n?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Lululemon is selling an 'amazing' $148 bag for $69 (that's 53% off!) — plus 10 more bags still on sale for Boxing Day - Yahoo Lifestyle Canada",
+    "description": "Lululemon is selling an 'amazing' $148 bag for $69 (that's 53% off!) — plus 10 more bags still on sale for Boxing Day  Yahoo Lifestyle CanadaLululemon's end-of-year sale has major markdowns on bestsellers like Align leggings, belt bags and more  YahooThe Best End-Of-Year Activewear Deals: Up to 70% off Lululemon, Aritzia, Vuori & Beyond Yoga  E! NewsLululemon’s Rare Year-End Winter Sale Is Here—and It’s the Refresh Athleisure Lovers Have Been Waiting For  Better Homes & Gardenslululemon's rare Boxing Day sale includes 500+ styles: 20 bags, accessories and more we're surprised are still in stock — up to 50% off  Yahoo Lifestyle Canada",
+    "published date": "Sun, 27 Dec 2026 15:15:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUW9CZHhiYTRhdlRHWncyM2h5NXpIcEJsaE1uS09lTmNVSzdTQkFsTF9ESVZJd0xFcnFSck1UQ1JYTHdzVEw4aE1UMlZ1SU1Ya0lqUlg1SUdGdjRleGo0MG9pMk50d1lDaEhmYzI2MURQSlZHbEhEU2hLVFpibTZyd25sdFk4OVFvUkF0UmkyUVpNMWlLYlhkaGwxQlVVd2pENVhfdDdrWFdxbFRBWV9BNUZGTk5LWktSNFVyUTc4R0Zramo1Z2p6YmpQNWgySW04ZUtNUDBnUy1DWFNJeFJJRWM0VQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://dailyhive.com",
-      "title": "Daily Hive"
+      "href": "https://ca.style.yahoo.com",
+      "title": "Yahoo Lifestyle Canada"
     }
   },
   {
-    "title": "A $25K Louis Vuitton bag was purchased with her cut-up credit card. Now she’s on the hook for the bill - CTV News",
-    "description": "A $25K Louis Vuitton bag was purchased with her cut-up credit card. Now she’s on the hook for the bill  CTV News",
-    "published date": "Wed, 23 Dec 2026 11:06:20 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc0pIMkpkWE5mVUs0cjlSMFJZbXVlbmhqTzF6cF95RV9mQl92aUx0Z3pDbmdZUWdvdXI3YXZ4VEFtX1NHd2tzQU9VMExRbDV2WFdVUnp1QW9iZUl6MHY1bzFUVENRU3pTQXRNekVhOWFUV0VvX0ZQYWpOV3VPRi1FYTI3Q2xkTEJzYXl2WTA4SVBwUFF3UzdaRzBJS2FibWgtdW1XUHM0QXNIRDdaOVJTeGFXY0YtTVI1VWJUSXQ3djBfYnN5UUtxUFNveFVxekwyV0ZwbEpHNUlyUDNmQzVjbFFNaVZsQVlx?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "2027 Luxury Car Preview: 6 Premium vehicles worth the wait - Driving",
+    "description": "2027 Luxury Car Preview: 6 Premium vehicles worth the wait  DrivingThese Are the New Cars We’re Most Excited to Drive in 2027  Car and DriverWhy the Year Ahead in Cars Looks Stranger Than You Think  WSJ2027 Supercar Preview: 9 High-speed machines to hold out for  Driving",
+    "published date": "Sat, 26 Dec 2026 11:29:01 GMT",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2pSaTdDNEM0WmdTRVVrUmdqUzZuNHRUWWl0SDQ0d19rb2l0Z1cxRkQ3U2xjOWlRVUpVVElDWlZLRTlWbXdlTEdncVh1NVJTdW1xbmg3LXY1ckc5N0NPSTBTNWJDaVVnY0c3UUJ1ZVlWNFZtdHRocVAxZng3dWZ4QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.ctvnews.ca",
-      "title": "CTV News"
+      "href": "https://driving.ca",
+      "title": "Driving"
     }
   },
   {
@@ -284,6 +304,16 @@
     "description": "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world  The Globe and MailEvery Canada Rate Move ‘Is Live,’ Macklem Tells Globe and Mail  Bloomberg.com'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada  BNN BloombergSummary of Governing Council deliberations: Fixed announcement date of December 9, 2026  Bank of CanadaBank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say  WSJ",
     "published date": "Sat, 26 Dec 2026 12:00:00 GMT",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWxSazJVVG9KV0MyUGlLN1BVYUVybzU2UlE1LWFOem1na0t6SXgwSDZmRjhKUFk5SmEzajUyOGZGVlJGNk8tSjhrZjVaMU5FT1Q3WGs5VnUyOHlfQUNjbjdhNmFlMlQxMVdST2huWjR2RUFIZy11ZGRQZlQ2ajJrVENRMWZMMnFfazZaM1JoV3BxZEJRaTF3VDI1T01zSkpSdzNqRl8tME1QZV9xS3FUOTZSdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.theglobeandmail.com",
+      "title": "The Globe and Mail"
+    }
+  },
+  {
+    "title": "OpenAI setting up office in Toronto, planning hiring push - The Globe and Mail",
+    "description": "OpenAI setting up office in Toronto, planning hiring push  The Globe and MailOpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty  CBCOpenAI plans a hiring push for new office opening in Canada  Global NewsOpenAI opening Toronto office in Canadian AI talent race  Human Resources DirectorChatGPT creator OpenAI to set up shop in Toronto  Canada's National Observer",
+    "published date": "Tue, 22 Dec 2026 10:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHZpY0pqNEg5eC01UF92U2s0MlBseTR1S0t0LUxGaURubWJMakhSQVNDMGhGa2RJYkJIajFJWTliUWYzbTlrT2Z2c2JpVVNFbEI3eHozUEJ3N1JmZnJaTTZxRERZeXNOc2R6WFVoTGhHa1g5YTlRaEtKNzRyaEN3NEtZTlRlTnV3STdLTDZBWUg4VVpXYy1LakU4NG8tUGRBUTF0dDNJcEVuTzg?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://www.theglobeandmail.com",
       "title": "The Globe and Mail"
@@ -300,28 +330,18 @@
     }
   },
   {
-    "title": "Workers at 4 major airports hold day of action. Here’s what to expect. - CTV News",
-    "description": "Workers at 4 major airports hold day of action. Here’s what to expect.  CTV NewsSee more headlines & perspectives on Google News",
-    "published date": "Mon, 21 Dec 2026 14:54:21 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMlQzTFZkamJhZTlMLW9nSTNtMVFRM0pUb0FuaTRzM241OWloUWJUblhlRDktQ0RXaW5WSUo5NFRUTHh1OWliLW1xbUdXT2RYT0V1ckI3cHBGQkY5aUFtdWtZdDg5WVI4SnZfeEdYbjdXMFFxRFRPbXFEekNfbXFNcWlSNjZfdzRQcXpaQW9pZUhPeG0xSGs4UzktMGdDV1B4YnZrSnlsenVKQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Christmas Day Toronto, Mississauga and all Ontario cities: What’s OPEN and CLOSED - insauga.com",
+    "description": "Christmas Day Toronto, Mississauga and all Ontario cities: What’s OPEN and CLOSED  insauga.comPlanning ahead? Here’s what will be closed on Christmas, Boxing Day in Canada  CTV NewsWhat's open and closed in Toronto on Christmas Day  CBCBoxing Day Toronto and Ontario cities: What’s open and closed Dec. 26 and 28  insauga.com15 restaurants open on Christmas Day in Toronto  blogTO",
+    "published date": "Fri, 25 Dec 2026 12:55:50 GMT",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQldiRWQ2YkpGT20tX2hpOTNIcWVqSXV6dnVqZ2NZQ2UzZUN2aTBfQTBjQ0pkRFgtaU53Q1ItVVJJZk9BU0NrSTVTY3d3REdhVXZDWi1hbTZHbzJHU3BOR1RNR3oyRzJYZkhObC1mNVRDdlhtUXFKRFBKMmI1aWtHckk1NWJVamtuT1pDbUJHQjNiMjQ2aFdJQU5fTmgzaXJyY0p0R2RB?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.ctvnews.ca",
-      "title": "CTV News"
-    }
-  },
-  {
-    "title": "OpenAI setting up office in Toronto, planning hiring push - The Globe and Mail",
-    "description": "OpenAI setting up office in Toronto, planning hiring push  The Globe and MailOpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty  CBCOpenAI plans a hiring push for new office opening in Canada  Global NewsChatGPT creator OpenAI is opening a Toronto office  blogTOChatGPT creator OpenAI to set up shop in Toronto  Canada's National Observer",
-    "published date": "Tue, 22 Dec 2026 10:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHZpY0pqNEg5eC01UF92U2s0MlBseTR1S0t0LUxGaURubWJMakhSQVNDMGhGa2RJYkJIajFJWTliUWYzbTlrT2Z2c2JpVVNFbEI3eHozUEJ3N1JmZnJaTTZxRERZeXNOc2R6WFVoTGhHa1g5YTlRaEtKNzRyaEN3NEtZTlRlTnV3STdLTDZBWUg4VVpXYy1LakU4NG8tUGRBUTF0dDNJcEVuTzg?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.theglobeandmail.com",
-      "title": "The Globe and Mail"
+      "href": "https://www.insauga.com",
+      "title": "insauga.com"
     }
   },
   {
     "title": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation - CBC",
-    "description": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation  CBCAir New Zealand plane hit by Air Canada aircraft while backing up  Global NewsAir Canada plane clips Air New Zealand aircraft at YVR  Richmond NewsAir Canada reviewing contact with parked Air New Zealand airplane in Vancouver  CityNews EdmontonAir Canada jet sustains damage after making contact with Air New Zealand aircraft at Vancouver airport  National Post",
+    "description": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation  CBCSee more headlines & perspectives on Google News",
     "published date": "Thu, 24 Dec 2026 06:15:07 GMT",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUl8xYldPNWcta0ZLcUVJbkZFbWg1Tms5Slc1dFg5VkFpZmh4WlBmcmVWcGdWYXdBT2JCLUUtR1J5eWo1WllUQTNyazluRno5RXAwLVhjdEo1cEl1eDFvaTJoWXFiWnduMm4zcFVZZkRUSkd4eTNYeGx0dmY0WHhlWS1seGlSYjY1ZW5zUUlmUUwxNTdBTmJLQ1k0SGNzX01raktNOGI1NEhIaG5UcTVKczRKQXpjZzEzU0pCakR6QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
@@ -330,23 +350,23 @@
     }
   },
   {
-    "title": "What’s open and closed across Toronto on Christmas Day and Boxing Day - CP24",
-    "description": "What’s open and closed across Toronto on Christmas Day and Boxing Day  CP24Planning ahead? Here’s what will be closed on Christmas, Boxing Day in Canada  CTV NewsBoxing Day Toronto and Ontario cities: What’s open and closed Dec. 26 and 28  insauga.com15 restaurants open on Christmas Day in Toronto  blogTOWhat's open and closed in Toronto on Christmas Day  CBC",
-    "published date": "Tue, 22 Dec 2026 23:11:42 GMT",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXhjTEttMFlYX2dZUDlPaFdUZFFVMEt4QWhFY0dOM0ZyUF9ZMnZLb1l1N3dDbUtkVThVVUZTczFicDVya3FnbF96X2labmZtRHJNdXVGLXhTdnByNzNwQkJtX0sxSERXNS1RbUJ2VXBSWEVnUEpHU2s4cHUwdHFraHVwNEpJeUhDa2tqR3EyWTlaRkRDVi05V2Z6aC15YldLUGZjWnQ4X21uWFl2RUhucnVzWThzZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Canadians will get these government benefits in January — some are increasing - Daily Hive",
+    "description": "Canadians will get these government benefits in January — some are increasing  Daily HiveCanada Groceries and Essentials Benefit payments coming in January  MoneySenseAll the new and existing benefit cheques coming to Canadians in 2027  insauga.comCanadians can get the grocery benefit, CCB, OAS, CPP and other government payments in January  Narcity",
+    "published date": "Sat, 26 Dec 2026 19:24:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vQWk3U2hPWXN3aGRVZ3AwTllUZWo3R1J5SjdFY1JfY00tQWhMZzVMWHprcXRoY2pFYWJZY2dsSHZianh5VHVHamFIbGVfLWdlUmI4WWpmM2VPNGx5UTMxWURMZEN6OXhhNDY0VE1n?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.cp24.com",
-      "title": "CP24"
+      "href": "https://dailyhive.com",
+      "title": "Daily Hive"
     }
   },
   {
-    "title": "Little Caesars Temporarily Closes Ontario Restaurant After Photo Shows Barefoot Man Sitting on Kitchen Counter - Culture Alberta",
-    "description": "Little Caesars Temporarily Closes Ontario Restaurant After Photo Shows Barefoot Man Sitting on Kitchen Counter  Culture Alberta",
-    "published date": "Sat, 26 Dec 2026 06:53:26 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVJZR0twU0VfUkQ4UDh0c2Z2UXdVRE16SEx4Tm0tQW11aW5mWUJKeHlhd3NKYzNZYV9hWGh3ZENfdWQ1X1dIZEcyTDJFelhhLUNYVmpzbmJPZUl3NzgwbzNaZWxBbU1zREpnTHZKdVZkTXhyMmZUQ2RoanJBMkpoc3dPYVhmMC1QTk1FS2dMTVBBdjRlSlB6dFVvR01TS2pKRzRKbldCZU1ySk53WUxNNFFLNzZsRkl5U2NBRHRsUnN3bDFsd1NGQm1nbDdWOWRRenpmRWh5cw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "'Fraudulent' account was opened in Ottawa woman's name, Fido admits - CBC",
+    "description": "'Fraudulent' account was opened in Ottawa woman's name, Fido admits  CBCOttawa woman’s Fido account closed after carrier admits fraud  MobileSyrupHer identity was stolen to open Fido, Canadian Tire accounts. She's still trying to fix her credit years later  CBC",
+    "published date": "Wed, 23 Dec 2026 09:04:43 GMT",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVdEM0x0VWlnUFJ2SVNTcUU2dUlWRzhEUUdSdlZCc1l2eUphSVZ6dk1YMFJ1N3BXMTlkcndnTElkRTdJTmFzYWttX3pVV1dtdlFsVG1qXzgwUDI0em1XUzl3MW9uSnNNeF9kOXkxUDNsQ2gtU0FDYldmYi1yWFkxSmVJeWJ4OERWQ2kyVDN1VzZJZw?oc=5",
     "publisher": {
-      "href": "https://www.culturealberta.com",
-      "title": "Culture Alberta"
+      "href": "https://www.cbc.ca",
+      "title": "CBC"
     }
   },
   {
@@ -360,69 +380,49 @@
     }
   },
   {
-    "title": "'Fraudulent' account was opened in Ottawa woman's name, Fido admits - CBC",
-    "description": "'Fraudulent' account was opened in Ottawa woman's name, Fido admits  CBCOttawa woman’s Fido account closed after carrier admits fraud  MobileSyrupHer identity was stolen to open Fido, Canadian Tire accounts. She's still trying to fix her credit years later  CBC",
-    "published date": "Wed, 23 Dec 2026 09:04:43 GMT",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVdEM0x0VWlnUFJ2SVNTcUU2dUlWRzhEUUdSdlZCc1l2eUphSVZ6dk1YMFJ1N3BXMTlkcndnTElkRTdJTmFzYWttX3pVV1dtdlFsVG1qXzgwUDI0em1XUzl3MW9uSnNNeF9kOXkxUDNsQ2gtU0FDYldmYi1yWFkxSmVJeWJ4OERWQ2kyVDN1VzZJZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Ontario restaurant shut after viral photo shows barefoot man sitting on kitchen counter; company orders d - The Times of India",
+    "description": "Ontario restaurant shut after viral photo shows barefoot man sitting on kitchen counter; company orders d  The Times of India",
+    "published date": "Sat, 26 Dec 2026 20:13:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOeTZSTEE1Rms3LWdaSjR3M094RlJ3ZlFHd3pCY05kYzdSRWpvR2pUSTZtN0xMUXAtOEJvcHR1Sm1sdG16M0d2NlhTbWJwdTh0a0xycFpIVlFKZ3BMSUUtOVJqZWpBOHpNeWdvakJtNEN6OUZwNWF3ZVlpVEFzTEdqbFVacFlXOVpXUkpYWW9fcnd0a3Y3dnBZRkxQMDRoa3JBakJzRUt1c2s1b3A1blZTTkhERHkyU0FQbXZGLTJ4ZTZfM3BxM3l0TkxPUVpDT01rNVJUQmlJaGpEMnVWSFVDbF9YR2tkWi11SEd0cnk2U1I5Vy0td0YtUHdXb2lZYS1kVFFlUTI0Mm8zNTR2ZWpWNHBGdmcwTng3MEhsbHdPQXpUNjMw0gGqAkFVX3lxTE45UVhZWHhLdWdoOXVkUlN5by1WQTlkVF84VlhDSlFVV2E3VUU2OTlSRkNhOXVsVDhjSkdRUTgyWTJUY2tRVkcteEI0REhsNzJ6N2dmWVFVMUdjRVgxSkxtZFpFOHdYSzF1alI5SWFqWDZxLVNQR3k3emtsNlUtOHl1aUNDazVMNTF2VWk2WFZrYlJoYi0yZFVNYXNuamd2cDAzOEFHZEZiQ3VWUTNjOVN4djRxV0xjRXZzRE15WGozLTRaXzMzNF8wbXIxdzZENEJuOGFDWUtqeGs2RjMtR0lFSmxYMEpoVzJQZ2xDUDVTOTJIYk9KNVg3Vkw4ZEo3UmVXX0Fyc2V5d3NYeENxOV9jdU1CNWJIdXJkb1lFVUcwRXFkZXBqZVBRMnc?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.cbc.ca",
-      "title": "CBC"
+      "href": "https://timesofindia.indiatimes.com",
+      "title": "The Times of India"
     }
   },
   {
-    "title": "Fortunes and fiascos: Ten charts capture the year in financial markets - The Globe and Mail",
-    "description": "Fortunes and fiascos: Ten charts capture the year in financial markets  The Globe and MailSee more headlines & perspectives on Google News",
-    "published date": "Sat, 26 Dec 2026 12:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOWlSNzlhVXlpWlBMZy1UUTZ6TExhOVczamRyRms2RWdLcnBYZ3lqb21Gd1RGaHRtQXlyMnJoYjJhd05oZHBrT250MkRJMGNPU3c5Z0hWekJEWS1iWUFzdEJIZHV0RW8tWGttTWxnaFNZaURXYWRyNGVrTTgwcVloOTlfRFFwSm5VNEVqN0tyT3pidnRpZF9IOTFxbHhBNEx2NlNUaEpkZER6TUhnMWx3a1U0c1lxRjFySXozQk5PcGRXYU9Kejl1TXZWSXUwM29oVGZIV3JnLWFvd2REZGhV?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Canadian Snowbirds Could Face Permanent U.S. Ban Under 4-Month Visit Rule - TheTravel",
+    "description": "Canadian Snowbirds Could Face Permanent U.S. Ban Under 4-Month Visit Rule  TheTravel",
+    "published date": "Sat, 26 Dec 2026 19:33:20 GMT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYU1QX1ZZNmJBUFY0UzBWVks4T0lCUzVDU3paWmEwaGpmMWtob0FGRGFCcno4Y2tEQjF1TWJoYlg5aVpub1ctdEN6TUpHZE1WYjROOC1ueTR5UWxScHB3dkxRbDFRQWlUUTZKd1YyOWE1WHk1UjNET2UwSjZDVk9iZGxRU2E3TEZ4S1ZPU09FejJiblNURzFzdTlmTEJFMWM?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.theglobeandmail.com",
-      "title": "The Globe and Mail"
+      "href": "https://www.thetravel.com",
+      "title": "TheTravel"
     }
   },
   {
-    "title": "lululemon's rare Boxing Day sale includes 500+ styles: 20 bags, accessories and more we're surprised are still in stock — up to 50% off - Yahoo Lifestyle Canada",
-    "description": "lululemon's rare Boxing Day sale includes 500+ styles: 20 bags, accessories and more we're surprised are still in stock — up to 50% off  Yahoo Lifestyle CanadaLululemon's end-of-year sale has major markdowns on bestsellers like Align leggings, belt bags and more  YahooThe Best End-Of-Year Activewear Deals: Up to 70% off Lululemon, Aritzia, Vuori & Beyond Yoga  E! NewsLululemon’s Rare Year-End Winter Sale Is Here—and It’s the Refresh Athleisure Lovers Have Been Waiting For  Better Homes & GardensLululemon is selling an 'amazing' $148 bag for $69 (that's 53% off!) — plus 10 more bags still on sale for Boxing Day  Yahoo Lifestyle Canada",
-    "published date": "Sat, 26 Dec 2026 13:48:26 GMT",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWkNUMGpQajI0Z0plbkNfY25KdGdOVXBSZDlvTFpYSHVZS2RXUVlNakpSYkNrZkNIV2FnNmZGc2lfeWFubXJrWHV3bWRtZW43VVpFUE02Si1kSUpqTnlxZDRfcmJkd29zb2ZrSG1OSzhlSFNiM0dVNktZeGowSE5iUjZVT25LVzIyNDBGclp1dVJQM3Z2RlJMazhkcGFOV3NMSXRWREk0djl2ODRsUnVkbnZJTTJfRmhxNFlzWldQenpTY3p1cVJycWVwem94MzRRek9ocHIxTnM1dERaelp4b0lNQ0QwazhjZ09SS1puQjZBQ3M5Nk5hLWVoY0ZpeUk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Sam Altman spends $30 million on a doomsday prep compound - WPDE",
+    "description": "Sam Altman spends $30 million on a doomsday prep compound  WPDESam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?  The New York TimesExclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers  New York PostAltman's Rural Ranch Has a Prepper's Vibe  Newser‘We can survive off-grid’: Sam Altman has reinforced basements and a $2.2 million ranch power plan  Fortune",
+    "published date": "Mon, 21 Dec 2026 17:27:03 GMT",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkR0cUtjdlBCTWw0X01CbHVYME1VVHlZM0I5Y0NXbnlJTlZwV1c0RjdDM3NOczZlaG5YZnhyN3dTZVZBX1dVZVRfak85bWFzcURfRkxpbllGSTRtNnEyQUxVQW9iVjJCY2xGbVgyQW9MVVp0dEljNnZYV1JkUFpxLXZjTGMwakhoQ3FueHR6UDRQRkFVbXAxN0tIUFRGeEowZ3dhQmZaRk1HeC0wWDFHVURodVdTMm5TRkFWdWpJOEc3S0J1aThnNVQySEdIZWM?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://ca.style.yahoo.com",
-      "title": "Yahoo Lifestyle Canada"
+      "href": "https://wpde.com",
+      "title": "WPDE"
     }
   },
   {
-    "title": "Ottawa’s deficit narrows to $11 billion over seven months, helped by pension accounting - The Hub | More Signal. Less Noise.",
-    "description": "Ottawa’s deficit narrows to $11 billion over seven months, helped by pension accounting  The Hub | More Signal. Less Noise.Canada’s budget deficit fell 40% from a year ago to $11B: finance ministry  Global NewsThe Fiscal Monitor - October 2026  Canada.caCanada's budget deficit over first seven months of 2026/27 at C$10.97 billion  ReutersCanada’s Federal Deficit Narrows to $11.0 Billion as Income Tax Haul Climbs  the deep dive",
-    "published date": "Sat, 26 Dec 2026 05:15:42 GMT",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNG9GbndvdDg1dmlfR0U4amh4UUYwRXFmb0UzQklIUTFMMHdoWGROdVpDenhlcDlEdk51azNXaU1UVXpXZDU2M3ZiZVUzcHZNaVhDU05BeTM4cS1FUm1lM0lTX3d1MzAwdGRoVjk3NTZLWktHcWNLNHpzUEt3VzhES0ZhR2JRRWRzLWtSdkpjczVoNFRNM2NWU2c0X2xyWE5KLXk5NFNCZG8zQURZdTQ1cllSZVg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "‘Everything is on the table’: Here’s what Chow says you can expect for 2027 - CTV News",
+    "description": "‘Everything is on the table’: Here’s what Chow says you can expect for 2027  CTV News",
+    "published date": "Sat, 26 Dec 2026 11:06:38 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSHFrMVFrMDFUNDZWU0xuTVB3ZWZ0T3JPb1BzRVZTRkNvaXJqTWJlbm51a0VoMlBjYkU3djFEN3RHZGFLNmZuX25fZnpaUjZLN211ekduRnhWaUVKSUpjQWxYRE5jQUx6RU1oUUJ4MXYzX3ZvX0hmQlBEVWFnN1pRQVBpQ3ZXTFVackhya2ZhSHM5VWlyVUlMWU11Y21odXpZNUNYSEpObC1hZm5LN0l1aFZBUVR3Vk9FekpQZklEOC1nYm5CNjlvNm5FamJWc3FETDBibw?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://thehub.ca",
-      "title": "The Hub | More Signal. Less Noise."
-    }
-  },
-  {
-    "title": "I moved to Canada from Ukraine — Nobody warned me about these unwritten winter wardrobe rules - Narcity",
-    "description": "I moved to Canada from Ukraine — Nobody warned me about these unwritten winter wardrobe rules  Narcity",
-    "published date": "Sat, 26 Dec 2026 14:00:02 GMT",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LbnBIZk5SbE9PdkVfQnppc04yakNjTUNvbloxRVRKQ0stZzZ3b3ZjazFZVEtRUDFKc3ZMUXF2UVlSUkhlTWl1Ukp6Y2UtQ0l3T3pZUGlvWEJqM3VsT3pPOF9mSzBKZEt1Q3JRUFFn?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.narcity.com",
-      "title": "Narcity"
-    }
-  },
-  {
-    "title": "Christmas Day and Boxing Day 2026: What's open and closed on P.E.I.? - CBC",
-    "description": "Christmas Day and Boxing Day 2026: What's open and closed on P.E.I.?  CBC",
-    "published date": "Thu, 24 Dec 2026 10:07:17 GMT",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc1dPUWJDU084UnZidnVZdnRlaVpVcFpDTkFSU1JTeTZDVHUxWVp0U3djaU1xaE9tMU5uRTNBdmxZX2drTEw1dHpwVlptbTE1YURwNEVjMHhSbmJ2Tnk2a3REdi1VdkNicDB4NDMyZFV0Ml9McVNKdWx1Zi1MQXNBMENkQ0pXSEdYcTE3azVpb0tpU2FaZHV6MEZST2Q4XzRPM3JZeC1n?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.cbc.ca",
-      "title": "CBC"
+      "href": "https://www.ctvnews.ca",
+      "title": "CTV News"
     }
   },
   {
     "title": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents - Slashdot",
     "description": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents  SlashdotA Sonnet for Another Machine  OpenAIOpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding  The New York TimesIt Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna  FuturismOpenAI releases AI agent wedding photos and investigation findings  Mashable",
-    "published date": "Sat, 26 Dec 2026 20:19:06 GMT",
+    "published date": "Sun, 27 Dec 2026 12:19:06 GMT",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWldjRWpKSTctR2kyTTNMcHd4NER5LV8zeE9Pa2tjNkxIdzhLcEVmLUxmSTBkcVFibjRlRDJuUjU4MnhmaEFSU1Jldld1b0ZrWXZuUnk4ZFhxOWhSWjZiZ3c0YnNBemI5Wm9qWjhBMjFLQ1F6MkFzUU0wd0NOcERld01SQmVqaVk1ak9ObUFwNjdZdFN2UjEwUjZNUlRoZG5xWkJLQUw2VmxRNFo5WkswRGlZNA?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
       "href": "https://slashdot.org",
@@ -440,16 +440,6 @@
     }
   },
   {
-    "title": "Coffee spot in crisis - Winnipeg Free Press",
-    "description": "Coffee spot in crisis  Winnipeg Free Press",
-    "published date": "Sat, 26 Dec 2026 21:53:12 GMT",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4ZUxWRkJxSUl6bmlweWRGc3hCYlBKWXM1ZG5TQUY2QmFTUE9FaXI4Ump1YnNCNS1xVXNIWi1fR0F2Um94MmNGY3NIWEROR0t1b29zTGVNT0I5MF82bTZVbk5RVy1wbkFVdVZaZHMtblk1cDlRNGYxb3poSGp2RWs?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.winnipegfreepress.com",
-      "title": "Winnipeg Free Press"
-    }
-  },
-  {
     "title": "A call to boycott Chapman’s backfired in the most spectacular way - Daily Hive",
     "description": "A call to boycott Chapman’s backfired in the most spectacular way  Daily Hive",
     "published date": "Wed, 23 Dec 2026 17:45:00 GMT",
@@ -460,23 +450,13 @@
     }
   },
   {
-    "title": "Immigrants shrug off Canadian citizenship as rates tumble - Toronto Sun",
-    "description": "Immigrants shrug off Canadian citizenship as rates tumble  Toronto Sun",
-    "published date": "Thu, 24 Dec 2026 21:10:10 GMT",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNang1TWJZdXg0UkRlM0pmWDVLWkhUbGVqVHgxeHlWdkU3RUxOVDJxSXZBVzdjV3BNM2FGazlyQlJYZll1M05qdXFRbkc5QnFmalBzdUUxc3ItT0lIR3cyVnduRlNQN1VZZVNmZUFqMVpjMmM4QTdsVXlsUUx3WGoyQTBfUU5ZQlhWUmZCSmxJRjZycWp4eFl4ZA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Coffee spot in crisis - Winnipeg Free Press",
+    "description": "Coffee spot in crisis  Winnipeg Free Press",
+    "published date": "Sat, 26 Dec 2026 21:53:12 GMT",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4ZUxWRkJxSUl6bmlweWRGc3hCYlBKWXM1ZG5TQUY2QmFTUE9FaXI4Ump1YnNCNS1xVXNIWi1fR0F2Um94MmNGY3NIWEROR0t1b29zTGVNT0I5MF82bTZVbk5RVy1wbkFVdVZaZHMtblk1cDlRNGYxb3poSGp2RWs?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://torontosun.com",
-      "title": "Toronto Sun"
-    }
-  },
-  {
-    "title": "Small businesses struggle with transactions as Moneris outage drags on - The Globe and Mail",
-    "description": "Small businesses struggle with transactions as Moneris outage drags on  The Globe and MailSee more headlines & perspectives on Google News",
-    "published date": "Thu, 24 Dec 2026 21:36:54 GMT",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWNoa3M4T20tQldPV2xjbHlJbFY5bGd3OHBKRWV3SnYzSmFoWld6QnVKUnh5MFhrWk85OVNSYWp2bmcwVDdlOTdlMFI4YlUyWXNIamFOOXZrQ1AyMVVaN3Y1eVZFSURqUjdoZmJucG12ZTNkMHVTT3g5LUVxNTVCUndNSjczbXgxczlDMG9RUUl6R2VqLWFIc3dNSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.theglobeandmail.com",
-      "title": "The Globe and Mail"
+      "href": "https://www.winnipegfreepress.com",
+      "title": "Winnipeg Free Press"
     }
   },
   {
@@ -490,26 +470,6 @@
     }
   },
   {
-    "title": "Supreme Court faults BNY Mellon on evidence - Money.ca",
-    "description": "Supreme Court faults BNY Mellon on evidence  Money.ca",
-    "published date": "Sat, 26 Dec 2026 16:30:06 GMT",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTHJzc0xjdDBLaXNESnM2VjAwU0R4bmI5aTVHdUpfYlE2MXRaYnFKdEVqMDR6UTl1bDNvbmQ1a1FXaXQ5dlJ6SDAtMjdtcXM4UnFTcklnUVBNeUhBTWM2cW5KOHlQUWpGVWdPMHVleUp5akZ0WWQxYXpSN1RPRXVQNFJnLU9SREU?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://money.ca",
-      "title": "Money.ca"
-    }
-  },
-  {
-    "title": "Ranked: The Countries That Drink the Most Tea per Person - Visual Capitalist",
-    "description": "Ranked: The Countries That Drink the Most Tea per Person  Visual Capitalist",
-    "published date": "Sat, 26 Dec 2026 13:06:33 GMT",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EWWVnTnNhMnZPdVNobGFqcmlwY01UdnoxQ09BRDRLcGdhMnVaY1RnaFV6UmFwTXdUMThmdndxeVpWTGlvOWhLTnd6R1U5MGJsSEpEUHU4aEVRZ0YyMnFib1JvUVB4ck90cXdDMG5nbXk5SjU1eGo3VGo0aw?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.visualcapitalist.com",
-      "title": "Visual Capitalist"
-    }
-  },
-  {
     "title": "Italian electrochemistry firm to acquire Vancouver-based NESI - Business in Vancouver",
     "description": "Italian electrochemistry firm to acquire Vancouver-based NESI  Business in VancouverNESI set for De Nora takeover  Canadian Mining Journal",
     "published date": "Thu, 24 Dec 2026 16:36:00 GMT",
@@ -517,46 +477,6 @@
     "publisher": {
       "href": "https://www.biv.com",
       "title": "Business in Vancouver"
-    }
-  },
-  {
-    "title": "Dutch court bans sale of Meta glasses in the Netherlands over privacy concerns - CBC",
-    "description": "Dutch court bans sale of Meta glasses in the Netherlands over privacy concerns  CBCSale of Meta smart glasses banned in Netherlands  BBCMeta smart glasses could face Dutch ban over privacy backlash  Yahoo! Finance CanadaMeta ordered to halt sales of smart glasses in the Netherlands  CNBCDutch court bans Meta 'pervert glasses'  The Register",
-    "published date": "Fri, 25 Dec 2026 04:20:15 GMT",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IaGdJSnhweUdQLXRQV0I1UHh4YXdDZjN1aFlNMXhHb3VUb1RWdk9hUjBsaGJETVZ0UmMyYWg4VFJURzd0TTJBTUVnbnR3TWNtbFUyS1pyQmlfaExHQTFEbDhUanhSSGhyOEtpYTBVanpDWWpyUW1YWklHeXQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.cbc.ca",
-      "title": "CBC"
-    }
-  },
-  {
-    "title": "B.C. couple cooks up Christmas feast and delivers it for free to their entire village - CBC",
-    "description": "B.C. couple cooks up Christmas feast and delivers it for free to their entire village  CBC",
-    "published date": "Thu, 24 Dec 2026 12:02:46 GMT",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdllUQVlwQ216X0lTUmp2MUw5cl8wRjRRN3N0djhZZmR0Mi1DM2hFNThCMmR4S0xDTzJlQVBfS2xVOWZyNTlCYnZxcnpPS1YwU0hEbE1XSlNtTkJfd2pFbm9kR3FMT0tCMUdwbVRSR1FjMzR0RUVvS0Zoc1Q2ZkRJM3NIdnotYUJBYXAzMm1LNG9jcDBQUEJhYl8zWERlclRUVGh2UG5HTUxlOF9UQ2tpQWpwc2FONzktcHpxUw?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.cbc.ca",
-      "title": "CBC"
-    }
-  },
-  {
-    "title": "‘Christmas dinner is not happening’: Couple left with $32 a month after bills - OrilliaMatters.com",
-    "description": "‘Christmas dinner is not happening’: Couple left with $32 a month after bills  OrilliaMatters.com",
-    "published date": "Thu, 24 Dec 2026 19:45:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjMyM01TWjNYd2RVc211WmtmMEFhbDVJdVZRaDR5Q0F0Z3ZOeHVuUUZ3Vk1WUThHWmI5TU9KZURBX0RmOWdTZWFrenVqdk9lUHQyMUNjT2JKM0JKb0hiMndKV19aYmk4R0NfaTlaeUVFZzBmRXdHdmZ5bTZYdjlnSDd0ZDFXU0ZOTTlLcGRneDBFaGFGZDlGWV9aYmhDcXpQWmR5RS1MT3NXc3RvNVctZmlB?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.orilliamatters.com",
-      "title": "OrilliaMatters.com"
-    }
-  },
-  {
-    "title": "Ikea Canada says customers impacted by personal data breach - Global News",
-    "description": "Ikea Canada says customers impacted by personal data breach  Global NewsWhat's Yotpo, the company at the centre of a wide-reaching global data breach?  CBCIkea warns of security breach involving customer data  Yahoo! Finance CanadaHackers nab IKEA Canada shoppers’ info, no Allen key needed  Toronto SunIkea Canada alerts customers after data breach exposes personal information  CTV News",
-    "published date": "Thu, 24 Dec 2026 16:19:06 GMT",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GOVNvYm0ybGpfY2tDSUljaFlDbHkwT1ZiYTFicHhpa2oyLXlDQjk0Um1Jc0cxaHpkWkxtcVBUUDFKb3RzYUpCcFZyWDNIcHExNkNLSzMtUzJmemUyX2ljOHZaZFd6VUp4aDFrbg?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://globalnews.ca",
-      "title": "Global News"
     }
   },
   {
@@ -570,6 +490,36 @@
     }
   },
   {
+    "title": "Christmas and Boxing Day in Halifax: what’s open and closed - CityNews Halifax",
+    "description": "Christmas and Boxing Day in Halifax: what’s open and closed  CityNews HalifaxWhat's open, what's closed in the Halifax area for Christmas and Boxing Day 2026  CBC",
+    "published date": "Wed, 23 Dec 2026 13:37:42 GMT",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUVHaFVGRmhoTmk4TUpFN09UblJ5OGtLOWJIQW9qM0VUZ2Q4Qm9RYkhwQnlwaTh4X2RjamMtMGE2a1lXa1dYRUE4bWsxS1V4Z1QxdGM3TWFLUUFVYkdYYU1CU2JmX0dLcWhGM3gyQlhYY2JZUmN3R3NVdGp0VUYwVXJobHBSZU1FTzlxRmNHdUZ4eWYyNjhCa0syUjZoQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://halifax.citynews.ca",
+      "title": "CityNews Halifax"
+    }
+  },
+  {
+    "title": "Supreme Court faults BNY Mellon on evidence - Money.ca",
+    "description": "Supreme Court faults BNY Mellon on evidence  Money.ca",
+    "published date": "Sat, 26 Dec 2026 16:30:06 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTHJzc0xjdDBLaXNESnM2VjAwU0R4bmI5aTVHdUpfYlE2MXRaYnFKdEVqMDR6UTl1bDNvbmQ1a1FXaXQ5dlJ6SDAtMjdtcXM4UnFTcklnUVBNeUhBTWM2cW5KOHlQUWpGVWdPMHVleUp5akZ0WWQxYXpSN1RPRXVQNFJnLU9SREU?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://money.ca",
+      "title": "Money.ca"
+    }
+  },
+  {
+    "title": "Canada’s budget deficit fell 40% from a year ago to $11B: finance ministry - Global News",
+    "description": "Canada’s budget deficit fell 40% from a year ago to $11B: finance ministry  Global NewsOttawa’s deficit narrows to $11 billion over seven months, helped by pension accounting  The Hub | More Signal. Less Noise.Federal deficit down to $11-billion for April-to-October period, Ottawa says  The Globe and MailCanada’s Federal Deficit Narrows to $11.0 Billion as Income Tax Haul Climbs  the deep diveOttawa says its deficit from April to October was down $7.4B annually  Toronto Star",
+    "published date": "Thu, 24 Dec 2026 19:34:15 GMT",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qNGE0MlhhQ2s3b09vXzBzS3hSRTVaWEk0ZE1YUVpXMTN1ZHdZamhJMTdhZnhza0RDOVVoNi1XbThKSEpaQWw5V3VMRGRGMkttWTNJNjQzQ2ZwTUNBZjN5Wlp4dFJHLVlQVG05bFJDLU1Hdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://globalnews.ca",
+      "title": "Global News"
+    }
+  },
+  {
     "title": "Hollywood actor visits Vancouver Island; Tofino business faces 32% tax hike: CHEK’s most read in July 2026 - CHEK News",
     "description": "Hollywood actor visits Vancouver Island; Tofino business faces 32% tax hike: CHEK’s most read in July 2026  CHEK News",
     "published date": "Sat, 26 Dec 2026 14:00:00 GMT",
@@ -580,33 +530,13 @@
     }
   },
   {
-    "title": "Nova Scotia firm uses spent coffee grounds to combat soaring cocoa costs - Yahoo! Finance Canada",
-    "description": "Nova Scotia firm uses spent coffee grounds to combat soaring cocoa costs  Yahoo! Finance CanadaSee more headlines & perspectives on Google News",
-    "published date": "Thu, 24 Dec 2026 19:22:38 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMnYtWEtYLWZVRHMxZlc5ZUoxSjJKTmplZnhaV3hhdnJIRkhTa3pXSndscFpMSFZmRUlndFBPakZ3Yld5MlZvUEw5NHJNbENqSWV2NUJ3azZiZ3dlLVZZSC1lSlJuUWNFQTRJVDJ6T1Jaa1ZBU0RQQlpSVVJZMHBEWTVB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Parcel carrier UniUni ceases Canada operations, completing collapse - FreightWaves",
+    "description": "Parcel carrier UniUni ceases Canada operations, completing collapse  FreightWavesUniUni Placed in Receivership After Refinancing Deal Collapses Amid Creditor Litigation  Insolvency Insider CanadaCanadian parcel delivery giant UniUni placed into receivership after rescue deal collapses  Truck NewsUniUni placed in receivership as brands, 3PLs navigate US pickup halt  Supply Chain DiveAbrupt UniUni shutdown leaves Bay Area holiday gifts stuck in Fremont warehouse  KTVU",
+    "published date": "Sat, 26 Dec 2026 18:37:53 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlpheTN3UTZaVmlNT0VHWkd3RjluUGI3Mlp4NVlaZHZZNEpPaG5FVDRkY0dPU3FRU2xkRktZMGFtdGhQdmZHamx3Ml93NW05VFp0YklTcVdrY0tCY3p4b2ZmMjFSUmUwcFdLcWhxT3pJYjlXd0VNRnVXSUdjTzF2ZTAxVnBha3EyZEdzWU1HZEZielE0NXQzWWlhdThOeThVV2c?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://ca.finance.yahoo.com",
-      "title": "Yahoo! Finance Canada"
-    }
-  },
-  {
-    "title": "‘Don’t just plug it in:’ Safety tips for your holiday tech gifts and gift cards - CP24",
-    "description": "‘Don’t just plug it in:’ Safety tips for your holiday tech gifts and gift cards  CP24",
-    "published date": "Fri, 25 Dec 2026 19:33:21 GMT",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRXBWdDNjdUM5ejBlOHczYkhidnNzakhndkREeVN5aUtaWHJmM04tbXFxZ2pzam81YWFFZ2tlblRPdnYzOHppTWpVYWRLcFdFYWV6ZnRFS3FUT2x1LU5xUEhtcEZzbklGX3JtMW4yS2hMaGZpclB3ZVZsNXFUeEk3RDFKajNCWlRacXJvTUExaE5TSWRyS2RUYS1JSVRDdlowWW1YWE0yYTNKV3FXUUdHcGQ3T0E3MGR2a1I0YkVpRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://www.cp24.com",
-      "title": "CP24"
-    }
-  },
-  {
-    "title": "An Indian-origin man in Toronto struggled to pay his family's bills in India; Aditya Mhatre co-founded an - The Times of India",
-    "description": "An Indian-origin man in Toronto struggled to pay his family's bills in India; Aditya Mhatre co-founded an  The Times of IndiaSee more headlines & perspectives on Google News",
-    "published date": "Fri, 25 Dec 2026 23:25:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPTG1PUlZGSTZNUS1QSWpRTGxBWmNPVkMwUE9pSXJxZ2daWnQ1aF81ckNQclBYUS1KN09UcjVjR0lQdkVsdnNxdDhOdHdvYjF5ZHVRNmtteUJSdklGdlpQNm1BN25mSzdkaFVOUzRYcFVhVGJDNm5ZR0MtaUlJeGo1TXBkTEd6SU8yNnh3N0ZhUTVoUkJHaFRnejVhSm9GMUl2Yjl5Q1ZqUmZBR2x0UUI2OHZXZklNYi1nOURQZUx0TzZTdFRMZ05sUlFnRGV2V3VobU1QT1RvZkFkX3FseG9rVU4zUzFYSmxNRGtwRjczVy1GV2pnc3h6bjVqTEE0U09uQWZSS3FSR3pUdVVlNjNBTng0Y0VXQ1ZDdXh5Z0V2UzFKZWFWRWdyakJWQ1JzNXlQR28wdzRPa0dielRfQkJ0NEgxd243QjlhTXRWc3JSN2xWMUZpdG5LakFubUNjdjBaaVN3UFJUTlRVd0hGX3Q2V1AtdHExQlM1bnRiT2NWUGZkMnhmaVo1VnNSTlZZaWZ2WlZB0gGYA0FVX3lxTE5aRGZCQUhXUHVYdndsWnA1c2JLTjFBSWZaNmwtN3VTT01SN0lUeHdVaEVRdFFvVlBOUVVfMlZRYk1WYUZyVTRNSFFJdGFHdDFJaV9tX1dnNENMLTJtNzV1eEVTaHNkRWtTVkR6T0FKa3FoNUlBNkx0MTRuMU5ha3hmNnJZOWVIZlM4ZnUwZS0zUFNBY1F2Y1k0dWdXakhNTzJ1Y0VPdE9nNXowckFnazlqZWlNS0ZSWlRBWlpQRTBRc3lHRjBtazlvaWxDY0R6NzlMOGhUNXNyRUp3YmM5VnZaTGxoYjhoS2ZId0tlTWVfVDYtbDBXSklJaUpuTXRFVU5tT2NiNEZJVGFlMmVEcUZuOWtOU0pBQ1RWYnp0ZHNBSUlhVTdPRFBFQ2taNFVwWmFTRzR6R0Z1YllaWDl4U1Njb2l2bno3VU9kczM5cXNoLXJqMUFJTDdWMFAxUjlFWHRlbi1PSG9ISHVhVXdYNVJLeGpFekVhRlF4Z1U2TzhENzJZSzdmVjB4UnYwa0gzVXVyclR3Q2pnMg?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "publisher": {
-      "href": "https://timesofindia.indiatimes.com",
-      "title": "The Times of India"
+      "href": "https://www.freightwaves.com",
+      "title": "FreightWaves"
     }
   },
   {
@@ -620,13 +550,13 @@
     }
   },
   {
-    "title": "Hydropower crunch opens new faultline in US-Canada relations - Financial Times",
-    "description": "Hydropower crunch opens new faultline in US-Canada relations  Financial Times",
-    "published date": "Sun, 27 Dec 2026 11:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked - CBC",
+    "description": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked  CBC",
+    "published date": "Fri, 25 Dec 2026 09:07:46 GMT",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95WEVPZ0lEX3p4dzJsZ2hTQnZVV1JOZTJSU2RmRkU5UUxnaDlNRUtvSHJsay1WOGRJS1h3OHNLV1lIR0JYeEw3ci0zZXlBb2hNMWotTFdza2lQRWhNcGxRemRGZXBNXzhxVFYzX3hVWDB3TEVIT0E?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.ft.com",
-      "title": "Financial Times"
+      "href": "https://www.cbc.ca",
+      "title": "CBC"
     }
   },
   {
@@ -650,13 +580,13 @@
     }
   },
   {
-    "title": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked - CBC",
-    "description": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked  CBCSee more headlines & perspectives on Google News",
-    "published date": "Fri, 25 Dec 2026 09:07:46 GMT",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95WEVPZ0lEX3p4dzJsZ2hTQnZVV1JOZTJSU2RmRkU5UUxnaDlNRUtvSHJsay1WOGRJS1h3OHNLV1lIR0JYeEw3ci0zZXlBb2hNMWotTFdza2lQRWhNcGxRemRGZXBNXzhxVFYzX3hVWDB3TEVIT0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Opinion: AI, automobiles and airplanes: My predictions for 2027 - The Globe and Mail",
+    "description": "Opinion: AI, automobiles and airplanes: My predictions for 2027  The Globe and MailFrom whither the loonie to whether AI will crash, 5 predictions for 2027  Yahoo! Finance CanadaThe Year Ahead: 100 Predictions for 2027  Macleans.caViral Reddit thread reveals what people are most confident will happen in the year 2027  Fox News",
+    "published date": "Sat, 26 Dec 2026 10:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWFuS3lndUZ0Y1NrSnItNGRlam9CNEU1RnZHaDBfUmJwcGczVGxqMzJnSkZpTnplaFhXdWlRU1AyTFYzckpqMmhtZjVqR1g4S1VNVHp3VjcxN0EyazBmN2VlQ05oNE1HMzc3UER0U0R4SEppOXdWSW04dmZocmRTTUtCM2wyV0VnQVgtSlNzQUxWaDlnSWZqSXE3UHR1MmpNeDd1ZWd4YVc5VlUtZWlF?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.cbc.ca",
-      "title": "CBC"
+      "href": "https://www.theglobeandmail.com",
+      "title": "The Globe and Mail"
     }
   },
   {
@@ -670,33 +600,103 @@
     }
   },
   {
-    "title": "Opinion: AI, automobiles and airplanes: my predictions for 2027 - The Globe and Mail",
-    "description": "Opinion: AI, automobiles and airplanes: my predictions for 2027  The Globe and MailFrom whither the loonie to whether AI will crash, 5 predictions for 2027  Yahoo! Finance CanadaThe Year Ahead: 100 Predictions for 2027  Macleans.caViral Reddit thread reveals what people are most confident will happen in the year 2027  Fox News",
-    "published date": "Sat, 26 Dec 2026 10:00:00 GMT",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWFuS3lndUZ0Y1NrSnItNGRlam9CNEU1RnZHaDBfUmJwcGczVGxqMzJnSkZpTnplaFhXdWlRU1AyTFYzckpqMmhtZjVqR1g4S1VNVHp3VjcxN0EyazBmN2VlQ05oNE1HMzc3UER0U0R4SEppOXdWSW04dmZocmRTTUtCM2wyV0VnQVgtSlNzQUxWaDlnSWZqSXE3UHR1MmpNeDd1ZWd4YVc5VlUtZWlF?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Cruise holidays are bigger than ever - The Economist",
+    "description": "Cruise holidays are bigger than ever  The EconomistThese Are the Trends Defining Cruise Travel in 2027  National Geographic",
+    "published date": "Sun, 27 Dec 2026 17:53:34 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHkyMlNhdlZqMWRUUzlERDFnZUJUX2M2ZWZCMG55S29XeUlsbFFCalpBT21HM2dOUDl5eDRqUjJhT2EyQjIyX2hSZDV4UXEteVkxR3dqdk1wQjJ5VW1ZdkQ1c0VULUlRb2Vsakt0bVI3TnVPYWNHdGJlWTQ0N3BlakZ4a0FKeVBjYnc?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.theglobeandmail.com",
-      "title": "The Globe and Mail"
+      "href": "https://www.economist.com",
+      "title": "The Economist"
     }
   },
   {
-    "title": "Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product - CBC",
-    "description": "Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product  CBC",
-    "published date": "Sat, 26 Dec 2026 22:05:35 GMT",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2JXdHFYTWd6RzNvakdrVTA0SE0zN2hxcHFmdUpJVVhxc0ZUNTh3X3F2OWgxZy1MMDFJNU1RdkJIVnpDS0JfTGIyQi1UcWdnOFM1V0VEOVJsZXFfMXZDV0ZxZnAtRW9qeFFRNDgzYjFkTml3RklVRWs4OFpqSkl6YzZoTFJxNjRDRzZfbnFHRlFkTWdPSnVCMlhiRWN1RlR2VXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Hydropower crunch opens new faultline in US-Canada relations - Financial Times",
+    "description": "Hydropower crunch opens new faultline in US-Canada relations  Financial Times",
+    "published date": "Sun, 27 Dec 2026 11:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://www.cbc.ca",
-      "title": "CBC"
+      "href": "https://www.ft.com",
+      "title": "Financial Times"
     }
   },
   {
-    "title": "Christmas and Boxing Day in Halifax: what’s open and closed - CityNews Halifax",
-    "description": "Christmas and Boxing Day in Halifax: what’s open and closed  CityNews HalifaxWhat's open, what's closed in the Halifax area for Christmas and Boxing Day 2026  CBC",
-    "published date": "Wed, 23 Dec 2026 13:37:42 GMT",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUVHaFVGRmhoTmk4TUpFN09UblJ5OGtLOWJIQW9qM0VUZ2Q4Qm9RYkhwQnlwaTh4X2RjamMtMGE2a1lXa1dYRUE4bWsxS1V4Z1QxdGM3TWFLUUFVYkdYYU1CU2JmX0dLcWhGM3gyQlhYY2JZUmN3R3NVdGp0VUYwVXJobHBSZU1FTzlxRmNHdUZ4eWYyNjhCa0syUjZoQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "Peter Schiff, who called the 2008 crash, says 'get your money out' of U.S. assets — what Canadians should do instead - Yahoo! Finance Canada",
+    "description": "Peter Schiff, who called the 2008 crash, says 'get your money out' of U.S. assets — what Canadians should do instead  Yahoo! Finance Canada",
+    "published date": "Sat, 26 Dec 2026 13:25:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb1VDYlBpaWFIYzVKeEMxVnFvMUd6T0ZUbHVGZlNha3lyRTdvblcyOVBUSEdxNmxaYjM5MXFqbGsxYkdDTldxWHJMOG1xaWVmZm9OcWZlc1Jhc1R4bk1RVnljSWN2NC1FYS1JYmpKMUJEbXpGM2l6dWJKT3pmbk43VXlQbGM2Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
     "publisher": {
-      "href": "https://halifax.citynews.ca",
-      "title": "CityNews Halifax"
+      "href": "https://ca.finance.yahoo.com",
+      "title": "Yahoo! Finance Canada"
+    }
+  },
+  {
+    "title": "Global house prices decline but Italy bucks European trend - Euronews.com",
+    "description": "Global house prices decline but Italy bucks European trend  Euronews.com",
+    "published date": "Sun, 27 Dec 2026 14:58:07 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkU4UzQ4M3dvLUtuZjNHUDE0U2JEQUZTRVY1OUYzNkhfbVRJYTJ4V25qZlhWUVd5eTFlU3BuQXVaSjV3bDU4ZTZhTUw5NFFwVWdJTVpWcndHVmtMcTh0SHdQOTJnNnF6SnRUY05VUjFPUkdjWkJyYlNod3JUeTkxOFVROU1XYlcxUnpndnJiNGYzV3ctR3NGS0ltdE01RkhJc1lBQ0YtOWJZNVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.euronews.com",
+      "title": "Euronews.com"
+    }
+  },
+  {
+    "title": "5 Of The World's Oldest Airlines Still Flying Under Their Original Names - Simple Flying",
+    "description": "5 Of The World's Oldest Airlines Still Flying Under Their Original Names  Simple Flying",
+    "published date": "Sun, 27 Dec 2026 15:00:17 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2JjM2tsYU04VEkxWTVsaUFkTTNpMjBnYnVCcDRNb0NLMUJINXN3d1dkMzRkcW9fdU5felRBQmxUMFJlR1RZLXB2NjdOZmdTV2VnTW9CZ3ZTZnRJX3RIU3E1dEN0R0ZyUmZKNVBxX3lIWENuNnE5U3JSOTRFUndUTmh3alg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://simpleflying.com",
+      "title": "Simple Flying"
+    }
+  },
+  {
+    "title": "9 Of The Best Hybrids For Long-Distance Driving - SlashGear",
+    "description": "9 Of The Best Hybrids For Long-Distance Driving  SlashGearPlug-in hybrids that will take you the farthest, according to Edmunds  Yahoo! Finance Canada",
+    "published date": "Sat, 26 Dec 2026 23:30:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZXU4WlJjOXpndlBxakk5UUVvUU1HcVlRTlRKc0l2MTR4QVR3UFJQYjRqekRoWTZJQW9CNFh6S1hIdFBpZl9KOU5mZVhrb0Njb055U1RuUGNtWjRyRTh6MENIS21IYXVMUmFjNnYzTTg3S3cxZ3NzdFVBNEZrMXpYQUFjQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.slashgear.com",
+      "title": "SlashGear"
+    }
+  },
+  {
+    "title": "Bazar no more: Historic Paris department store BHV shuts for good - France 24",
+    "description": "Bazar no more: Historic Paris department store BHV shuts for good  France 24See more headlines & perspectives on Google News",
+    "published date": "Sun, 27 Dec 2026 10:55:41 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb09fV2NXUFV1eVpuZzFnY0tfcjBLTDhIX0lRQzcyNUVFNUtuYjR0eFN1T2tNYzd1aDNWbWhFREpKUWVKXzZuRDlndERiYmowYnRaMjFqNU1PbUUwS1dEY253bmFfVy1LRDVORktKdjFiUURrNDQxMlpvdXljMkEydUllcTdNNU5waGVldHh6a0VkWkYwRHllYTNscTl1SF9PT2k5MHctTGxoQTZj?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.france24.com",
+      "title": "France 24"
+    }
+  },
+  {
+    "title": "Never Buy Canned Tomatoes If You See This Ingredient - EatingWell",
+    "description": "Never Buy Canned Tomatoes If You See This Ingredient  EatingWell",
+    "published date": "Sun, 27 Dec 2026 18:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVXdoR3NLdXpPLUR5eWpRTnUwVFdLZk9DNGp0c0VEOFdjYnFLS0Z2NV9SblVKV3JTQ2czQURjeTNZLUsxem5SMlp1V3VaZWFjLXBVdjlaMHlpYWlubFFhT2JOVXhqVEhURWZaeA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.eatingwell.com",
+      "title": "EatingWell"
+    }
+  },
+  {
+    "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission - PetaPixel",
+    "description": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission  PetaPixel",
+    "published date": "Sun, 27 Dec 2026 16:47:31 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX296RFlKcXFWcVNpZm1mZ0IxY3BhZVk2S3dSZTAwYUVvRzRjcHZRc2JhTE5aWVFfa0cwcG9yaF9Oc21NRVRick96b1J4UlV5TFM0djZlZXBrT0QyMzlodUJfTHU2VGRzTE4xNVZhWi1sblZ0YWxBOC1hMm15Yk5UVzNYRENybFl6RXJuUDBsbGpUOWtZb1F4MGVIMExRQm9fZTlmRzdRazdNdUZ4VDJPYW9tUnRINzRBb2pkR1BneDJUQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://petapixel.com",
+      "title": "PetaPixel"
+    }
+  },
+  {
+    "title": "4 Darling Dividend ETFs to Buy in 2027 - Barchart.com",
+    "description": "4 Darling Dividend ETFs to Buy in 2027  Barchart.comSee more headlines & perspectives on Google News",
+    "published date": "Sun, 27 Dec 2026 13:00:03 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYVZtTDRHLXVYVENGbTVWUjdKWUlQUTE5Q0pySkhVTUN1eVN5U3ZLY1pXb09IYXZJMlBaSDZhZmhGeml0bDFjUEZFTUFCLUhsNlQ0dmYxbzVaWWp6OVBzRXBfell6YWRjT05fdW5XUHl0Yy1Xc1lialNvZmU5SFlUS29MRlFTZnVLcFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.barchart.com",
+      "title": "Barchart.com"
     }
   }
 ]
