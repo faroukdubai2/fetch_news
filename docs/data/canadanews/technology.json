@@ -1,1 +1,702 @@
-[]
+[
+  {
+    "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates - infoq.com",
+    "description": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates  infoq.com",
+    "published date": "Sun, 27 Dec 2026 19:01:50 GMT",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZNk5YUEFYeDNDZXpZTTk0T3pJU2xuU2kxZXJZeDEzMDUySGF1UFJZOF9uNEJNeEl2cnhfZW9tb2JGOHREZzRQYk5kTWVPMDBEVjlGT1JsX3VYZzlEY2pEaml0R0d1dU1odGlaVW1nRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.infoq.com",
+      "title": "infoq.com"
+    }
+  },
+  {
+    "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup - infoq.com",
+    "description": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup  infoq.com",
+    "published date": "Wed, 30 Dec 2026 07:59:22 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjdThwVWFSeThZSEVoOTN5OHlSdlpoZGRNcXZfTWZYNmlzTklCOHptYUJnTzBGZkJtbmxKNndhdkhCOEo5by1pX1Q1eTA1TjNNVWxVdUlnc01RLWFKaExYaW1pRXZNQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.infoq.com",
+      "title": "infoq.com"
+    }
+  },
+  {
+    "title": "‘We can order that in for you’: Seven words that are driving cyclists online - Canadian Cycling Magazine",
+    "description": "‘We can order that in for you’: Seven words that are driving cyclists online  Canadian Cycling Magazine",
+    "published date": "Wed, 30 Dec 2026 18:27:44 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOemhQZk5sX0ZESkF2Z3h5cUpsVXMxVVhSR1d6OUM4bGs5dVBlOGhKd1BXemxsb045WU1PaFN2STI0dlR5MnNvUjV1ZVAxZjJraDRQUXc1MElIcGhXZTdKVU1oUnhvMlU1Q0FzbHNUZWN1Vmh0WDNyc2J4Zmd3UWhSZVVLVWFvcURyUG96WmI1d01haWIzaVVzcXoxaE9CdGE3TjhvdHZoazY?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://cyclingmagazine.ca",
+      "title": "Canadian Cycling Magazine"
+    }
+  },
+  {
+    "title": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed - Android Authority",
+    "description": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed  Android Authority",
+    "published date": "Wed, 30 Dec 2026 16:42:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXlJby15LVVVVnhuV2VwRGhub3NUNTJvNEtpUDF2Vm5iVGdpZUNlektnLTVYWlZWOEJ4cHR5VEtOX3FBWTlFdzFlSVMzN3JoRzUzMEl4N0YzRm9ETXotVzJqcDVSNmZJZUVQRFk1OG40cUlSQWwteDdLQjBsU2FlaDRWTWF3Y3RFZUc0VlNSemNEcC1m?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.androidauthority.com",
+      "title": "Android Authority"
+    }
+  },
+  {
+    "title": "PlayStation Plus: Last chance to claim December's free games before January 4 - Geo News",
+    "description": "PlayStation Plus: Last chance to claim December's free games before January 4  Geo NewsPlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter  PlayStation.BlogWhen Will Sony Reveal The January 2027 PlayStation Plus Free Games?  Forbes",
+    "published date": "Tue, 29 Dec 2026 16:58:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2x0bDJtNUFLcWJZUlgzazJVZ09TbUdrRHpKSDNROC0zWHdTMExBa3FhOWpTcFRLeGxhRWxSNzU3dF8yUWNEZHB5Wnk5aV9uU1RaOVJ2NnNjNVVqYkxUVlJDZWdSUUl3bURBd0xZRnpWNjJRU0tRcDVpY2VXVGdLUjZpOW1kSFVOcXQyQVFEc3dyTWtGQ3QyOXBMV3lvY2FfS0ZUQWlCb0NXcDl6?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.geo.tv",
+      "title": "Geo News"
+    }
+  },
+  {
+    "title": "How To Make That Turntable You Got For Christmas Sound Even Better - Forbes",
+    "description": "How To Make That Turntable You Got For Christmas Sound Even Better  Forbes",
+    "published date": "Wed, 30 Dec 2026 00:39:45 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblQybGl5RkJzT3NuZWpJNmEyN2Y2UXVqY0dxLXFyV3F4WVhuT1pxTzNPRHJ2ekFJQ2FJYUJnQnUtVkhfYW5ZcFV1T3hPYVItMkRkWjd3eDV4R1luWV92Q3lWdWJpVEk0Z2hjeXJXaTBQWUw4NFByc3FHYW02M0ZvTU9pYldzRndsd3hVeXhQMmJWcldXQ05pek5NSlJHN3hOT2tjNUx0VTUyRnJ6aWR4dU4zY2dyUFk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation - infoq.com",
+    "description": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation  infoq.com",
+    "published date": "Tue, 29 Dec 2026 06:04:27 GMT",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41ellCTURCaEdTRmNBQzFtcTJKaEhFaEdLaVYtRWRGbEZfR3JubnlQSEVodGRfazlCMUhZYkVHOGQyVlZ1cjBWZm1CYUw2bGxZTW9WYVd2dHhBbEh5VGxFd3RydG9mQTFZOVNoYg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.infoq.com",
+      "title": "infoq.com"
+    }
+  },
+  {
+    "title": "The trouble with counting sleep. You feel rested, but your sleep tracker says you’re not - National Post",
+    "description": "The trouble with counting sleep. You feel rested, but your sleep tracker says you’re not  National Post",
+    "published date": "Wed, 30 Dec 2026 14:26:28 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQckpWVGxvWHhPS0VFejByeDViTlMtamFKRWYyR3pjUVBNR2dYT0Vrc2Z4R2pDcUZIb3dsRmpHMmY4bUowMFlaUV9qVk4xR3hxX2lTTDgxQ21SLW1fTEE0dUpDdHFGZHhtT1B2SlRlQWFYMlFJZWZUUklKV3VLa2lzeEhHMjNBXzhmWEJNbHdvelcyN1lVRW5ITkVRdmhRVkVycFpPRDdvVVJIZ05FUlpFZWRnSkhDa3lWdUJycTVzbU8?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://nationalpost.com",
+      "title": "National Post"
+    }
+  },
+  {
+    "title": "Chrono Trigger fan port brings the SNES classic to PCs, Macs and phones without an emulator - Notebookcheck",
+    "description": "Chrono Trigger fan port brings the SNES classic to PCs, Macs and phones without an emulator  NotebookcheckClassic Chrono Trigger Has Been Remastered on PC  DSOGaming",
+    "published date": "Mon, 28 Dec 2026 07:46:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOW9ReHgtcWRoS1Y1UEV0SHVQS2JsRGJlclB5YmRqaW4tOC0wVDdZcWV1Z09HOGxYX1duVlFlMWEtaFV3anE3UXZuUkplZEFNak1wU3lLM2xKNnJwRThJaXpwaDBoUm0wWm5Ud05rbmpqcjhEbWNTZzJuTXh3cXFlWnBvYzUwYWgtNWloT0ZhVkc5VUFSeE82V3BFWTRjRXpEeHlYbmxobGJYdWN6akYwajdSZ25Pck9Zc2ljM200U29IekxMejdrNVo3MjFrVy1Q?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "Frederick 'Fred' William Lucas Obituary Dec 27, 2026 - Caul's Funeral Home",
+    "description": "Frederick 'Fred' William Lucas Obituary Dec 27, 2026  Caul's Funeral Home",
+    "published date": "Sun, 27 Dec 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11YjFoNFpyWWJScmlPcE1GRmtIQWlFQ0hxOV9RMEF1eGlqbm1iRlc4blRrUVZJWkktTWJhVUVMMnpKemk0TzZSV3VKVUp5MHBhOS1Wb0ltUGdZdjZfYkZlZ1dB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cauls.ca",
+      "title": "Caul's Funeral Home"
+    }
+  },
+  {
+    "title": "Horst Willi Karl Kluckow Obituary | Henry Walser Funeral Home Ltd | KITCHENER, ON - Tribute Archive",
+    "description": "Horst Willi Karl Kluckow Obituary | Henry Walser Funeral Home Ltd | KITCHENER, ON  Tribute Archive",
+    "published date": "Sat, 26 Dec 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaUlMajhTS1lDTU9aUEI3cjh2ZnpYdnpkUFM4WXp4TXNCUl9uRTFYZzBFZXIxS0pSaVlwR2ZiM0ZwNXZDWXh3STJ5aV9PczdoREhndjdSN3EycnhFbWtGYWNVT0xmNmlmaUwtUzZmWW16X0FuMjdoX242RVl4VUp1Ny0yTFVsLXZNcFhKcFFBcGh2bGFzeFBPX3dyM3puYi1lTHlYYmtTRGdCVjlhckZENWRpS2sxeDQxZkpV?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://tributearchive.com",
+      "title": "Tribute Archive"
+    }
+  },
+  {
+    "title": "Why 'neuralese' has AI safety experts so worried - CBC",
+    "description": "Why 'neuralese' has AI safety experts so worried  CBC",
+    "published date": "Fri, 25 Dec 2026 09:03:13 GMT",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.cbc.ca",
+      "title": "CBC"
+    }
+  },
+  {
+    "title": "Do you plan on making any New Year's resolutions for 2027? - Delta Optimist",
+    "description": "Do you plan on making any New Year's resolutions for 2027?  Delta Optimist",
+    "published date": "Tue, 29 Dec 2026 19:19:33 GMT",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1pLLU9KUEdDZXFuVW9JOVkydmxidFFrM2xIZUhYUkFDWXRQa09KSkRfOHFKdFZDcVVuWW1PNXpYZFgyb3hLYmNrY1BBQzgteFZiYWtraU1QOVNOWEV3T1huekM0dGNCa0JuanFDOHR1YV81MnMzWndIdGZKbk9UaWNpUmlNeTUzMGN5dnktSkw2WHl6YXNnMU9tMklySFhy?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.delta-optimist.com",
+      "title": "Delta Optimist"
+    }
+  },
+  {
+    "title": "We got six Galaxy S27 AI tools to appear on our Galaxy S26 Ultra, and three already work - Android Authority",
+    "description": "We got six Galaxy S27 AI tools to appear on our Galaxy S26 Ultra, and three already work  Android AuthorityGalaxy S27, S27 Plus, S27 Pro, and S27 Ultra could debut with two incredible new features  PhoneArenaNew video preview shows how One UI 9.5's text extraction upgrades work  Android AuthorityOne UI 9.5 is Samsung's next big update: Here are 3 of its best features  SamMobile",
+    "published date": "Wed, 30 Dec 2026 14:22:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFpVM1RBenRLeE5jRUk1MEZ2amhZZ296ckJYZzNaUFVIUFpHMzRTZjJ4bTJmVDF4ZmVOai1TMzNoSDRXNW5rQW95MHY4eDZTajdQR2I4WnZCX2x1UHJURmpjUjNuR3R2NWxZdVF4MU1yV0NTUFdfc1NMM0lkUHkyVmFIV1BfSzFDcHJ6cnBOLVY5U3RzM2l0ZG1GbzcyTXlrSVR0Z2FoWE9ORENlSzNtLTlvdjhldw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.androidauthority.com",
+      "title": "Android Authority"
+    }
+  },
+  {
+    "title": "A Montreal Doctor’s AI Medical Assistant Is Being Tested on the Space Station - Around Prague",
+    "description": "A Montreal Doctor’s AI Medical Assistant Is Being Tested on the Space Station  Around PragueSee more headlines & perspectives on Google News",
+    "published date": "Mon, 28 Dec 2026 12:15:25 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2lRMmFWWHBPY3FvT05pMm9BSTRrMkxHSmNaeG5meTBzT3pZdFZ1VmV5MFpIQWl5OGlwcDZVMWQwMW8xbFViX1hWc1BFOHZNU181WEduX2c2MlVudUxlMW9tWVpJR3N3OGlKNEZnNmNIM0FuQjFKaDV0UDktLS01M05rTmJYTFZGN3BFQXVZZzRmZ3JOdDFYYWtGRnI1STkwRVl3cU9xdl9rNzJldkpkZ0NKTmhva3M?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://aroundprague.cz",
+      "title": "Around Prague"
+    }
+  },
+  {
+    "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience - infoq.com",
+    "description": "Uber Automates Production Failover Testing to Strengthen Service Resilience  infoq.com",
+    "published date": "Mon, 28 Dec 2026 12:01:52 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oalF4UmROMXJabjlKdmx5QlZtSGVPMXNLdG1NRlExY2xMRmNocUlEV2dOWUs4MHFHaUd4RnV4RW05b0hDUVN3Wjluc09KZjJscU82NWxBMUh1Ql9JZERxb2ROcXEtUm5n?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.infoq.com",
+      "title": "infoq.com"
+    }
+  },
+  {
+    "title": "Schneider lists January 15, 2027 U.S. launch for its HomeView Ethernet wall mount - Digg",
+    "description": "Schneider lists January 15, 2027 U.S. launch for its HomeView Ethernet wall mount  DiggApple HomeView’s Ethernet Wall Mount Finally Has a Release Date in Canada  iPhone in Canada",
+    "published date": "Wed, 30 Dec 2026 00:57:33 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxaFFLVTBfVFJGT3drbTRuOHhkZUdzTjBoUFpzQV9USnVUVmRSbUNLdHRQLVJicENrcFNCYVhuRThSSW9B?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://digg.com",
+      "title": "Digg"
+    }
+  },
+  {
+    "title": "Chat bots to raccoons: A look back at 2026 B.C. scientific research - Vancouver Sun",
+    "description": "Chat bots to raccoons: A look back at 2026 B.C. scientific research  Vancouver Sun",
+    "published date": "Tue, 29 Dec 2026 16:26:19 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oMzdQRXF4dkNtb01lal95NExfWFVpVm05UUhIVEpQSldNaU1QREFuVVNuSTRoWloySkFTSVRIZC1MQ295emlrZmEyeVV5ZG4ySklwV1R6VXJCQzhRM2d0VGFybEEyRkFC?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://vancouversun.com",
+      "title": "Vancouver Sun"
+    }
+  },
+  {
+    "title": "Where Luxury Meets Technology: Toronto Window Treatments Introduces Lutron Palladiom Drapery - Yahoo Finance",
+    "description": "Where Luxury Meets Technology: Toronto Window Treatments Introduces Lutron Palladiom Drapery  Yahoo Finance",
+    "published date": "Wed, 30 Dec 2026 16:07:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYXdMazFxUEhQbHlOeEVTYVBJeWJPbFNrallLQnNZeWdOSmpFS0ZUUWpVdThDUF9OU1ZlSDhHWEl4UlJ6RnRUa1VoVWVQMVNvejJwcWhJeW5zN0pOSXo2aGN1UHhJWG9Ibm0wTFJ3UEZHa1NZNWVtaERWN0JNNFdtTzFCdUZaZGM0djJmcjIzMEw2NVJYU2JHQUlmTXBMMlk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://finance.yahoo.com",
+      "title": "Yahoo Finance"
+    }
+  },
+  {
+    "title": "How new technology is helping B.C. seniors age at home - Vancouver Sun",
+    "description": "How new technology is helping B.C. seniors age at home  Vancouver Sun",
+    "published date": "Wed, 30 Dec 2026 14:07:38 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDFqa29qa0phbHJPUXBFNkVaT3F2MS1VTmV2VTFKOWMySllCQ05sTFJuMzR3dllCMlVzeEN2a1lfeEdJT19OaHJmcW1jelMwNHpUZGZQS1p1ekNZeldFTTZpNS1ZLVdvZkZTekEwTE5tcE1tT0JxWVdRQURtblpndUV3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://vancouversun.com",
+      "title": "Vancouver Sun"
+    }
+  },
+  {
+    "title": "Unexpectedly finding her match halfway around the world - The Globe and Mail",
+    "description": "Unexpectedly finding her match halfway around the world  The Globe and Mail",
+    "published date": "Thu, 24 Dec 2026 11:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTNvaW5yWTdyeFVKbEtXTENDZ1loYWJINkpRd2NsT2lOTzQzSDF3VVhYYjdWaGR2ZjNnNUg3OXFNelhGR3hfUGZCbmg0U3hGTkNFNEp3S2xaeWcwN2ZNZVh1U2pnbEVOak1lQ2NEYnNtcmFhaXdnYVRDdGpEeHZUQmNqMlpqQ2ZJTzViYm9xM1k4SkZRNXotZzExLWt6cU1JUFhCZXl3VElqUmR6S0JyVk5uZDVYZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.theglobeandmail.com",
+      "title": "The Globe and Mail"
+    }
+  },
+  {
+    "title": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well - Android Authority",
+    "description": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well  Android AuthorityGoogle Bringing Quantum-Resistant Security to Android 12 and Up  iPhone in Canada",
+    "published date": "Wed, 30 Dec 2026 05:59:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVFvWFJ5RU5IS191REdBVFE2WHBZbEplMUlJY1RobmowQ2oyazZiLUtuS1lEeWJScjNCTlB4VS05V094SGdjVW4yUURrQVN5V0xIMjdCMVpNa2ctV3ZOeXZIS0ZEUUdJWF94Y3g2Y0RpaWp4QTVITTA2WWpuRE9TSTZHY0FRRXhwdlJOMGFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.androidauthority.com",
+      "title": "Android Authority"
+    }
+  },
+  {
+    "title": "This Digital Watch Proves Less is More - Sharp Magazine",
+    "description": "This Digital Watch Proves Less is More  Sharp Magazine",
+    "published date": "Wed, 30 Dec 2026 00:36:38 GMT",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRDVDZU9vYkNnOGtHVlotS2N1eWR0a0h0alFzSWhacVdCbGcwU0hqMkNzOVJudndjZ1NxbC1oUTF3c1YyMDR1TG5lMFhwcko3Qjc4RGdURl92Y1ZqYVBVR01YN0lYVkFUWDlOeWxGVElZeDBaM0VyekVoMjJmSjVhM21mNA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://sharpmagazine.com",
+      "title": "Sharp Magazine"
+    }
+  },
+  {
+    "title": "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software - Kotaku",
+    "description": "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software  KotakuDolphin Emulator Under Fire from Fans After New Update Features AI Agent Use  Time Extension",
+    "published date": "Tue, 29 Dec 2026 21:11:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWWFrOUhIUGVqcnZac3dCUk44LWRXV0RlUFkzR3Fzemd3YkQyWXZ4SlRWdTUwU1VFUk9nTzZldFZicEpLTzRNNFVHQmxVa3V5Q01sX3A1bnl6SUN0YU5RRE5RMTN3UFZKWWZfRUp5cjFjczV0WjBUTlktRkZZODhNWlVTODhGZHdtczlReWFsMWRxTXVkY3hiR0c4ZGJ1QTFqcVhnTHVnSVhvekF5cFlsRFFQRkVWUER1azh3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://kotaku.com",
+      "title": "Kotaku"
+    }
+  },
+  {
+    "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support - 9to5Google",
+    "description": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support  9to5GoogleThe Fitbit Air is seemingly recording an important metric that the Google Health app won't show you  PhoneArena",
+    "published date": "Tue, 29 Dec 2026 16:55:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yenhLdlk0MkdPTjYwZjNBbm85ZDBvd2tSWnlyeExzTTJybElJWTh4eTdzVG93dU5Sd3hDM2xJMUJvQlBxR0lEOUdUNlQwV1VJa1BETEtIb08zRzBDVVNHZjRmQnZxWnNqVDNlU0N6b05WZ01DQjZGVA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://9to5google.com",
+      "title": "9to5Google"
+    }
+  },
+  {
+    "title": "Google's first Googlebook mini PC may get a separate power input, new code hints - Notebookcheck",
+    "description": "Google's first Googlebook mini PC may get a separate power input, new code hints  NotebookcheckA Googlebook desktop mini PC may be in the works, and it could run entirely on USB-C  TechSpotGooglebook OS mini-PC with Intel Panther Lake spotted  VideoCardz.comGoogle Could Be Working on Its First Desktop Googlebook  TechPowerUp",
+    "published date": "Wed, 30 Dec 2026 14:31:58 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcWZHV3pna3lOOWxLUXZiS1A0TmpLTlJaai1ubnNxUEtsOTRzOXZxV0FxdGxnc2otVFBKN1ZXeG1ycTNEUl9jSVpkbnhpMHJHbTBoWjZqaURnZ00xQzNoUEM2bzlxM2R5eVM2bEpRQlNJZ3RiZExwNDZyREpsUGg3V0E4TFdSa1E2N1BmSGNOMVNvdG1Ka28yQ0FMaHN5VVhES05hUG1TQVdjZXQ1RTd0MjlxZmJ6UURUOWsxLWFPb1BlUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "How to Watch: 2026 Sexsmith Alumni vs Grande Prairie Alumni | Hockey - FloHockey",
+    "description": "How to Watch: 2026 Sexsmith Alumni vs Grande Prairie Alumni | Hockey  FloHockey",
+    "published date": "Tue, 29 Dec 2026 20:05:21 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZk1tcFpyT3VIbUpZRDB5TVlSSFNsUDJpdGlteDdqc3c4b25zRUEtLTNRN3ZjajB2ZnR2Z0pNdGp2Y3M3OEJEdFRtQmcxWHBvR1JLc1duTjk0N2Z0VDZuWUNtTHhZaWhaMmhKemU0blpfYlE1TWJvNXNwUTRjdW00NGNNOVdnWFAwTDFuM0pGVnd5bnRSM2lEYXhMaExhWFM4bHd5NDROUXVoQThV?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.flohockey.tv",
+      "title": "FloHockey"
+    }
+  },
+  {
+    "title": "GEEKOM to Showcase a New Era of Local AI at CES 2027 - Yahoo! Finance Canada",
+    "description": "GEEKOM to Showcase a New Era of Local AI at CES 2027  Yahoo! Finance CanadaAMD Strix Halo mini PCs launch with Radeon 8060S graphics, up to 96 GB VRAM and dual 10GbE ports  Notebookcheck",
+    "published date": "Tue, 29 Dec 2026 12:30:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRjJqdEo3RVR6dUFoX2tzMXd1RUJYZUwyTG1IUXFqMVRXRzhYc0tGVkV3M0tjSDBfQTJrNXktbFN6cHNKMTByeDBwSWJJa04weVVoeDA5WVBTM1RqM0oxaVh1U0Uwa0k4Qlk3TlpXYTBlYkRsN0M0NjdySEFBa19ldGMzUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://ca.finance.yahoo.com",
+      "title": "Yahoo! Finance Canada"
+    }
+  },
+  {
+    "title": "The Best Roguelikes of 2026 - Polygon.com",
+    "description": "The Best Roguelikes of 2026  Polygon.comThe Best Platform Exclusive Game of 2026  IGN Africa",
+    "published date": "Tue, 29 Dec 2026 14:00:21 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzZ2llWXNKdE1MMzdsMGI1MzNadWNZZjZIVVRrNjhEdVdWekFsRUVqTnBzcTVPRXRMcVRjV2ZkTEZkY053QWE5c3JzSDF4bmlCdmJyWWdoNWs?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.polygon.com",
+      "title": "Polygon.com"
+    }
+  },
+  {
+    "title": "Epic Games Giving Away Bonus Free Game Until January 10 - ScreenRant",
+    "description": "Epic Games Giving Away Bonus Free Game Until January 10  ScreenRantUpdate | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit  Notebookcheck",
+    "published date": "Wed, 30 Dec 2026 03:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ib2hXY3pKUDdzSVg0dWUtVnFhSTFhbzU2ZkxxUTBmcG1Ec01LeFBBZFRvRUUxNWZENXZFQ3M0NjVJOG1qLWZNbmsxMWJacUZvLW96MEFkbGFhWms3bkpGYTJOaHZtbk1qMXFseUkzUVBkUzRN?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://screenrant.com",
+      "title": "ScreenRant"
+    }
+  },
+  {
+    "title": "Microsoft Dynamics Partner Roundup: Foundation management; CRM AI assistant; Partner acquisitions - MSDynamicsWorld.com",
+    "description": "Microsoft Dynamics Partner Roundup: Foundation management; CRM AI assistant; Partner acquisitions  MSDynamicsWorld.com",
+    "published date": "Wed, 30 Dec 2026 18:08:06 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWF8tZ2NNbDFfLXVLbzdDSVROaFd6T1hSYi1kMTdvTEhQdjR0VlE2QWQ5QnhDZ0RLNk1uRllaeTZKVzRRMjZFVmU3VkwwMkxab3g3SVVyem5JVE1hQ0hndXN4alpvY1hQRWRKLVYyT1hyUjd5Y1Y2eUpockxiRnlZaGh4QmV1QndFMldhNHZOeHhxcEIxUGtYbEdLZW9oTUNvTHpoc0RsaUJmVjVxOGhTd3d5T0xSdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://msdynamicsworld.com",
+      "title": "MSDynamicsWorld.com"
+    }
+  },
+  {
+    "title": "Carlex Icon Bleu G 63 costs more than Brabus's 800 hp one-off - AutoNext.co",
+    "description": "Carlex Icon Bleu G 63 costs more than Brabus's 800 hp one-off  AutoNext.co",
+    "published date": "Wed, 30 Dec 2026 15:22:11 GMT",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GZU9YTUg0LTlveUpORkNzZkRYWlptM2plX24xT2N5SFdTQV9sWkZCVjJVRUNLZUJBWEFNSzdaaHlKQVRfMG9GYlI3dWl5TjJZeEFiWjNvNEdvWEtERXU0OE5yZHZRQzBJNFZuNXg0dnA3YUQzSzBjRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.autonext.co",
+      "title": "AutoNext.co"
+    }
+  },
+  {
+    "title": "Catch is the Phone app fixes the worst part about phone calls - www.geekingout.ca",
+    "description": "Catch is the Phone app fixes the worst part about phone calls  www.geekingout.caCatch Makes the Phone App Smart  The Globe and MailThe Catch App Wants to Help You Find the Right Time to Call Your Friends and Family  CNET",
+    "published date": "Wed, 30 Dec 2026 14:42:38 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaU1yamd2b2FZNHhKUHAycHQ0MjEwRVdrak5kNE1HQlNxZWNWazhlWW5Dc0xPUndmY3BTRVA5SlJUZWNpR3lvXzYzYTUxSmtLVFJIeFpNQ0pUWmwyNlRqYkR4eUQzU3N1S3JCSWV3d3l6RGNJQk1WZ3JISlREV0lqeXdR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.geekingout.ca",
+      "title": "www.geekingout.ca"
+    }
+  },
+  {
+    "title": "Inside White Dwarf 532 – The Legion of the Damned Return - Warhammer Community",
+    "description": "Inside White Dwarf 532 – The Legion of the Damned Return  Warhammer Community",
+    "published date": "Wed, 30 Dec 2026 14:57:35 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGtnU0xXeXdyTmJmRDVYQ3VPYkY1YnI4X1hMSjNDMmItMVNOcWtpV1lEYXdnWXdPZk1QWEhrek42R21CR2xYa2ROY2hzZjR6MHRsVUxDWVFma1c3NW5XaUVndTNkNUFxTzlXZlR6NWZybnE5cEVubmxBV3BvYS1BNU9vWC1JYWszd25kVmF5VUF2YmN5RC1QaHdkZXBRSUg4dTZCcW1oZTNkNExKT3FKTU42b0Vidw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.warhammer-community.com",
+      "title": "Warhammer Community"
+    }
+  },
+  {
+    "title": "SEEWORLD Brings Location-Based IoT to Life with New Brand Mascot, Woki - The Globe and Mail",
+    "description": "SEEWORLD Brings Location-Based IoT to Life with New Brand Mascot, Woki  The Globe and Mail",
+    "published date": "Wed, 30 Dec 2026 14:42:19 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOazdkaFlhc19VZThnbVdwZVBWdnZ5bnpieEFNZkZqYi1wYzAtVmZib3pEZXVLX2ZzVnZOb3c4RTltTHh1bU4tTERSQjlQOEdaT1h6WEdoLTJLZ0U0cG9KbV8xLVJDaXBFN2EtUlNwWFBzbWVIOXBWUWhTNTBvSk5yckpNSGpHU3RpbE52Qnc0Ny1hVzJoSUtTbXdBUFROUlZPa0JWbW5UTTluUmRLUWlieEZMakFHZ0tkU1pqQUpGd2JMZHNMMVJDUmRjVnphbXdKLTZHUkZlMXdzUFJvakxiSHNCRVI?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.theglobeandmail.com",
+      "title": "The Globe and Mail"
+    }
+  },
+  {
+    "title": "2026 In Miniatures - Warhammer Community",
+    "description": "2026 In Miniatures  Warhammer CommunityBrainboyz try to remember what happened in 2026 on Warhammer TV  Warhammer Community2026 In Miniatures | Warhammer+  Warhammer Community2026 Was A Golden Year For Warhammer 40K Games  GameSpot",
+    "published date": "Wed, 30 Dec 2026 14:22:09 GMT",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZDJqWVZWSWpjMEJQUXl3Wjg3d0lVQWdkd3NjSFNhTUZOSDBnZWwxOGtxQWx1VXhXWkx0WHF6U1Jkc1F6a29mOHM3SkJpWlpSOU1LdUNkQUVMOHA3QWRTTDBQbnJmd01vTG9kWnd1NmRta2hUZl84bWljaDcxd0tpUFg3SDRPUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.warhammer-community.com",
+      "title": "Warhammer Community"
+    }
+  },
+  {
+    "title": "MemGist Paper Reports 38% Lower Latency at 128K Context - Emergent",
+    "description": "MemGist Paper Reports 38% Lower Latency at 128K Context  Emergent",
+    "published date": "Wed, 30 Dec 2026 09:06:29 GMT",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNZTdxMXlQcWl4Mm4xQ2RyTXpLNzZkbFQ1TWRNaUtDXzJES3o4Y0VWRVZCazJDUFo2aWZGX0Fsa0FQSndrVGUxNDNXcnVpcGVaOEdwblJRSFlTY2JYNE9jZldhX05YRW1ybGZHSE02LUtoNXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://emergent.sh",
+      "title": "Emergent"
+    }
+  },
+  {
+    "title": "Moore Threads MTT S180 3DMark Speedway Test Puts it at RTX 5060 Performance Level - TechPowerUp",
+    "description": "Moore Threads MTT S180 3DMark Speedway Test Puts it at RTX 5060 Performance Level  TechPowerUpMoore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI  Tom's HardwareMoore Threads Launches China’s Fastest Gaming GPU, MTT S180: 96 GB Memory, 7x Faster Than RTX 5080 In Local AI, & Rocks MTAGR Upscaling With Frame-Gen That Surpasses DLSS In Quality  WccftechMoore Threads Shows Off Its Own DLSS Rival Called MTAGR  TechPowerUpChinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing — brings up to 64 GB of memory, multi-frame generation, and DirectX 12 Ultimate  Tom's Hardware",
+    "published date": "Wed, 30 Dec 2026 15:53:17 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONVZoUVJuQk9wMmp6RS1YUjZuQWxtbkhJMFpiX0JUdjRoQzBwUzEyLVI0TDRST0lVZ1FTN0ZhVThQdi1TM204dDJCbi02QkZsZ3dEMUc4OHV6cDk3REprenZnQ081MXp5b2Z3a0c3SkVzSDY0cTdqdXVtQ3NSRTFWb1JsR1ZOVXJ3d1pGZHp2RTZ0T2dRVUltYjRpczI0TE85M0lVSy1YbzJWaHVUbVZoQ3U5b0J6b3PSAbwBQVVfeXFMUEkwZ3BKeTlOZVpQeDJEakpLbkdkNnE0Z2s2R29nbnhMeVowSDBacjJ0LTFxTHIwcXlrRzhadVVfWk5vamU1TFNLWlRMRVBlOUR5QmdiRm11T0x1bDJCejBsa2VzZ29CVTBPR0JVWkRqT0dNMUpYOXZsQXM2N3ZxSEdvN1d1Y3V5dGYzaGE3M1ZzMXJSVDAxb1BGaUFiSEo3SzM2TW9XclBmTnZRREFSUTZBc0RVMk12eURPTEY?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.techpowerup.com",
+      "title": "TechPowerUp"
+    }
+  },
+  {
+    "title": "Defend or destroy Gondor™ with this new Middle-earth™ supplement - Warhammer Community",
+    "description": "Defend or destroy Gondor™ with this new Middle-earth™ supplement  Warhammer Community",
+    "published date": "Wed, 30 Dec 2026 12:56:13 GMT",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTGY5TnEwTEc4MHEwU3VnUGxvaDk1UVBnNWdIVkR3Y0xSdTdFb09kSlhlUFduXy1rbHk0aXhlUzhLQVV5NFZQUjBMUXpmUjBTTUd5WU5SN01nV2NvN1NyZFlKMXRtQUFsUmZ2bHpBbGZLb2tXT1Q4cThYVGxMZE1RN1dqTFJub2x1ZFFmSkVEeVJrVDEtWVpvQ1E4UDJoRUkzRXJQT1Q4ZzQxWkVjMVppdGphS3RObEszOG9sVndiZjlfWUVRcnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.warhammer-community.com",
+      "title": "Warhammer Community"
+    }
+  },
+  {
+    "title": "How to Build a Progressive Web App (PWA) in 2026 - Emergent",
+    "description": "How to Build a Progressive Web App (PWA) in 2026  Emergent",
+    "published date": "Wed, 30 Dec 2026 13:29:10 GMT",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJaXhpRFZDamkxTGI4VzhsWlY0Uld4NHdBa3dvOWxVcEdmZWNsVlgzR0daOFRPQmJJUFdLNXJsWk1DS3lYaS1nZmhkWXh1eXljeTBpM3JrblpSc1dOMVN2VkZvMDhHN2xhMlBNSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://emergent.sh",
+      "title": "Emergent"
+    }
+  },
+  {
+    "title": "Customers paid the price for smart gadget companies’ growing pains in 2026 - Ars Technica",
+    "description": "Customers paid the price for smart gadget companies’ growing pains in 2026  Ars TechnicaTech that died in 2026: Mac Pro, Sora, Amazon Go  Mashable",
+    "published date": "Wed, 30 Dec 2026 13:00:27 GMT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZDhyVUIxOUYzXzF0S0M5ZHhjazgtUVdrQThWRXBCaFFEZ212M3ROMXlvSDBYT3o4RnE2VUtjbzRvX3lRZDl6VkJzandpc19KN1J3M2g1eGpDMjBsdkQ3MkZnSmNUOFY1UTVqNW5JOGE2V1dlVXp4VGtWaV84LWV2MUVEbXpGckt2Y0RWUlM5ZUlHazZMZEVBaEsyWVRVZzA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://arstechnica.com",
+      "title": "Ars Technica"
+    }
+  },
+  {
+    "title": "GSC Game World teases next Stalker 2 chapter with mysterious Monolith-focused trailer - Notebookcheck",
+    "description": "GSC Game World teases next Stalker 2 chapter with mysterious Monolith-focused trailer  NotebookcheckSTALKER 2 Team Shares A Glimpse Of The 'Next Chapter' Coming In 2027  Pure XboxSTALKER 2’s Second DLC Teased With 2027 Window  Insider Gaming",
+    "published date": "Wed, 30 Dec 2026 13:56:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeXJFNW04Y1hONGlJUDdiQWdMVWJsZWRMUENHVjVqYzV0aWNqclhzd0N2TXJ6Q2NWRFY1OEk3ano5bzFDS3hUd012Yk5wNVd4UFZab3k1U2FOZnZzcXRLTW1xLWdYS0JPaU15TlBaYkUzRGFrWWNVcVBkZHpaX19hMFUyS3VDZkM5ZlI2aGRzZDVTNFhzZFlhWEprc3ZHQ200enBwanRWN2JZM2xWN0duUEd5eWt2Y2o2WHlGc1hYS3h4Wms2QlJUNmlR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "New iQOO sub-flagship phone tipped to feature 9,100 mAh battery and 185 Hz display open for preorder - Notebookcheck",
+    "description": "New iQOO sub-flagship phone tipped to feature 9,100 mAh battery and 185 Hz display open for preorder  NotebookcheckiQOO 16R shows up in a carrier listing with a huge battery - GSMArena.com news  GSMArena.comiQOO 16R carrier listing confirms design, Dimensity 9500M chip, and 9,100mAh battery  GizmochinaFlagship Snapdragon phone with 8,300 mAh battery, up to 16 GB RAM and 512 GB storage reaches more markets  NotebookcheckiQOO's sub-flagship phone with 9,100mAh battery and 200MP camera leaked  Notebookcheck",
+    "published date": "Wed, 30 Dec 2026 13:42:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaUZHeGcxQzBiVS03S3daSVB3cHN6N0t5Znk1RWx1UlNQMVFCbDBOb2cyRE9WdGEtZTVrNTJXY3dxRXVfNHFUR1c1Y1phTFFqM1JaM0JWZmJBd1NIWFdSaTNOWm9UYnR0cHJTWTFYVVpReUdCQzF5Unp5dkRPemdNV1o2RVJKTEphc0ZvWUNIbjVQaS1ldVh6cTloTHp1dGhlZ3gzRnlRRXZ1XzhHT0hjM1ZQRUlFanpLUmsxa2VqOHR5blRKVlhfbTByQVZNdElCWTR0eUVKcjFtekozd3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "Developer brings Android 15 to PlayStation Portal opening the door for emulators - Notebookcheck",
+    "description": "Developer brings Android 15 to PlayStation Portal opening the door for emulators  NotebookcheckPlayStation Portal reportedly runs Steam Link on latest jailbroken firmware  VideoCardz.comPlayStation Portal gets open-source jailbreak  VideoCardz.comModder Gets Steam Running on Sony's PlayStation Portal  TechPowerUp",
+    "published date": "Wed, 30 Dec 2026 16:24:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTnk5S2NBWHhVRXhFX3ZlNmgwbjVVaXNDbGpXdTA3RXJFQ0dJNHZ3TS00VzJWYWVpRzVvQVotLUwtdVMwVFNPMFdlZFdwaEhnOFNLSG9qT2J4VkFvQlFWdF94NkhNRzZYVFp6eTR4UnplVndyVXQxNjNsM19GWTRKb3RpV1hOLTlCOWs2WlVjV2Uzakpab3ctN3hUejVJQjhOTjlXM1NBSlBXOFp2MEpZbWh6OGRXVGpwU0xpbmxVdENXdjA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "Nova Lake leak: Intel Core Ultra 9 4990X BFC 259% faster vs AMD Ryzen 9 9950X3D2 in multi-core benchmark - Notebookcheck",
+    "description": "Nova Lake leak: Intel Core Ultra 9 4990X BFC 259% faster vs AMD Ryzen 9 9950X3D2 in multi-core benchmark  NotebookcheckIntel Flagship Nova Lake Core Ultra 9 4990X BFC Dismantles Ryzen 9 9950X3D2 And Threadripper 9960X In CPU-Z, While Also Breaking The 1,000 Points Single-Core Barrier  WccftechIntel Core Ultra 9 4990X BFC \"Nova Lake\" CPU-Z Screenshot Reveals Crazy Core and Cache Configurations  TechPowerUpSupposed CPU-Z Screenshot Reveals 16+32+4 Core Configuration For Flagship Ultra 9 4990X BFC Alongside A Whopping 474 W TDP And Up To 5.7 GHz  WccftechEarly Geekbench 6 Runs Put Intel Nova Lake-S Up Against Arrow Lake-S and AMD Zen 6  TechPowerUp",
+    "published date": "Wed, 30 Dec 2026 11:02:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWGRveUFmZWVWN1BBTzBDV3NTaC1jdS1EeUVGRERiQ2pGdlZkX1RwN24wN01wRFNsOUJuNDhMaTM1QVh2Q0t4MkM3d2d4cS1mc2Zzd21xc1h5QVRldV9jZnp3bFNIbm9ueG1BRXNRTFd0VWk5VnBEYnl4UEk3UW1KOGUyWHNrQWEzYXVQWHlOU09JSXFSdWpYUmlmcE9jekJaaUVKRGFKMmYyRkItb1RWMGxydnZnWTJ0ZkhGVjJWNzRqQUpDQkxHRHkxeW50azI1Wmc3WWNXNXJfUnNUdmI1Wg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "Epic sets Fortnite Sauron boss for Dec 31 - Notebookcheck",
+    "description": "Epic sets Fortnite Sauron boss for Dec 31  NotebookcheckThe Lord Of The Rings Journeys Into Fortnite's Next Update  Nintendo LifeAll Fortnite Lord of the Rings Collab Skins and Prices  BeebomFortnite wants you to beat up Sauron for the One Ring  Digg\"Lord of the Rings journeys into Fortnite\": Gandalf, Aragorn and Legolas appear in new trailer  Inven Global",
+    "published date": "Wed, 30 Dec 2026 13:25:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0pfaTRVbXRVYzhKd25JSjl6Q3M3ZGVKNFV5ZV9KenNubDBzdVUzNkJRWGFRVmhzNDdZWElFYkN3d3dUQUtibGxtRlo2RzU0NmJNTE5BVWxXczN3aFZDenZDZlNXMFRQYklILUllbHdSZkJCNWNZUDVZRWZhdXRhTWRfQW9ORS1ydHNEZEdhbw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027 - TechPowerUp",
+    "description": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027  TechPowerUpSee more headlines & perspectives on Google News",
+    "published date": "Wed, 30 Dec 2026 09:01:13 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaV9pTmhWMnoyUUJNaVBtTjl6V2xldmNNOHRSZlpFaVRKR2pmeG51dDBBMDY1U193MGJnZ3c3N0FwMEg2Ukctd3hwUjJUdnBBVlVIdGZzTDdfWG5hUGxqemZxN1dzd1R6TXlGSGdubFZ1aTRLaGJFb3lSbVk1NnJHcV9VR3A3eFh1NFpQNGhaTkljQUNkanFGeTNlcXBRaXgtT0HSAacBQVVfeXFMTXI2cHhlOGpZQUdDd2x3ZWc2MWE0MTJzYXFMbk9RaEpQYU9aVGVCb241MnRoVDQ2eFo0a0dwWVIzbHJjMmZ6MTlITTU2dm5CYUFVa1hFX2RtSXZ2QXlMdXpybUN3TkxkdTJXSEVwSUpkQWJQM3JBT0RHWjdPMThEOUJaUzZmNlk0Z2NmNVRwTk9JWm1Kdl9HMC1yWUhxYTB1eXZPb3cxWGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.techpowerup.com",
+      "title": "TechPowerUp"
+    }
+  },
+  {
+    "title": "The 2026 Garage Grown Gear of the Year - BIKEPACKING.com",
+    "description": "The 2026 Garage Grown Gear of the Year  BIKEPACKING.comThe Products GearJunkie Readers Bought Most in 2026  GearJunkie",
+    "published date": "Wed, 30 Dec 2026 14:05:52 GMT",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41a2w5UHFVUDNLTm9IV0g3aXpqREhwNUhhMWVhMGJtOXRGemNTMnIzdnhQMk9CYjFwWGRRQkJEU0QxZzF3RDBXTDZRaWgwWmRfSlZsdkExc0VUX1ZYTzhCR1R0TW03UWJfNG1ia1dHWThDZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://bikepacking.com",
+      "title": "BIKEPACKING.com"
+    }
+  },
+  {
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros - BleepingComputer",
+    "description": "26-year-old Linux glibc flaw gives hackers root on most distros  BleepingComputerWakefield reports fix for glibc bug that turned error messages into root access  Digg",
+    "published date": "Wed, 30 Dec 2026 12:51:52 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTFNhX0ZZS3FmQ0Zvb2QzTEZpRUl2azJPMWg1V2pjV0lPeURDRUpHRms4b2ZtR1ptUUZjYi1zc0tia0lPd1B6ekpDeU8zbUtTaldMRUxxQ25xYWxObjFsNDA1ZUVoNjFkLThxUmY5SDE0ZFpXeWlYd3RiaVhJYkFZRG1MTzRxYjEzRGxTRXJwS2dlOS14YVE0bk1WWWlDcGxwRWdrOEhJVzl4VU16?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.bleepingcomputer.com",
+      "title": "BleepingComputer"
+    }
+  },
+  {
+    "title": "Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes - Mashable",
+    "description": "Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes  MashableSamsung Galaxy S27 Ultra trade records point to Sony for its 5x zoom camera - GSMArena.com news  GSMArena.comGalaxy S27 Ultra Reportedly Drops 3x Telephoto Camera to Cut Costs  iPhone in CanadaGalaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]  9to5GoogleNew leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs - GSMArena.com news  GSMArena.com",
+    "published date": "Wed, 30 Dec 2026 16:37:13 GMT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDlab09KOHN1b2FGU1FyZDZDRzl4SDFRNURPb3Zrd05SMzR0MEJzdHQ1a2ozbHl1S3FUaUNqUjBQaTNDNm1XeHlWTW1YTktINHA2SnBfajlja1AzQ2MtMEZadjVTSzRXQnNobzZ1S2QzU2Z3Zlh3RUJMbzllZmhvRHhQM2daY1ZMdDZXVHk3WTdJTjEza2xDZzZQRExoelk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://mashable.com",
+      "title": "Mashable"
+    }
+  },
+  {
+    "title": "ASUS Wants 239 Older Laptop Models Retired Over Unpatched Security Vulnerability - TechPowerUp",
+    "description": "ASUS Wants 239 Older Laptop Models Retired Over Unpatched Security Vulnerability  TechPowerUpAsus advises owners of 239 older laptop models to stop using them over touchpad driver flaw  Notebookcheck",
+    "published date": "Tue, 29 Dec 2026 23:15:55 GMT",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQalpWbVRZejAwNGUwY2VRUWVjclpPREZRVzNEN3o4bGtma0dIWWhmdmJuR0s5OTRaQXFNLXh3c0lma0JCNXJlX1VINTRLT0I5aHdxUXdkRXh5TnZCRkFjbmxvUDFwNzBDRnppWGhnNHFMYjlKVDVQcXAxRFdUQUtXM3Y1dHVHTVp0UVFQVDJoTmFJWmczaVl6QmVuNjFjdE9MNUZOeWxwc3BHMklSQWFwVjFudU5FUdIBuwFBVV95cUxOV0d2NG1Xb2YtZ1poa1ZtMEttS2o5MEhhVEJEeTZuV2hSOFVyZzNFZFRaQXVjWmlaamRXbnpuMmZkSnZFQmNuT2t4YmZUQy1HVXN1NUtyMzNteXFHRjVHY3FNdi1McFZwa2Vscm1MNm1XRGEwOHRMbHd4LVlNaTV3RU9zYTRkRHltMkZuZkVpQURhcVFIYTFXNXMwQlN6ZlFHMXpFMEZDWjY0Yk0wVGhld1lfWlQ0eVd6NXJR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.techpowerup.com",
+      "title": "TechPowerUp"
+    }
+  },
+  {
+    "title": "2027 video games: Resident Evil and Fable among ones to watch - BBC",
+    "description": "2027 video games: Resident Evil and Fable among ones to watch  BBCThe 10 most anticipated video games of 2027  The GuardianRPGFan’s 35 Most Anticipated Games of 2027 (Part 2)  RPGFanHere Are The Games We’re Looking Forward To In 2027  GameSpotWhat to Expect from PlayStation in 2027  IGN",
+    "published date": "Wed, 30 Dec 2026 02:56:15 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42bVBaQmZRN1ZJcF8xRldLQUpzSEtyZTZDX21mYkdNTkphTXRUWk9WaWE2SXRPZGF0YkJpYkNfNDRFTjU2U3VtUU5IRHNQeTk2blpEbHNsSnIybUU?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.bbc.com",
+      "title": "BBC"
+    }
+  },
+  {
+    "title": "Playground Games explains how marriage will work in Fable - KitGuru",
+    "description": "Playground Games explains how marriage will work in Fable  KitGuruFable devs know some players \"just want to break s***\" because it's \"inherently funny,\" so they built the RPG \"warts and all\"  GamesRadar+In Fable, Divorce Is So Expensive That Trying to Marry All the NPCs Is a Huge Financial Risk  IGN",
+    "published date": "Wed, 30 Dec 2026 11:05:55 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmFVM2g3UXJETWpudFFoMThLRnE1N0poalJXd0J2akdCY1RiQmlUZjFsbVpOLWtKOXFrQm16UDhqckpqZm5BVFNoSGxaY1A4WVNuZER0NFR4YjB6VWg0Sm1aeVlycHF2ZnV4M1FrWmRCRzA5dGxCS3pLMm00eXFkSlhqZkVQRk1wb3hHa2FpSkJPQTBFb2Y1d2dMQ2N3QzRpZWxkVDhIak52djFp?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.kitguru.net",
+      "title": "KitGuru"
+    }
+  },
+  {
+    "title": "Reviews API Launches Reviews Monitoring API for Developers, Agencies and Reputation Monitoring Platforms to Build and Track Reviews into Their App and Software - The Globe and Mail",
+    "description": "Reviews API Launches Reviews Monitoring API for Developers, Agencies and Reputation Monitoring Platforms to Build and Track Reviews into Their App and Software  The Globe and Mail",
+    "published date": "Tue, 29 Dec 2026 19:29:44 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQZnQxVjVrX1o2c05pOXppSmdzOS1ZdGJYUTFtN1dDaVNDMEZOa19RNGFETFBabTNjZnBtU2lfSmxRT2Z0ZXZubkhHUnRnb1lnRGNxME52Yy1Lc0lrMkFiUFVINFYyZDdJcWlJQXhiWnlsUGdEUTFsdkZwVUpDR0p5bkNTdlNCSFAtaFd2OXZXa0pXMGlUQkRDQ0N3MlZRcUtOU055QU5CWEVDalZJZWZ4MkN4VzFyWE5OZWxOS1pWQ3dwWllOWFR3dHA4V2huWVhtRnNiWVVJdHRabjFNMUtKNXlnR2I5YWRBS3pnWm51enJPdlpTZWMxbjRac2V5X09LemkwVy1kNzBSdmY0UkNGY0wwVDM4VThIbFNWQjlSbkFNLXhCeUl1dmxDZHBXWnJqbnFNRWFjallyZUxOR0ZyTHpsQms4Y0gwcHk5bWFsOVo3WXdWTlZmWUxJVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.theglobeandmail.com",
+      "title": "The Globe and Mail"
+    }
+  },
+  {
+    "title": "Olympia makes a big comeback with the new Galattica and a very attractive price range - Brujulabike.com",
+    "description": "Olympia makes a big comeback with the new Galattica and a very attractive price range  Brujulabike.com",
+    "published date": "Wed, 30 Dec 2026 13:49:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTGk3Y04tbnBiOXVaRFM0Qk1rTXMtdkZ3UC1YdmYtOHU4Ul95WTJFa1Fvb1Q1NlB3UFNOaDRoQ2Z6NHhIbmNRdWxXUWpYR1dSQ21MbVM3SDR3UjhQZnVCenV4YjYxQ0lhM1RKczdGQlVOQ2xpb3hYOEMxUUJvMUIySlYwVDhsMkkyQ1JBdzNkbWRmTDlWMG9GS0pmdmtZbE5Id1ZkSHgxMkFvM2l5TlAydmo5cw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://en.brujulabike.com",
+      "title": "Brujulabike.com"
+    }
+  },
+  {
+    "title": "Philips Hue Skylight Leaked Ahead Of Likely CES 2027 Reveal - Forbes",
+    "description": "Philips Hue Skylight Leaked Ahead Of Likely CES 2027 Reveal  Forbes",
+    "published date": "Tue, 29 Dec 2026 15:01:29 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNktkdjNFanJTMFhLalEyVE4wXzBpWDExcjl2Wmx6TWNSSjRsQnRRMzE1VjR1UWw2aVU1RHhqQmd4bXpaU3lhTFhGZHlqc2JCQ2JvbXZ0dldGTThvOFU2Y0RLMEc1VC1ycUIyTmVHeGFKNUhUS1c2TmFRdWY5dkM5SnJNYm9LT3haOUxQSVFlMHVCNGRTb2pWN0VkT0F1TjVnbzJlekhLQm1Fbnk1NlludA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "Mathematica creator says humans should be ‘a little bit embarrassed’ by AI’s math breakthroughs - Business Insider",
+    "description": "Mathematica creator says humans should be ‘a little bit embarrassed’ by AI’s math breakthroughs  Business Insider",
+    "published date": "Tue, 29 Dec 2026 23:11:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2phRHRQOVRuY2RTNXhXTnVUS0ROZDM2T09RdkFReDVaVTFqamdKWWtQNXRvRV9ELVk5WTk1Wml0cjNPaWphRG5IYkNTUkR3dW5DZjBhOFpOOEZjQVZKbzg4N3dmd1VCQUkyUnBnUnQ5RnVta24wVklORDhVRGdDbFpPWEp0bzdPcVRBWmNhaGtTZkh6NkdhdTZkeUZSMnYxTGZzODV4dXo?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.businessinsider.com",
+      "title": "Business Insider"
+    }
+  },
+  {
+    "title": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch - Forbes",
+    "description": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch  ForbesApple iPhone 18e May Boast Key Camera Upgrade, Closing Gap With iPhone 18  ForbesApple’s iPhone 18e Could Gain a Dedicated Camera Control Button  iPhone in CanadaiPhone 18: A leaker has a launch date for Apple's cheaper 2027 iPhones  NotebookcheckNew Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side  MacRumors",
+    "published date": "Tue, 29 Dec 2026 15:52:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZFZVMXRRY2FPZlpRcE5veE9DZXpBR3VqVGQzdWhtRU9lejA4S2wxYU5kRFkzcEhycms4ZUxyTnpMQUl6TVRjX2gwNk5uaE9SV2QwX29Wc3NiRWUzR09TdDNDeDIxUV9YZTJ0M3MwcXdqeW9nRnlFcWhidHdrTTI2TC1lQXdNR3BxYW0tZWRPV21PbnFxSWkwZExyTVlhNjNJMFBmam80WnFzQlVCOUF4YUswVTFTMmVWdV9EbjdiMEtEdXl2WDlrZ2paaFU?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  },
+  {
+    "title": "Free on Steam: New survival MMO gives players just one life - Notebookcheck",
+    "description": "Free on Steam: New survival MMO gives players just one life  Notebookcheck",
+    "published date": "Wed, 30 Dec 2026 12:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVVVnZmdPN1NFOURRbWR1YkNOZWotUGwyUDF6QXB5dkUwX2s3RWlmdDBkTFY0amtoUXZjSDlaZFhDNFpIT1E4Qnp4UkJ0VmN0NEc1Nld5NXRXaV9LU3NlNmh3RVBVRGVVWk9xYS1iYlhVWUd3d040QW5BdTg2NXZ1TUVGa1V4cmJJR1Z1ZkhBS3Q5Q1hTUDVPU1g2dzF2Nl8zTWxZT1BR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.notebookcheck.net",
+      "title": "Notebookcheck"
+    }
+  },
+  {
+    "title": "NVIDIA SLI Makes Unofficial Return with Dual GeForce RTX 5090 Configuration - TechPowerUp",
+    "description": "NVIDIA SLI Makes Unofficial Return with Dual GeForce RTX 5090 Configuration  TechPowerUpModder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first  Tom's Hardware",
+    "published date": "Wed, 30 Dec 2026 16:08:17 GMT",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0FJdmxrX0xwUlJpa3FaV1FJWUdqcVNoUWxBeUlBRzNSMXN6dEo2U2dCWndsd1cyczBlZUpSVEphX2l5WEwtWnRPVEdmUkNVbTNjNlhURzBsYkJHZUVMM3M0cG51NERueTF6cDVaSzRzeHhhSFNFYjFiSkVTZVp6MmdWQjkxaEl3X2FLLUc4M29iZFdnSEJQSlRKQ0d1b3ZpUzlyNG5OWF85b2JqUDhr0gG0AUFVX3lxTE9lajdrSnR6dUFwaU1DRjBZUlo3cGI2cHpod0VubjRDQUJINWVEZlVhSm1lNl9oS0FRVDZFWUhoV2x4eXB6Yk1kMExBSmxRWDhIUDZ0aTlOVTNqbnhIUnh1UFEzVmhUQjlUWnl5V3ZaZTNqV09nYUYxNHVvYUd3TDAwaVo2WjJtdm1RQVFVbFlpVFY5RmJ0WDNpUXh0ZnZBNE1mVkx0LVZfRUNLZ2FGUEtucV9odg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.techpowerup.com",
+      "title": "TechPowerUp"
+    }
+  },
+  {
+    "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
+    "description": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.  Yahoo FinanceThe latest DeepSeek model with open weights topped the hacking rating: the cost of a successful attack was 23 cents  dev.ua",
+    "published date": "Tue, 29 Dec 2026 19:03:48 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://finance.yahoo.com",
+      "title": "Yahoo Finance"
+    }
+  },
+  {
+    "title": "Ultrahigh-rate Quantum Codes Now Reach Error Of 1 In 1 Billion Rates - Quantum Zeitgeist",
+    "description": "Ultrahigh-rate Quantum Codes Now Reach Error Of 1 In 1 Billion Rates  Quantum Zeitgeist",
+    "published date": "Tue, 29 Dec 2026 13:49:12 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nWl9GX24zWGowa3NvUHNzZ2l1LVRhWlh6dzFCZFRtSTIzTVVwakVzdXBLVnlhaHJWZDNHVm9zbE1UQ0NTZDVMNHlUdFpZWThpM0djQzhkWXU1NGc2TjNKU2dXZjR5aXdzOWNMX3FWTTRyeEF1TTVqTGF3?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://quantumzeitgeist.com",
+      "title": "Quantum Zeitgeist"
+    }
+  },
+  {
+    "title": "Geologists analyzed 460 sand samples from the five D-Day beaches in Normandy. More than 80 years after June 1944, the sand still holds angular grains of metal and tiny iron spheres - Futura, le média qui explore le monde",
+    "description": "Geologists analyzed 460 sand samples from the five D-Day beaches in Normandy. More than 80 years after June 1944, the sand still holds angular grains of metal and tiny iron spheres  Futura, le média qui explore le monde",
+    "published date": "Tue, 29 Dec 2026 10:33:49 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOcF9weFZiQ2RIcU5aRnczLXRxMWtFVDZvN05LVzZtOHlZdTdQNmk1LUpra3VuaDZPNUE3YmtnY0Yxdl82dklTOVFHOUhsaVBDMjBBcWM3U053N2xDdFBlNl81RFBRc1VwOEVMQ2gySHAwSTN5UW5tM2NBX0VlZ1poNUdsZ2NUaDRzVGw1VmZRLVBJNTNyLWNKZC1Zcl9jZ0V3MXk3VlNQVk9XMS1NeDhOWEFVNzB3bVNkcS1lY3B4OVFDRUVBRHdGbEN4b2ViZU04alNfZGdadmxiaE4tem5GNE9FZ3E2YWotWl94TUgzRl9vclNKa0t2d3N6dU90eWRzcVBBa2xGQmtWMTVZOTlidTZOZ0lhSWpxU0Q2aE1pTVQxR1JyQkRFTWtlOGlyR3VlRjh4QnVya0Jhcmk3NGRjZTVQbUk1SWhmZGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.futura-sciences.com",
+      "title": "Futura, le média qui explore le monde"
+    }
+  },
+  {
+    "title": "GIFGen-Bench Authors: No Proprietary Model Tops 68.9 on Loops - Emergent",
+    "description": "GIFGen-Bench Authors: No Proprietary Model Tops 68.9 on Loops  Emergent",
+    "published date": "Tue, 29 Dec 2026 10:44:38 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YWkZsT2lYOWZiSUZLVV95dXlacVU4Sm82aVBkZXkycC1Nc3M3a3VINHhUXzRMN3pOa0RFWl9VbEI5b0FlSnVLZks1azZOVEM5OExfR01sRjRwbk50S2QyX0NGU1I1SS04V1ZybnVzbFJUZHVmREp0bFRIOHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://emergent.sh",
+      "title": "Emergent"
+    }
+  },
+  {
+    "title": "Popular TV Show Pirate EZTV Hacked, Malware-Laced Torrents Spread to The Pirate Bay - Gizmodo",
+    "description": "Popular TV Show Pirate EZTV Hacked, Malware-Laced Torrents Spread to The Pirate Bay  GizmodoPopular torrent site EZTV hijacked with Windows malware — 498 of 500 tested listings affected, some antivirus tools fail to flag it  Tom's HardwareMajor Piracy Site Hacked With Malware Disguised as Anime Episodes  Comic Book ResourcesPopular Torrent Site EZTV Hacked, TV Shows Replaced With Windows Malware (Update)  TorrentFreak - NewsTorrent site EZTV hacked to deliver Windows malware instead of TV show episodes  Notebookcheck",
+    "published date": "Tue, 29 Dec 2026 19:15:47 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnIyUXVoQjEtSVUxTUI2ekh6LXNObjZQSkoyeHhkN2lrVUpvVE5xNDQzejRiS0daenZnOTJmRWs1SkRjOURNS2pnWWpXS0U2R0VqVkNGMWw2cUtfR0U3VFd0YnhBNWZHTlh3MzVsS0Q2X20xU0VLZFdnaENrVXNGZWNVLTV0U1ZnTHlINE5rcVZuVGZYcnpaaWFLNW1aRHpkeVI5WmI2d1lHSVp5bmlac1I3WQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://gizmodo.com",
+      "title": "Gizmodo"
+    }
+  },
+  {
+    "title": "Paradox Interactive reportedly mandates generative AI usage in game development - Game Developer",
+    "description": "Paradox Interactive reportedly mandates generative AI usage in game development  Game Developer",
+    "published date": "Tue, 29 Dec 2026 16:19:56 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWdWNXpHbDZaS2ZKcVZJbjJ0UV90MnNEbGdpWkhkV3Z6eVZTRlo3aWZqSHZoOEQxeGNpU0M0TDRnX1Q0SnZfMzY0Z0R4MTNFMlQwZ3o2Tk4xLWRfUEI5ajlQYTl6bnp6alo5ellnNEszS2ZnZGx3ZUg5dzdXZGRuZ3hSaEE1Tlp4U1I5RlZfNlpaUE81OHFpR19WMk9MbHBCUzhtNzlwQVhMQkIySkxDUDc2dlNWTDR5RkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.gamedeveloper.com",
+      "title": "Game Developer"
+    }
+  },
+  {
+    "title": "Fact-Check: Do violent video games, like GTA 6, cause real-world violence? - RHCJC",
+    "description": "Fact-Check: Do violent video games, like GTA 6, cause real-world violence?  RHCJCCan Grand Theft Auto 6 Be a Prosocial Learning Tool?  Psychology Today",
+    "published date": "Wed, 30 Dec 2026 06:05:44 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQko2VWlPX1c1UEhIeGtRUUhZMXl0T1VxV0NvZHhBOGk4OGl1M0gwbGoxcjhtY3FmOHA2eFFvVUxvcTBoWndzY0RRdjJMc2FqMG9sWFJMb0sxTEZyRC1nazN2OEdDektOU3p1S1JBUW1GX0t6aUhBZkY3cHZQWnFrazB2b0ZaYnJzRDRMOE1aQzV6NE1ZRlRUQlNSQ2Y2b21XbXZRdU5maks2MjB4WjQxSkln?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://rhcjcnews.com",
+      "title": "RHCJC"
+    }
+  },
+  {
+    "title": "Calculations Predict Contextuality Limits For Up To Six Qubits - Quantum Zeitgeist",
+    "description": "Calculations Predict Contextuality Limits For Up To Six Qubits  Quantum Zeitgeist",
+    "published date": "Tue, 29 Dec 2026 11:34:24 GMT",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZU2JQaDhXME5ZbndfeVFoVkFMT2I3aV9Ha1pCRkxBYUs5U1ltXzE3Nktja3drOEVRSWdNY3phUkd3TEt3SlJFME15WXRBSWoxejVmRFRodENFdHp0SUg1VlpsckFzYU9Xb29CdlFfZWdONFk5Z1pNTE4ybjZQLTg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://quantumzeitgeist.com",
+      "title": "Quantum Zeitgeist"
+    }
+  },
+  {
+    "title": "How to achieve your life goals with minimal self-control - BBC",
+    "description": "How to achieve your life goals with minimal self-control  BBC",
+    "published date": "Tue, 29 Dec 2026 10:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWx3TEFqTzI1cTFGWUJvcEl3WldNX09MLXVnZ1lGdkJYeHRFai1qd0kzUi1mX0hFeWxzUjZma2l2S0thSnF0a0I1Y3V4NWkwcmR2RHY4LUVfY0tlRjZxSlE3N2tpa25vWF9fUUl5clFpYmQ0WDNwb29tT0dvaUxaXzVFQmxtWVVqaXlIdWJtRTZHU2dXV2dOSDJIOWRSQk9jd3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.bbc.com",
+      "title": "BBC"
+    }
+  },
+  {
+    "title": "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse - Forbes",
+    "description": "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse  ForbesGTA 6 quietly adjusts relationship system as players brand the update 'disappointing' and 'wild work'  GAMINGbibleGTA 6 Update Makes Jason and Lucia’s Relationship Harder to Maintain  VICE",
+    "published date": "Wed, 30 Dec 2026 14:42:52 GMT",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdS1nVnZfVmEzY1I5M2lWN3g4V1phQTl1TTlhVDFBeU8xa2tsUlI0VWEwRXdrVkUwbG1FbkRLRVRlSi1tSW82ejJyYkhGY1pNTkxELXUxQk1RX1otME13UnJ6eDJEaWJQQ3d1bTRfYUVPNG40UU5ybE9XVC1od0tFN3haMWtiRFI0U2ZncXlPSEJlZGIzNHFfYmM4MGMzenF3Q1NSRVl3R0hGRVAxaFFVVA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "publisher": {
+      "href": "https://www.forbes.com",
+      "title": "Forbes"
+    }
+  }
+]
